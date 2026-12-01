@@ -1,0 +1,372 @@
+{
+  "timestamp": "2026-12-01T04:46:49.716554+00:00",
+  "scan_id": "18cc17e4f3",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 11,
+      "MEDIUM": 8
+    },
+    "top_cwes": [
+      [
+        "CWE-266",
+        4
+      ],
+      [
+        "CWE-285",
+        4
+      ],
+      [
+        "CWE-74",
+        3
+      ],
+      [
+        "CWE-636",
+        3
+      ],
+      [
+        "CWE-119",
+        2
+      ]
+    ],
+    "threat_index": 372.1,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 372.1,
+        "yesterday": 323.4,
+        "change_pct": 15.1
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-138102",
+      "description": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack remotely. The exploit ",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/MadLies/dlink-dir620s-anweb-cmdinjection",
+        "https://vuldb.com/cve/CVE-2026-138102",
+        "https://vuldb.com/submit/1073265"
+      ],
+      "published": "2026-11-29T02:18:08.273"
+    },
+    {
+      "id": "CVE-2026-138099",
+      "description": "A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the component ATE Service. Such manipulation leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "references": [
+        "https://gist.github.com/12041002/83d48217c60032d27360451620a64703",
+        "https://vuldb.com/cve/CVE-2026-138099",
+        "https://vuldb.com/submit/1071708"
+      ],
+      "published": "2026-11-29T01:16:58.043"
+    },
+    {
+      "id": "CVE-2026-138093",
+      "description": "A weakness has been identified in alexander-torosh yona-cms up to 0.5.0. This issue affects the function loginAction of the file app/modules/Admin/Controller/IndexController.php of the component Admin Login Endpoint. This manipulation causes sql injection. It is possible to initiate the attack remot",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/alexander-torosh/yona-cms/",
+        "https://github.com/alexander-torosh/yona-cms/issues/108",
+        "https://vuldb.com/cve/CVE-2026-138093"
+      ],
+      "published": "2026-11-29T00:16:58.283"
+    },
+    {
+      "id": "CVE-2026-138096",
+      "description": "A vulnerability has been found in weison-tech yii2-cms up to 1.0.2. This affects an unknown function of the file protected/core/config/web.php of the component Admin Auto-Login Identity Cookie. The manipulation leads to improper authentication. The attack may be initiated remotely.",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/weison-tech/yii2-cms/",
+        "https://github.com/weison-tech/yii2-cms/issues/7",
+        "https://vuldb.com/cve/CVE-2026-138096"
+      ],
+      "published": "2026-11-29T00:16:58.660"
+    },
+    {
+      "id": "CVE-2026-138097",
+      "description": "A vulnerability was found in weison-tech yii2-cms up to 1.0.2. This impacts the function isActive of the file AccessControl.php of the component RBAC Admin Module. The manipulation results in missing authorization. The attack may be launched remotely.",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/weison-tech/yii2-cms/",
+        "https://github.com/weison-tech/yii2-cms/issues/8",
+        "https://vuldb.com/cve/CVE-2026-138097"
+      ],
+      "published": "2026-11-29T01:16:57.650"
+    },
+    {
+      "id": "CVE-2026-138098",
+      "description": "A vulnerability was determined in weison-tech yii2-cms up to 1.0.2. Affected is an unknown function of the file protected/core/config/common.php of the component RBAC Authorization. This manipulation causes improper authorization. Remote exploitation of the attack is possible.",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/weison-tech/yii2-cms/",
+        "https://github.com/weison-tech/yii2-cms/issues/9",
+        "https://vuldb.com/cve/CVE-2026-138098"
+      ],
+      "published": "2026-11-29T01:16:57.850"
+    },
+    {
+      "id": "CVE-2026-138100",
+      "description": "A security flaw has been discovered in MassGen up to 0.1.97. Affected by this issue is the function __init__ of the file massgen/filesystem_manager/_filesystem_manager.py. Performing a manipulation results in protection mechanism failure. The attack is possible to be carried out remotely. The exploi",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-693"
+      ],
+      "references": [
+        "https://github.com/massgen/MassGen/",
+        "https://github.com/massgen/MassGen/issues/1135",
+        "https://vuldb.com/cve/CVE-2026-138100"
+      ],
+      "published": "2026-11-29T01:16:58.240"
+    },
+    {
+      "id": "CVE-2026-138103",
+      "description": "A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the file MagicResourceController.java of the component magic-api-core resource save API. The manipulation results in code injection. It is possible to launch the attack remotely. The expl",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/ssssssss-team/magic-api/",
+        "https://github.com/ssssssss-team/magic-api/issues/138",
+        "https://vuldb.com/cve/CVE-2026-138103"
+      ],
+      "published": "2026-11-29T02:18:08.467"
+    },
+    {
+      "id": "CVE-2026-138105",
+      "description": "A vulnerability has been found in ssssssss-team magic-api 2.2.2. The affected element is an unknown function of the file /magic/web/datasource/jdbc/test of the component Datasource JDBC Test Endpoint. Such manipulation of the argument driverClassName leads to code injection. The attack can be launch",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/ssssssss-team/magic-api/",
+        "https://github.com/ssssssss-team/magic-api/issues/140",
+        "https://vuldb.com/cve/CVE-2026-138105"
+      ],
+      "published": "2026-11-29T03:17:05.210"
+    },
+    {
+      "id": "CVE-2026-138109",
+      "description": "A security flaw has been discovered in davenardella snap7 up to 1.4.3. Affected is the function TS7Worker::PerformFunctionWrite of the file src/core/s7_server.cpp of the component S7 Server WriteVar Request Handler. The manipulation of the argument ItemsCount results in stack-based buffer overflow. ",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://github.com/davenardella/snap7/",
+        "https://github.com/davenardella/snap7/issues/42",
+        "https://github.com/davenardella/snap7/pull/44"
+      ],
+      "published": "2026-11-29T04:17:09.113"
+    },
+    {
+      "id": "CVE-2026-138111",
+      "description": "A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of the component Exploit Executor. Such manipulation leads to improper authorization. The attack may be performed",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/Armur-Ai/Pentest-Swarm-AI/",
+        "https://github.com/Armur-Ai/Pentest-Swarm-AI/commit/d978838df081ad1747561723c2da910c9478e3a3",
+        "https://github.com/Armur-Ai/Pentest-Swarm-AI/issues/93"
+      ],
+      "published": "2026-11-29T04:17:10.397"
+    },
+    {
+      "id": "CVE-2026-138112",
+      "description": "A vulnerability was detected in metadist synaplan up to 5.6.6. This affects the function createApiKey of the file backend/src/Controller/LegacyApiController.php of the component Legacy API Endpoint. Performing a manipulation results in missing authorization. It is possible to initiate the attack rem",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/metadist/synaplan/",
+        "https://github.com/metadist/synaplan/commit/644267a350db537327acb719bb1e21de28d8e179",
+        "https://github.com/metadist/synaplan/pull/2966"
+      ],
+      "published": "2026-11-29T04:17:10.573"
+    },
+    {
+      "id": "CVE-2026-138101",
+      "description": "A weakness has been identified in MassGen up to 0.1.97. This affects the function _generate_subagent_yaml_config of the file massgen/subagent/manager.py of the component Subagent Delegation System. Executing a manipulation can lead to improper authorization. The attack may be performed from remote. ",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/massgen/MassGen/",
+        "https://github.com/massgen/MassGen/issues/1136",
+        "https://vuldb.com/cve/CVE-2026-138101"
+      ],
+      "published": "2026-11-29T02:18:08.020"
+    },
+    {
+      "id": "CVE-2026-138106",
+      "description": "A vulnerability was found in Sipeed PicoClaw up to 0.5.3. The impacted element is the function ReloadProviderAndConfig of the file pkg/agent/agent.go of the component Process Approval Hook. Performing a manipulation results in improper authorization. The attack may be initiated remotely. The exploit",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/afjcjsbx/picoclaw/commit/63bb557329c048f6669c874a1233e5347c7d0607",
+        "https://github.com/afjcjsbx/picoclaw/pull/484",
+        "https://github.com/afjcjsbx/picoclaw/releases/tag/v0.5.4"
+      ],
+      "published": "2026-11-29T03:17:06.870"
+    },
+    {
+      "id": "CVE-2026-138107",
+      "description": "A vulnerability was determined in nextlevelbuilder GoClaw up to 3.15.0-beta.233. This affects the function setupToolRegistry of the file cmd/gateway_setup.go of the component Gateway Sandbox. Executing a manipulation can lead to not failing securely. The attack may be launched remotely. The exploit ",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-636"
+      ],
+      "references": [
+        "https://github.com/nextlevelbuilder/goclaw/",
+        "https://github.com/nextlevelbuilder/goclaw/commit/d898d7ccf1d95707e64882169f5c6636a11a2987",
+        "https://github.com/nextlevelbuilder/goclaw/issues/1651"
+      ],
+      "published": "2026-11-29T03:17:07.440"
+    },
+    {
+      "id": "CVE-2026-138110",
+      "description": "A weakness has been identified in VXControl PentAGI up to 2.2.0. Affected by this vulnerability is the function parseSandboxReport of the file backend/pkg/docker/sandbox.go of the component Docker API. This manipulation causes not failing securely. The attack is restricted to local execution. The ex",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-636"
+      ],
+      "references": [
+        "https://github.com/vxcontrol/pentagi/",
+        "https://github.com/vxcontrol/pentagi/issues/486",
+        "https://vuldb.com/cve/CVE-2026-138110"
+      ],
+      "published": "2026-11-29T04:17:10.217"
+    },
+    {
+      "id": "CVE-2026-138092",
+      "description": "A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_roll of the file ggml/src/ggml.c of the component Ggml Tensor Library Roll Operation. The manipulation results in integer overflow. The attack needs to be approached locally. Upgrading",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-189",
+        "CWE-190"
+      ],
+      "references": [
+        "https://github.com/ggml-org/llama.cpp/",
+        "https://github.com/ggml-org/llama.cpp/commit/0978a6e9022fb9bd6874b86154ee304e81929b9f",
+        "https://github.com/ggml-org/llama.cpp/pull/30375"
+      ],
+      "published": "2026-11-29T00:16:57.940"
+    },
+    {
+      "id": "CVE-2026-138104",
+      "description": "A flaw has been found in ssssssss-team magic-api up to 2.2.2. Impacted is the function push of the file magic-api/src/main/java/org/ssssssss/magicapi/core/web/MagicWorkbenchController.java of the component Workbench Push Interface. This manipulation of the argument magic-push-target causes server-si",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/ssssssss-team/magic-api/",
+        "https://github.com/ssssssss-team/magic-api/issues/139",
+        "https://vuldb.com/cve/CVE-2026-138104"
+      ],
+      "published": "2026-11-29T02:18:08.653"
+    },
+    {
+      "id": "CVE-2026-138108",
+      "description": "A vulnerability was identified in plexand-ai plandex up to 2.2.1. This impacts the function GetPlanSettings of the file app/server/db/settings_helpers.go of the component Server. The manipulation leads to not failing securely. Remote exploitation of the attack is possible. The exploit is publicly av",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-636"
+      ],
+      "references": [
+        "https://github.com/plandex-ai/plandex/issues/377",
+        "https://vuldb.com/cve/CVE-2026-138108",
+        "https://vuldb.com/submit/1074156"
+      ],
+      "published": "2026-11-29T03:17:10.217"
+    },
+    {
+      "id": "CVE-2026-138094",
+      "description": "A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0. Impacted is the function ggml_acc_impl of the file ggml/src/ggml.c of the component ggml Handler. Such manipulation leads to numeric truncation error. The attack can only be performed from a local environment. Upgrading to",
+      "severity": "MEDIUM",
+      "score": 4.4,
+      "cwes": [
+        "CWE-189",
+        "CWE-197"
+      ],
+      "references": [
+        "https://github.com/ggml-org/llama.cpp/",
+        "https://github.com/ggml-org/llama.cpp/commit/8ae386707bed05f02354dbfc6fa5ee0cf58e5f0f",
+        "https://github.com/ggml-org/llama.cpp/pull/30135"
+      ],
+      "published": "2026-11-29T00:16:58.470"
+    }
+  ]
+}
