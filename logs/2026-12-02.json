@@ -1,0 +1,349 @@
+{
+  "timestamp": "2026-12-02T05:54:29.895632+00:00",
+  "scan_id": "d0da3e4a81",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "MEDIUM": 1,
+      "UNKNOWN": 19
+    },
+    "top_cwes": [
+      [
+        "CWE-835",
+        3
+      ],
+      [
+        "CWE-248",
+        3
+      ],
+      [
+        "CWE-770",
+        2
+      ],
+      [
+        "CWE-295",
+        2
+      ],
+      [
+        "CWE-705",
+        2
+      ]
+    ],
+    "threat_index": 12.6,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 12.6,
+        "yesterday": 372.1,
+        "change_pct": -96.6
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 1,
+        "change_pct": -100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-138333",
+      "description": "A security vulnerability has been detected in dailydotdev daily up to d8fc89d978eb4a454992349adafa283700c52e31. This affects the function render of the file statusline/statusline.mjs of the component Statusline Handler. The manipulation leads to improper neutralization of escape, meta, or control se",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-20",
+        "CWE-150"
+      ],
+      "references": [
+        "https://github.com/dailydotdev/daily/",
+        "https://github.com/dailydotdev/daily/commit/5ec8dbe53359f5e322006d251a0cef280ccd3017",
+        "https://github.com/dailydotdev/daily/issues/2158"
+      ],
+      "published": "2026-11-30T00:17:59.790"
+    },
+    {
+      "id": "CVE-2026-124290",
+      "description": "Net::Server versions through 2.018 for Perl allow CPU exhaustion via a read_until loop that keeps reading after the client disconnects.\n\nread_until reads one byte per iteration and leaves the loop only once it has the requested number of bytes or a match for the end pattern. Nothing checks the retur",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-835"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/TCP.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124290-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:57.517"
+    },
+    {
+      "id": "CVE-2026-124291",
+      "description": "Net::Server::Proto::SSL versions through 2.018 for Perl allow clients to hold server processes indefinitely via a TLS handshake that has no timeout and runs before allow/deny checks.\n\nThe handshake runs in post_accept, before the client address is read and the allow/deny rules are applied. The liste",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-248",
+        "CWE-1088"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSL.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124291-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:57.647"
+    },
+    {
+      "id": "CVE-2026-124292",
+      "description": "Net::Server versions through 2.018 for Perl allow the run-as account to take ownership of any file via a symlink at the log or pid file path, which is opened and chowned as root at startup.\n\nA server started as root with a user to drop to opens log_file, pid_file and, in Net::Server::HTTP, access_lo",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-59"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Daemonize.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm"
+      ],
+      "published": "2026-11-30T00:17:57.770"
+    },
+    {
+      "id": "CVE-2026-124293",
+      "description": "Net::Server::Thread versions through 2.018 for Perl start a handler thread for every connection regardless of max_servers and exit when thread creation fails.\n\nThe accept loop waits while threads->list() exceeds max_servers, but each handler thread is detached as soon as it is created, and threads->",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124293-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:57.887"
+    },
+    {
+      "id": "CVE-2026-124294",
+      "description": "Net::Server versions through 2.018 for Perl admit unlisted clients when an allow rule contains top-level alternation, as allow_deny anchors only the first and last branch.\n\nEach allow and deny rule is matched against the peer address, and against the peer hostname under reverse_lookups, as /^$_$/. I",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-777"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124294-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.000"
+    },
+    {
+      "id": "CVE-2026-124295",
+      "description": "Net::Server::PSGI versions through 2.018 for Perl allow one malformed request to kill a worker or stop a single-process server, as process_request re-throws the error after sending a 500 response.\n\nWhen header parsing or the application dies, process_request sends the 500 response and then dies with",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-248"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124295-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.110"
+    },
+    {
+      "id": "CVE-2026-124296",
+      "description": "Net::Server::HTTP versions through 2.018 for Perl allow a single request to abort a worker with out-of-memory via the client's Content-Length used as a read size in exec_cgi.\n\nexec_cgi forwards the request body to the CGI script with read() calls sized by the Content-Length header. Perl grows the bu",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-789",
+        "CWE-835"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124296-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.223"
+    },
+    {
+      "id": "CVE-2026-124297",
+      "description": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl skip client certificate verification by silently ignoring the verify mode, CA and cipher list options.\n\nSSL_verify_mode, SSL_ca_file, SSL_ca_path and SSL_cipher_list are accepted as configuration and stored on the socket, but bind_SSL applie",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-295"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124297-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.337"
+    },
+    {
+      "id": "CVE-2026-124298",
+      "description": "Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group.\n\nWhen group is not set, post_bind defaults it to the current group list. In a server started as root that list is root's own, so the gid change is skipped and only the ui",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-271"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pod",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124298-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.447"
+    },
+    {
+      "id": "CVE-2026-124299",
+      "description": "Net::Server versions through 2.018 for Perl allow file access outside the chroot jail via relative paths when post_bind calls chroot without chdir.\n\nThe working directory stays wherever the server was started, outside the new root. Relative paths, and paths climbing from it with .., resolve against ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-243"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124299-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.563"
+    },
+    {
+      "id": "CVE-2026-124300",
+      "description": "Net::Server::Thread versions through 2.018 for Perl terminate the whole server when a request timeout alarm fires in a handler thread.\n\nNet::Server::HTTP and Net::Server::PSGI time each request with alarm() and a local ALRM handler. Under the Thread server type that code runs in a handler thread, bu",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-705"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm"
+      ],
+      "published": "2026-11-30T00:17:58.680"
+    },
+    {
+      "id": "CVE-2026-124301",
+      "description": "Net::Server::HTTP versions through 2.018 for Perl allow process exhaustion via a forked child that returns to the accept loop when a trusted script dies in exec_trusted_perl.\n\nexec_trusted_perl forks and the child loads the script with require. When the script dies before any header is sent, the chi",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-705"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124301-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.793"
+    },
+    {
+      "id": "CVE-2026-124302",
+      "description": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl free the TLS session twice when a client socket is closed a second time, as a PSGI streaming response does.\n\nclose frees the session handle stored on the client socket but leaves the stale pointer in place, so a second close shuts down and f",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-415"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124302-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:58.907"
+    },
+    {
+      "id": "CVE-2026-124303",
+      "description": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl allow a remote client to kill the server process by ending a connection without a clean TLS session, via stale OpenSSL errors that close treats as fatal.\n\nRead and write failures are classified with Net::SSLeay::get_error, which leaves the O",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-248"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124303-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:59.020"
+    },
+    {
+      "id": "CVE-2026-124304",
+      "description": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl allow a remote client to hold a server process at full CPU by disconnecting, via a getline that returns an empty string instead of undef at end of stream.\n\ngetline ignores the failure status of the underlying read, so once the peer has close",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-835"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124304-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:59.130"
+    },
+    {
+      "id": "CVE-2026-124305",
+      "description": "Net::Server::PreFork versions through 2.018 for Perl let local users stop the server accepting connections by locking a lock_file that other users can read.\n\nWith lock_file set, each PreFork and PreForkSimple child opens the file for writing with default permissions, mode 0666 less the umask, which ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-412"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PreFork.pm",
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PreForkSimple.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124305-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:59.243"
+    },
+    {
+      "id": "CVE-2026-124306",
+      "description": "Net::Server::HTTP versions through 2.018 for Perl allow a remote client to reach an app handler that a reverse proxy blocks, via dot segments that app dispatch does not remove.\n\nThe app setting maps path prefixes to CGI scripts or code references. Dispatch matches each prefix against the request pat",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-436"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124306-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:59.357"
+    },
+    {
+      "id": "CVE-2026-132784",
+      "description": "Improper Certificate Validation (CWE-295) and Improper Authentication (CWE-287) in server TLS session resumption (ServerSessionContext and NativeSsl) in Google Conscrypt versions prior to 2.10.0 (Maven packages org.conscrypt:conscrypt-openjdk-uber, org.conscrypt:conscrypt-openjdk, and org.conscrypt:",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-287",
+        "CWE-295"
+      ],
+      "references": [
+        "https://github.com/google/conscrypt/releases/tag/2.10.0",
+        "https://github.com/google/conscrypt/security/advisories/GHSA-h3wp-2gww-26c4"
+      ],
+      "published": "2026-11-30T00:17:59.480"
+    },
+    {
+      "id": "CVE-2026-135843",
+      "description": "Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write.\n\nprocess_request bounds each request with an alarm whose handler dies, and print_psgi_body writes the response t",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+        "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-135843-r1.patch"
+      ],
+      "published": "2026-11-30T00:17:59.663"
+    }
+  ]
+}
