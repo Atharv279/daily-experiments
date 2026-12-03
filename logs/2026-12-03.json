@@ -1,0 +1,354 @@
+{
+  "timestamp": "2026-12-03T00:43:40.907475+00:00",
+  "scan_id": "e0750d0cce",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 1,
+      "MEDIUM": 14,
+      "LOW": 1,
+      "UNKNOWN": 4
+    },
+    "top_cwes": [
+      [
+        "CWE-183",
+        3
+      ],
+      [
+        "CWE-770",
+        2
+      ],
+      [
+        "CWE-476",
+        2
+      ],
+      [
+        "CWE-266",
+        2
+      ],
+      [
+        "CWE-285",
+        2
+      ]
+    ],
+    "threat_index": 169.2,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 169.2,
+        "yesterday": 12.6,
+        "change_pct": 1242.9
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-140281",
+      "description": "GPT-SoVITS through 20250606v2pro contains an unsafe deserialization vulnerability in the api.py /set_model endpoint that allows unauthenticated attackers to load arbitrary model checkpoints. Attackers can set gpt_model_path or sovits_model_path to a crafted pickle file readable by the server, trigge",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/RVC-Boss/GPT-SoVITS",
+        "https://github.com/RVC-Boss/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L1040",
+        "https://github.com/RVC-Boss/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L1142-L1155"
+      ],
+      "published": "2026-12-01T00:17:15.420"
+    },
+    {
+      "id": "CVE-2026-121479",
+      "description": "A flaw was found in sequoia-sq. This vulnerability can lead to arbitrary code execution when the tool displays suggested command hints derived from untrusted inputs, such as user identities. Because command arguments are not properly quoted, an attacker can craft an input to inject arbitrary shell c",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-78"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-121479",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2565810"
+      ],
+      "published": "2026-12-01T00:17:13.247"
+    },
+    {
+      "id": "CVE-2026-139844",
+      "description": "A flaw was found in glib2. A local attacker can cause a Denial of Service (DoS) by exhausting file descriptors in an application that communicates over UNIX domain sockets using GDBus. By repeatedly sending malformed or incomplete messages with attached file descriptors, the attacker causes the rece",
+      "severity": "MEDIUM",
+      "score": 6.2,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-139844",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2470419",
+        "https://gitlab.gnome.org/GNOME/glib/-/merge_requests/5426"
+      ],
+      "published": "2026-12-01T00:17:14.000"
+    },
+    {
+      "id": "CVE-2026-140121",
+      "description": "GPAC through 26.07.0 contains a NULL pointer dereference vulnerability in mp4_mux_cenc_update() in src/filters/mux_isom.c that allows attackers to crash the process. Attackers can supply a crafted MP4 file with malformed Common Encryption signaling that leaves cenc_ki unset, crashing MP4Box during i",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/filters/mux_isom.c#L4594",
+        "https://github.com/gpac/gpac/commit/6c0f0718e62832c6df3207f8ecdf465dd62ae69f"
+      ],
+      "published": "2026-12-01T00:17:14.917"
+    },
+    {
+      "id": "CVE-2026-121473",
+      "description": "A flaw was found in sequoia-net. When retrieving certificates from an HTTP Keyserver Protocol (HKP) or Web Key Directory (WKD) server, incoming responses are buffered in memory without an enforced size limit. A malicious or compromised server can return an arbitrarily large response, exhausting avai",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-121473",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2565788"
+      ],
+      "published": "2026-12-01T00:17:12.943"
+    },
+    {
+      "id": "CVE-2026-139887",
+      "description": "A vulnerability was found in nanocoai NanoClaw up to 2026.11.0. This affects the function readEnvFile of the file src/env.ts of the component Lockdown. The manipulation results in improper check for unusual conditions. Attacking locally is a requirement. The exploit has been made public and could be",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-754"
+      ],
+      "references": [
+        "https://github.com/nanocoai/nanoclaw/",
+        "https://github.com/nanocoai/nanoclaw/pull/4314",
+        "https://vuldb.com/cve/CVE-2026-139887"
+      ],
+      "published": "2026-12-01T00:17:14.233"
+    },
+    {
+      "id": "CVE-2026-139888",
+      "description": "A vulnerability was determined in Twigpine Zero up to 0.14.0. This impacts the function LoadConfig of the file internal/hooks/hooks.go. This manipulation causes improper authorization. It is possible to launch the attack on the local host.",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/Twigpine/zero/",
+        "https://github.com/Twigpine/zero/pull/1211",
+        "https://vuldb.com/cve/CVE-2026-139888"
+      ],
+      "published": "2026-12-01T00:17:14.523"
+    },
+    {
+      "id": "CVE-2026-139889",
+      "description": "A vulnerability was identified in Moonshot AI Kimi Code up to 2.5.2. Affected is the function AgentToolPolicyService of the file packages/agent-core-v2/src/agent/toolPolicy/toolPolicyService.ts of the component Tool Policy. Such manipulation leads to improper authorization. Local access is required ",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/MoonshotAI/kimi-code/pull/4761",
+        "https://vuldb.com/cve/CVE-2026-139889",
+        "https://vuldb.com/submit/1082489"
+      ],
+      "published": "2026-12-01T00:17:14.717"
+    },
+    {
+      "id": "CVE-2026-140122",
+      "description": "PDF & Print by BestWebSoft before 2.4.8 contains an information disclosure vulnerability in pdfprnt_print() that allows unauthenticated attackers to view non-public posts by injecting WP_Query arguments. Attackers can send print=print-custom requests with post_status set to draft, private or future ",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/pdf-print/tags/2.4.7/pdf-print.php#L1357",
+        "https://plugins.trac.wordpress.org/browser/pdf-print/tags/2.4.8/readme.txt",
+        "https://plugins.trac.wordpress.org/changeset/3835064/pdf-print"
+      ],
+      "published": "2026-12-01T00:17:15.097"
+    },
+    {
+      "id": "CVE-2026-104931",
+      "description": "Since the control-transfer rework in the device_next USB device stack, usbd_handle_ctrl_xfer() in subsys/usb/device_next/usbd_ch9.c calls a class's control_to_dev handler with a NULL buffer when a host-to-device request has no data stage (wLength == 0). Several in-tree handlers dereference that buff",
+      "severity": "MEDIUM",
+      "score": 4.6,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://github.com/zephyrproject-rtos/zephyr/commit/7f88f321546bea8cd9f80f7b53303df364b91b85",
+        "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-3hxv-w767-m933"
+      ],
+      "published": "2026-12-01T00:17:11.667"
+    },
+    {
+      "id": "CVE-2026-120351",
+      "description": "In Apache Airflow 2.4.0 through 3.3.x, an authenticated user who may read only some Dags could see Dag runs of other Dags through the asset events API. The asset events returned by `GET /api/v2/assets/events` (`GET /api/v1/datasets/events` in Airflow 2) and by the upstream asset events endpoint of a",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/apache/airflow/pull/76234",
+        "https://lists.apache.org/thread/fssyqpz6dvz37zr2tjn6dys4qsqgy7kg",
+        "http://www.openwall.com/lists/oss-security/2026/12/01/3"
+      ],
+      "published": "2026-12-01T00:17:12.813"
+    },
+    {
+      "id": "CVE-2026-121478",
+      "description": "A flaw was found in sequoia-sq. This flaw allows an attacker to spoof signature verification results displayed in terminal output. Because control characters in user identifiers are not properly sanitized in human-readable output, an attacker can craft a user ID containing terminal control sequences",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-150"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-121478",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2565808"
+      ],
+      "published": "2026-12-01T00:17:13.097"
+    },
+    {
+      "id": "CVE-2026-130398",
+      "description": "The smartphone application \"MynaApp (formerly Mynaportal App)\" provided by Digital Agency contains a vulnerability due to permissive list of allowed inputs. By clicking a malicious link, a user may be redirected to an arbitrary website, where they may fall victim to a phishing attack or have their M",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-183"
+      ],
+      "references": [
+        "https://apps.apple.com/jp/app/mynaapp-formerly-mynaportal/id1476359069?l=en-US",
+        "https://jvn.jp/en/jp/JVN19729125/",
+        "https://play.google.com/store/apps/details?id=jp.go.cas.mpa"
+      ],
+      "published": "2026-12-01T01:17:10.067"
+    },
+    {
+      "id": "CVE-2026-130399",
+      "description": "The Android application \"MynaApp (formerly Mynaportal App)\" provided by Digital Agency contains a vulnerability due to permissive list of allowed inputs. By clicking a malicious link, a user may be redirected to an arbitrary website, where they may fall victim to a phishing attack or have their My N",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-183"
+      ],
+      "references": [
+        "https://apps.apple.com/jp/app/mynaapp-formerly-mynaportal/id1476359069?l=en-US",
+        "https://jvn.jp/en/jp/JVN19729125/",
+        "https://play.google.com/store/apps/details?id=jp.go.cas.mpa"
+      ],
+      "published": "2026-12-01T01:17:10.227"
+    },
+    {
+      "id": "CVE-2026-130400",
+      "description": "The iOS application \"MynaApp (formerly Mynaportal App)\" provided by Digital Agency contains an improper restriction vulnerability due to permissive list of allowed inputs. By clicking a malicious link, a user may be redirected to an arbitrary website, where they may fall victim to a phishing attack ",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-183"
+      ],
+      "references": [
+        "https://apps.apple.com/jp/app/mynaapp-formerly-mynaportal/id1476359069?l=en-US",
+        "https://jvn.jp/en/jp/JVN19729125/",
+        "https://play.google.com/store/apps/details?id=jp.go.cas.mpa"
+      ],
+      "published": "2026-12-01T01:17:10.367"
+    },
+    {
+      "id": "CVE-2026-140123",
+      "description": "changedetection.io before 0.71.1 contains a missing authentication vulnerability in the static_content handler that allows unauthenticated attackers to access watch data when the password is set via SALTED_PASS. Attackers who know a watch UUID can request /static/screenshot, /static/favicon and /sta",
+      "severity": "LOW",
+      "score": 3.7,
+      "cwes": [
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/dgtlmoon/changedetection.io",
+        "https://github.com/dgtlmoon/changedetection.io/blob/0.70.4/changedetectionio/flask_app.py#L1206-L1275",
+        "https://github.com/dgtlmoon/changedetection.io/commit/402e799e18d1196ab6c333602a2bcaae4957ca23"
+      ],
+      "published": "2026-12-01T00:17:15.260"
+    },
+    {
+      "id": "CVE-2026-129977",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl return a public suffix one label too short for hosts under a wildcard rule.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nparse_list and add_suffix strip the leading \"*.\" from a wildcard rule and store ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-1023"
+      ],
+      "references": [
+        "https://github.com/briandfoy/net-publicsuffixlist/commit/7b92f6aa0de2fecccdb7c9161c3bdc6cbdc80349.patch",
+        "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+      ],
+      "published": "2026-12-01T00:17:13.540"
+    },
+    {
+      "id": "CVE-2026-129978",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffix_exists is an exact hash lookup, and neither the host nor the stored rules are folded to",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-178"
+      ],
+      "references": [
+        "https://github.com/briandfoy/net-publicsuffixlist/commit/b64b0034ce1459aae743a15d4edffe5eefd29cd8.patch",
+        "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+      ],
+      "published": "2026-12-01T00:17:13.663"
+    },
+    {
+      "id": "CVE-2026-129979",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nThe Public Suffix List gives internationalized rules in Unicode form, and the module",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-172"
+      ],
+      "references": [
+        "https://github.com/briandfoy/net-publicsuffixlist/commit/7b92f6aa0de2fecccdb7c9161c3bdc6cbdc80349.patch",
+        "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+      ],
+      "published": "2026-12-01T00:17:13.777"
+    },
+    {
+      "id": "CVE-2026-129980",
+      "description": "Net::PublicSuffixList versions before 0.99_03 for Perl allow CPU and memory exhaustion via hosts with many labels in suffixes_in.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffixes_in builds one candidate suffix per label of the host, each a join of tha",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-407"
+      ],
+      "references": [
+        "https://github.com/briandfoy/net-publicsuffixlist/commit/4f79889956a93d6dabe26ec4ab2d4556f978af40.patch",
+        "https://github.com/briandfoy/net-publicsuffixlist/commit/f00bbe3274ecdf1f5d2f5d55132287d936a64366.patch",
+        "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+      ],
+      "published": "2026-12-01T00:17:13.887"
+    }
+  ]
+}
