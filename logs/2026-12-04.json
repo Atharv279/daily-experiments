@@ -1,0 +1,350 @@
+{
+  "timestamp": "2026-12-04T03:21:11.298693+00:00",
+  "scan_id": "4a961cf1de",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 10,
+      "MEDIUM": 6,
+      "UNKNOWN": 4
+    },
+    "top_cwes": [
+      [
+        "CWE-79",
+        4
+      ],
+      [
+        "CWE-95",
+        2
+      ],
+      [
+        "CWE-407",
+        2
+      ],
+      [
+        "CWE-434",
+        1
+      ],
+      [
+        "CWE-918",
+        1
+      ]
+    ],
+    "threat_index": 306.7,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 306.7,
+        "yesterday": 169.2,
+        "change_pct": 81.3
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-119067",
+      "description": "The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 3.1.0. This is due to missing capability checks on the Uploadcare attachment-registration and cloud-to-local transfer actions. This makes it possible for a",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-434"
+      ],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/uploadcare/tags/3.1.0/admin/UcAdmin.php#L214",
+        "https://plugins.trac.wordpress.org/browser/uploadcare/tags/3.1.0/admin/UcAdmin.php#L359",
+        "https://plugins.trac.wordpress.org/browser/uploadcare/tags/3.1.0/admin/UcAdmin.php#L407"
+      ],
+      "published": "2026-12-02T03:16:46.740"
+    },
+    {
+      "id": "CVE-2026-141591",
+      "description": "mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names",
+      "severity": "HIGH",
+      "score": 8.6,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/zcaceres/fetch-mcp/blob/687d46a2ffb98dd193c5dabb41d897b35a6d6632/src/Fetcher.ts#L19-L50",
+        "https://github.com/zcaceres/fetch-mcp/commit/47a5ddc5c15a54b2c0993036fe4639b3e948c3d4",
+        "https://github.com/zcaceres/fetch-mcp/releases/tag/v1.2.0"
+      ],
+      "published": "2026-12-02T02:17:42.013"
+    },
+    {
+      "id": "CVE-2026-141599",
+      "description": "Trigger.dev 4.5.1 before 4.8.10 contains an improper authorization vulnerability in the /resources/taskruns/:runParam/debug loader that discloses plaintext environment API keys to organization members. Members who know a run ID can obtain root and parent environment API keys, including other members",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://github.com/triggerdotdev/trigger.dev/blob/v4.8.9/apps/webapp/app/routes/resources.taskruns.%24runParam.debug.ts#L58-L74",
+        "https://github.com/triggerdotdev/trigger.dev/commit/66c2e041e57c9772c6920654d5348faa830b91c5",
+        "https://github.com/triggerdotdev/trigger.dev/releases/tag/v4.8.10"
+      ],
+      "published": "2026-12-02T02:17:43.357"
+    },
+    {
+      "id": "CVE-2026-141590",
+      "description": "LimeSurvey 6.16.0 before 7.10.0 contains an authorization bypass vulnerability in the participant table restore function of Tokens.php that allows authenticated users to copy other surveys' participant tables. Attackers can post restoretable=Y with oldtable set to tokens_<victim survey id> to steal ",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-639"
+      ],
+      "references": [
+        "https://github.com/LimeSurvey/LimeSurvey/blob/7.9.1%2B261102/application/controllers/admin/Tokens.php#L3085-L3089",
+        "https://github.com/LimeSurvey/LimeSurvey/commit/4bf220e41b62754b595fdf15147f7115e3013c15",
+        "https://github.com/LimeSurvey/LimeSurvey/pull/5531"
+      ],
+      "published": "2026-12-02T02:17:41.803"
+    },
+    {
+      "id": "CVE-2026-141592",
+      "description": "Kangas before 2.4.12 contains an eval injection vulnerability that allows attackers to execute Python code by embedding malicious .show() arguments in DataGrid About text. Attackers can distribute crafted .datagrid files whose About text or filter expressions escape the replaced __builtins__ sandbox",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-95"
+      ],
+      "references": [
+        "https://github.com/comet-ml/kangas/blob/0dde16161058281b569c013c3f5f7355161ee17b/backend/kangas/server/utils.py#L141-L146",
+        "https://github.com/comet-ml/kangas/commit/42df8ed795bbf9490df902153668c1b157416404",
+        "https://github.com/comet-ml/kangas/issues/132"
+      ],
+      "published": "2026-12-02T02:17:42.177"
+    },
+    {
+      "id": "CVE-2026-141593",
+      "description": "HENDRICS 6.0 through 8.5.1 contains an eval injection vulnerability in read_from_netcdf() in hendrics/io.py that passes NetCDF boolean string values to eval(). Attackers can craft a .nc file whose variable value is \"__bool__\" followed by a Python expression to execute code when users load it via loa",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-95"
+      ],
+      "references": [
+        "https://github.com/StingraySoftware/HENDRICS/blob/49262b133217a9369ce8db8b2a63310e2fe61758/hendrics/io.py#L415-L417",
+        "https://github.com/StingraySoftware/HENDRICS/commit/2c17a6360f8a06e00e59c565cb722062f50b2d1e",
+        "https://github.com/StingraySoftware/HENDRICS/issues/207"
+      ],
+      "published": "2026-12-02T02:17:42.337"
+    },
+    {
+      "id": "CVE-2026-141594",
+      "description": "kafe2 through 2.11.0 contains an unsafe deserialization vulnerability in YamlReaderMixin that allows attackers to execute Python code by supplying crafted YAML fit or data files. Attackers can embed python/object/apply tags parsed by yaml.load() via kafe2go or from_file() to run code with the victim",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/PhiLFitters/kafe2/blob/v2.11.0/kafe2/fit/representation/_yaml_base.py#L41",
+        "https://github.com/PhiLFitters/kafe2/commit/3f63e79407dac85c562cf8d1b5a3a6ff8c5be053",
+        "https://github.com/PhiLFitters/kafe2/issues/264"
+      ],
+      "published": "2026-12-02T02:17:42.490"
+    },
+    {
+      "id": "CVE-2026-141595",
+      "description": "libexpat through 2.11.0 contains a denial of service vulnerability in storeAtts() in lib/xmlparse.c that scans valueless default attribute declarations for every start tag. Attackers can supply XML with an internal DTD declaring many #IMPLIED attributes for one element followed by many start tags, c",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-407"
+      ],
+      "references": [
+        "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L4510-L4513",
+        "https://github.com/libexpat/libexpat/pull/1535",
+        "https://www.vulncheck.com/advisories/libexpat-through-2.11.0-denial-of-service-via-storeatts-default-attributes"
+      ],
+      "published": "2026-12-02T02:17:42.647"
+    },
+    {
+      "id": "CVE-2026-141600",
+      "description": "CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan file-access token or scanner API key to execute shell commands. Attackers can supply a path containing double quotes and command substitut",
+      "severity": "HIGH",
+      "score": 7.2,
+      "cwes": [
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/usmannasir/cyberpanel/blob/677605cbab6e28e597e02f15907598e7f6565647/aiScanner/api.py#L395-L396",
+        "https://github.com/usmannasir/cyberpanel/commit/47db7a77869d30c53fd5e898cba50d652fc32989",
+        "https://github.com/usmannasir/cyberpanel/commit/f179bfab8ec71c654af59c75b36e5e5aa4a231a0"
+      ],
+      "published": "2026-12-02T02:17:43.530"
+    },
+    {
+      "id": "CVE-2026-116526",
+      "description": "The Open Links In New Tab plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment_content (href attribute of an <a> tag)' parameter in all versions up to, and including, 1.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenti",
+      "severity": "HIGH",
+      "score": 7.2,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/open-links-in-new-tab/tags/1.2.0/core/bootstrap.php#L25",
+        "https://plugins.trac.wordpress.org/browser/open-links-in-new-tab/tags/1.2.0/core/bootstrap.php#L59",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/806caa5f-3a09-4a32-9af5-a5ff14ab7a0b?source=cve"
+      ],
+      "published": "2026-12-02T03:16:46.420"
+    },
+    {
+      "id": "CVE-2026-109591",
+      "description": "The Ultimate WordPress Auction plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'wdm-image-1' parameter in all versions up to, and including, 4.3.5 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with ",
+      "severity": "MEDIUM",
+      "score": 6.4,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/auction-shortcode.php#L132",
+        "https://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/js/wdm-gallery-script.js#L96",
+        "https://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/wdm-second_layout_detail.php#L171"
+      ],
+      "published": "2026-12-02T03:16:45.263"
+    },
+    {
+      "id": "CVE-2026-116529",
+      "description": "The WP Typograph Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.3.5 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access",
+      "severity": "MEDIUM",
+      "score": 6.4,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/wp-russian-typograph/tags/2.3.5/wp-russian-typograph.php#L366",
+        "https://plugins.trac.wordpress.org/browser/wp-russian-typograph/tags/2.3.5/wp-russian-typograph.php#L387",
+        "https://plugins.trac.wordpress.org/browser/wp-russian-typograph/tags/2.3.5/wp-russian-typograph.php#L74"
+      ],
+      "published": "2026-12-02T03:16:46.580"
+    },
+    {
+      "id": "CVE-2026-141596",
+      "description": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerability in doContent() in lib/xmlparse.c that mishandles parser suspension inside CDATA sections within internal general entities. Attackers can supply a crafted XML document to applications whose handlers suspend the parser inside th",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L4203-L4208",
+        "https://github.com/libexpat/libexpat/issues/1419",
+        "https://github.com/libexpat/libexpat/pull/1545"
+      ],
+      "published": "2026-12-02T02:17:42.857"
+    },
+    {
+      "id": "CVE-2026-141598",
+      "description": "wcmatch before 13.0 contains a regular expression denial of service vulnerability that allows attackers to exhaust CPU by matching paths against patterns with three or more globstar segments. Attackers can supply a few KB of non-matching path to glob.globmatch, glob.globfilter, glob.compile matchers",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-1333"
+      ],
+      "references": [
+        "https://github.com/facelessuser/wcmatch/blob/12.0.4/wcmatch/_wcparse.py#L245-L247",
+        "https://github.com/facelessuser/wcmatch/commit/fffd25336b52b19fa75dcea21f4b8c179c735e0e",
+        "https://github.com/facelessuser/wcmatch/releases/tag/13.0"
+      ],
+      "published": "2026-12-02T02:17:43.200"
+    },
+    {
+      "id": "CVE-2026-141601",
+      "description": "Snarkdown through 2.0.0 contains a denial of service vulnerability in parse() in src/index.js that rescans the entire accumulated HTML output for each link. Attackers can supply crafted Markdown with many links or deeply nested '[' brackets to cause quadratic processing time, blocking the JavaScript",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-407"
+      ],
+      "references": [
+        "https://github.com/developit/snarkdown/blob/2.0.0/src/index.js#L86",
+        "https://github.com/developit/snarkdown/pull/118",
+        "https://www.vulncheck.com/advisories/snarkdown-through-2.0.0-denial-of-service-via-quadratic-link-resolution"
+      ],
+      "published": "2026-12-02T02:17:43.700"
+    },
+    {
+      "id": "CVE-2026-141597",
+      "description": "Typemill 2.24.0 before 2.28.1 contains a stored cross-site scripting vulnerability that allows users with the manager role to inject script through the authpagerightcontent setting rendered unsafely by the markdown() Twig function. Attackers can submit markdown link attribute blocks with event-handl",
+      "severity": "MEDIUM",
+      "score": 4.8,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/typemill/typemill/blob/v2.28.0/system/typemill/Extensions/TwigMarkdownExtension.php#L33-L40",
+        "https://github.com/typemill/typemill/commit/f25bebf765f654b7453abe6ea373a83a0bd38819",
+        "https://github.com/typemill/typemill/releases/tag/v2.28.1"
+      ],
+      "published": "2026-12-02T02:17:43.027"
+    },
+    {
+      "id": "CVE-2026-122995",
+      "description": "Use of hard-coded cryptographic key in ASUS Tinker Board 3N firmware: cryptographic key material used for the device\u2019s SSH server identity is embedded in the firmware and is shared by devices running this firmware. An attacker who obtains this key material can impersonate the device\u2019s SSH server to ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-321"
+      ],
+      "references": [
+        "https://www.asus.com/security-advisory"
+      ],
+      "published": "2026-12-02T02:17:39.903"
+    },
+    {
+      "id": "CVE-2026-122998",
+      "description": "An improper verification of source of a communication channel vulnerability in ASUS System Control Interface v3 and\u00a0System Control Interface\u00a0 , allows a local, low-privileged user to be accepted as a trusted caller and gain access to restricted RPC commands. Through this trusted channel, the\u00a0user\u00a0ca",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-940"
+      ],
+      "references": [
+        "https://www.asus.com/security-advisory"
+      ],
+      "published": "2026-12-02T02:17:41.530"
+    },
+    {
+      "id": "CVE-2026-124614",
+      "description": "Stack-based Buffer Overflow in ASUS Router firmware allows an unauthenticated user on the adjacent network to cause a denial of service via a crafted UDP packet sent to a specific port.\u00a0\u00a0\nRefer to the ' Security Update for ASUS Router Firmware\u00a0' section on the ASUS Security Advisory for more informa",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-121"
+      ],
+      "references": [
+        "https://www.asus.com/security-advisory"
+      ],
+      "published": "2026-12-02T02:17:41.670"
+    },
+    {
+      "id": "CVE-2026-16688",
+      "description": "Missing\nAuthentication for Critical Function in certain ASUS router firmware allows an\nunauthenticated adjacent attacker to modify internal router files via an HTTP\nrequest, which can cause device names to be displayed incorrectly.\nRefer to the ' Security Update for ASUS Router Firmware\u00a0' section on",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-306"
+      ],
+      "references": [
+        "https://www.asus.com/security-advisory"
+      ],
+      "published": "2026-12-02T02:17:43.850"
+    }
+  ]
+}
