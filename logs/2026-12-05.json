@@ -1,0 +1,357 @@
+{
+  "timestamp": "2026-12-05T02:32:59.955248+00:00",
+  "scan_id": "f3ae4d93e0",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 2,
+      "HIGH": 7,
+      "MEDIUM": 10,
+      "LOW": 1
+    },
+    "top_cwes": [
+      [
+        "CWE-918",
+        2
+      ],
+      [
+        "CWE-22",
+        2
+      ],
+      [
+        "CWE-284",
+        2
+      ],
+      [
+        "CWE-434",
+        2
+      ],
+      [
+        "CWE-79",
+        2
+      ]
+    ],
+    "threat_index": 351.8,
+    "critical_count": 2
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 351.8,
+        "yesterday": 306.7,
+        "change_pct": 14.7
+      },
+      "critical_count": {
+        "today": 2,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-142475",
+      "description": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management. The attack can be la",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-266",
+        "CWE-269"
+      ],
+      "references": [
+        "https://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md",
+        "https://vuldb.com/cve/CVE-2026-142475",
+        "https://vuldb.com/submit/1076038"
+      ],
+      "published": "2026-12-03T01:17:53.490"
+    },
+    {
+      "id": "CVE-2025-15660",
+      "description": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-338"
+      ],
+      "references": [
+        "https://www.synology.com/en-global/security/advisory/Synology_SA_26_11"
+      ],
+      "published": "2026-12-03T02:18:49.883"
+    },
+    {
+      "id": "CVE-2026-142693",
+      "description": "walt.id Wallet API v2 before 1.2.1 contains an unauthenticated server-side request forgery vulnerability in the resolve-offer endpoint that fetches attacker-chosen credential issuer metadata. Attackers can redirect the metadata fetch to internal hosts and read leaked response bodies in API errors, i",
+      "severity": "HIGH",
+      "score": 8.6,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/walt-id/waltid-identity/blob/ef516ecec4c79fd9fba6f1e8b226b52a4e8cf790/waltid-libraries/protocols/waltid-openid4vc-wallet-server/src/main/kotlin/id/walt/wallet2/server/handlers/Wallet2RouteHandler.kt#L819-L833",
+        "https://github.com/walt-id/waltid-identity/commit/ca480e38a0e0165c89b82cf0fb9d9e7535eed7b0",
+        "https://github.com/walt-id/waltid-identity/commit/cd8b527616c1dc433df637d794bd10391f77beed"
+      ],
+      "published": "2026-12-03T01:17:54.790"
+    },
+    {
+      "id": "CVE-2026-142691",
+      "description": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass and path traversal vulnerability in htdocs/dav/fileserver.php that allows unauthenticated attackers to write arbitrary files when DAV_ALLOW_PUBLIC_DIR is enabled. Attackers can upload a file to the public directory, then MOVE or",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/Dolibarr/dolibarr/blob/4865620345dcca93e42bad34479d19c850bceea2/htdocs/dav/fileserver.php#L246-L252",
+        "https://github.com/Dolibarr/dolibarr/commit/c65014dbeb63a369acaac70347a116afc60ee825",
+        "https://github.com/Dolibarr/dolibarr/commit/efe4807f8277e21ed1812f3526a08785c57fbb52"
+      ],
+      "published": "2026-12-03T01:17:54.457"
+    },
+    {
+      "id": "CVE-2026-118955",
+      "description": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker under certain conditions to execute arbitrary commands due to improper neutralization of special elements used in a command.",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-77"
+      ],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298611"
+      ],
+      "published": "2026-12-03T02:18:50.257"
+    },
+    {
+      "id": "CVE-2026-142692",
+      "description": "pound 4.17 before 4.24 contains an integer underflow vulnerability in the list-valued header parser in src/http.c that allows unauthenticated remote attackers to crash the proxy via a quoted header element. Attackers can send one HTTP request with a Connection header element such as x\" to trigger a ",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-191"
+      ],
+      "references": [
+        "https://github.com/graygnuorg/pound/blob/27cd1392f58f5b4597ea5141104aa6cdcb30a351/src/http.c#L2764-L2776",
+        "https://github.com/graygnuorg/pound/blob/27cd1392f58f5b4597ea5141104aa6cdcb30a351/src/http.c#L6355-L6364",
+        "https://github.com/graygnuorg/pound/commit/4c5a5156129244c15415484abab37e37efbc1daa"
+      ],
+      "published": "2026-12-03T01:17:54.623"
+    },
+    {
+      "id": "CVE-2026-142473",
+      "description": "A vulnerability has been found in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. Affected by this vulnerability is the function HttpUtils of the file FactoryTest.apk of the component com.francis.frank.factorytest. Such manipulation leads to hard-coded credentials. It is possible to launch the at",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-259",
+        "CWE-798"
+      ],
+      "references": [
+        "https://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md",
+        "https://vuldb.com/cve/CVE-2026-142473",
+        "https://vuldb.com/submit/1076036"
+      ],
+      "published": "2026-12-03T00:18:06.800"
+    },
+    {
+      "id": "CVE-2026-142474",
+      "description": "A vulnerability was found in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. Affected by this issue is some unknown functionality of the file FotaUpdate.apk of the component FOTA OTA Update Client. Performing a manipulation results in download of code without integrity check. The attack can be in",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-494"
+      ],
+      "references": [
+        "https://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md",
+        "https://vuldb.com/cve/CVE-2026-142474",
+        "https://vuldb.com/submit/1076037"
+      ],
+      "published": "2026-12-03T00:18:07.003"
+    },
+    {
+      "id": "CVE-2026-142476",
+      "description": "A vulnerability has been found in Webkul Bagisto up to 2.4.10. The impacted element is the function prepareForCart of the file packages/Webkul/Product/src/Type/Simple.php of the component Shop Cart. Such manipulation leads to unrestricted upload. The attack may be performed from remote. The exploit ",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-284",
+        "CWE-434"
+      ],
+      "references": [
+        "https://gist.github.com/k4z01/322c12b116eb348ad7631a8284290926",
+        "https://github.com/bagisto/bagisto/releases/tag/v2.4.11",
+        "https://vuldb.com/cve/CVE-2026-142476"
+      ],
+      "published": "2026-12-03T01:17:53.707"
+    },
+    {
+      "id": "CVE-2026-142694",
+      "description": "feedparser through 6.0.14 contains a cross-site scripting vulnerability in HTMLSanitizer.unknown_starttag() that allows javascript: URIs to bypass sanitization because scheme checks apply only to href attributes. Attackers controlling a consumed feed can embed javascript: URIs in SVG xlink:href or f",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://gist.github.com/jacopotediosi/4026a2509d04559e17852169fd04c9eb",
+        "https://github.com/kurtmckee/feedparser/blob/14425f6851790184fbf7bbd8076de237d5f444f9/feedparser/sanitizer.py#L803-L807",
+        "https://github.com/kurtmckee/feedparser/blob/14425f6851790184fbf7bbd8076de237d5f444f9/feedparser/urls.py#L146-L149"
+      ],
+      "published": "2026-12-03T01:17:54.957"
+    },
+    {
+      "id": "CVE-2026-142699",
+      "description": "ModStartCMS before 10.2.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to upload unsanitized SVG files through the member_data/ueditor_guest endpoint. Attackers can upload SVGs with script elements or event handlers, then lure administrators to the publi",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/module/Member/Web/Controller/MemberDataController.php#L16-L18",
+        "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Data/DataManager.php#L307-L350",
+        "https://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce"
+      ],
+      "published": "2026-12-03T01:17:55.320"
+    },
+    {
+      "id": "CVE-2026-142700",
+      "description": "ModStartCMS before 10.2.0 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users externally via the redirect parameter of admin/util/switch_lang. Attackers can craft links on the trusted ModStartCMS domain using absolute or protocol-relative URLs, which UtilC",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-601"
+      ],
+      "references": [
+        "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Admin/Controller/UtilController.php#L20-L27",
+        "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Admin/Middleware/AuthMiddleware.php#L29-L32",
+        "https://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce"
+      ],
+      "published": "2026-12-03T01:17:55.533"
+    },
+    {
+      "id": "CVE-2026-142650",
+      "description": "Laravel is a web application framework. Prior to 13.24.0 and 12.67.0, Laravel's PostgreSQL Query Grammar does not escape embedded single quotes in JSON path attributes when compiling non-raw Query Builder APIs. A user-influenced JSON path / identifier segment can break out of the single-quoted SQL s",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/laravel/framework/commit/344fcc35a76eb294aeb67ac4b1b9c5b25d2a38f6",
+        "https://github.com/laravel/framework/commit/d74baa412fc57ccbd19cfb64ecd33f38c42ee352",
+        "https://github.com/laravel/framework/pull/60923"
+      ],
+      "published": "2026-12-03T00:18:07.750"
+    },
+    {
+      "id": "CVE-2026-142698",
+      "description": "ModStartCMS before 10.2.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue arbitrary requests via the member_data/ueditor_guest route's catch action. Attackers can supply URLs in the source[] parameter to reach internal services and ",
+      "severity": "MEDIUM",
+      "score": 5.8,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/module/Member/Web/Controller/MemberDataController.php#L16-L18",
+        "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Data/UeditorManager.php#L221-L245",
+        "https://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce"
+      ],
+      "published": "2026-12-03T01:17:55.133"
+    },
+    {
+      "id": "CVE-2026-142649",
+      "description": "Laravel is a web application framework. Prior to 12.67.0 and 13.26.0, The in validation rule (and Rule::in, and not_in via the same code) compares the scalar input to the allowlist with a non-strict in_array(). PHP 8 then compares numeric strings numerically, so many values that are not literally in",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-697"
+      ],
+      "references": [
+        "https://github.com/laravel/framework/commit/0db83d4177675d9290bee91f33f90b2b5828e56e",
+        "https://github.com/laravel/framework/pull/61146",
+        "https://github.com/laravel/framework/releases/tag/v12.67.0"
+      ],
+      "published": "2026-12-03T00:18:07.600"
+    },
+    {
+      "id": "CVE-2026-142648",
+      "description": "Laravel is a web application framework. Prior to 13.26.0 and 12.67.0, A temporary signed read URL for a private local-storage object can be replayed as a PUT upload to the same URL path. The route signature authenticates only the URL and query string, while the read/write mode is determined later fr",
+      "severity": "MEDIUM",
+      "score": 4.9,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/laravel/framework/commit/2d3d4655f4bba6da039d6a3467c16dc89369c0c2",
+        "https://github.com/laravel/framework/pull/61145",
+        "https://github.com/laravel/framework/releases/tag/v12.67.0"
+      ],
+      "published": "2026-12-03T00:18:07.447"
+    },
+    {
+      "id": "CVE-2026-142479",
+      "description": "A vulnerability was found in Webkul Bagisto up to 2.4.10. The affected element is the function uploadSwatchImage of the file packages/Webkul/Attribute/src/Repositories/AttributeOptionRepository.php of the component Catalog Attribute Option Swatch Upload. The manipulation of the argument swatch_value",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-284",
+        "CWE-434"
+      ],
+      "references": [
+        "https://gist.github.com/k4z01/bca784b98599ee51fe0548af0f80bb11",
+        "https://github.com/bagisto/bagisto/commit/ba23555af3601087589a5e5f6d7573818ba88d45",
+        "https://github.com/bagisto/bagisto/releases/tag/v2.4.11"
+      ],
+      "published": "2026-12-03T01:17:53.920"
+    },
+    {
+      "id": "CVE-2026-142701",
+      "description": "Squirrelly before 10.0.0 contains a cross-site scripting vulnerability that allows remote attackers to disable HTML escaping by supplying engine options in render data passed to renderFile. Attackers can submit keys like autoEscape: false in user-controlled data such as Express req.body to inject sc",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-915"
+      ],
+      "references": [
+        "https://github.com/bgub/squirrelly/blob/e67c27ca3f4bc76421c63459ffed23c932103be4/src/config.ts#L101-L118",
+        "https://github.com/bgub/squirrelly/blob/e67c27ca3f4bc76421c63459ffed23c932103be4/src/file-handlers.ts#L109-L117",
+        "https://github.com/bgub/squirrelly/commit/6b9f1f5804a45e0d07e3b083fdb42d65f32ec1f4"
+      ],
+      "published": "2026-12-03T01:17:55.723"
+    },
+    {
+      "id": "CVE-2026-142485",
+      "description": "A vulnerability was identified in letta-ai letta-code up to 0.34.77. This affects the function isWithinAllowedDirectories of the file src/permissions/checker.ts of the component Permission Checker. Such manipulation of the argument file_path leads to path traversal. It is possible to launch the atta",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-142485",
+        "https://vuldb.com/submit/1077285",
+        "https://vuldb.com/vuln/447951"
+      ],
+      "published": "2026-12-03T01:17:54.227"
+    },
+    {
+      "id": "CVE-2026-104366",
+      "description": "IBM Db2 for Linux, UNIX and Windows (includes DB2 Connect Server)\u00a011.5.0 through 11.5.9, and 12.1.0 through 12.1.5 could allow a local attacker to cause a denial of service due to an integer overflow.",
+      "severity": "LOW",
+      "score": 3.4,
+      "cwes": [
+        "CWE-190"
+      ],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7297521"
+      ],
+      "published": "2026-12-03T02:18:50.087"
+    }
+  ]
+}
