@@ -1,0 +1,352 @@
+{
+  "timestamp": "2026-12-06T01:48:47.764653+00:00",
+  "scan_id": "e1e78c0f98",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 3,
+      "HIGH": 9,
+      "MEDIUM": 6,
+      "LOW": 2
+    },
+    "top_cwes": [
+      [
+        "CWE-502",
+        3
+      ],
+      [
+        "CWE-863",
+        2
+      ],
+      [
+        "CWE-918",
+        2
+      ],
+      [
+        "CWE-94",
+        1
+      ],
+      [
+        "CWE-95",
+        1
+      ]
+    ],
+    "threat_index": 399.3,
+    "critical_count": 3
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 399.3,
+        "yesterday": 351.8,
+        "change_pct": 13.5
+      },
+      "critical_count": {
+        "today": 3,
+        "yesterday": 2,
+        "change_pct": 50.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-133300",
+      "description": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300"
+      ],
+      "published": "2026-12-04T00:19:11.157"
+    },
+    {
+      "id": "CVE-2026-139934",
+      "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
+      ],
+      "published": "2026-12-04T00:19:11.340"
+    },
+    {
+      "id": "CVE-2026-118743",
+      "description": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743"
+      ],
+      "published": "2026-12-04T00:19:10.760"
+    },
+    {
+      "id": "CVE-2026-144446",
+      "description": "bitproto before 1.3.3 contains a code injection vulnerability that allows attackers to inject code into generated sources by embedding double quotes in .bitproto string constants. Attackers can supply a crafted schema whose constant closes the literal in the generated _bp.py module, executing Python",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/hit9/bitproto/blob/v1.3.2/compiler/bitproto/renderer/impls/py/formatter.py#L63-L65",
+        "https://github.com/hit9/bitproto/commit/ec51a5bee47532e793777cdefa9236502cd0c4e5",
+        "https://github.com/hit9/bitproto/issues/88"
+      ],
+      "published": "2026-12-04T00:19:11.740"
+    },
+    {
+      "id": "CVE-2026-144447",
+      "description": "MassCube before 1.2.23 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted pickle-based MS/MS library files to load_ms2_db. Attackers can distribute a malicious .pkl spectral library that _read_pickle passes to pickle.load, executing code wit",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/huaxuyu/masscube/blob/356748ede691862b9a87f67812db5e728a703b9d/src/masscube/annotation.py#L776-L795",
+        "https://github.com/huaxuyu/masscube/issues/7",
+        "https://pypi.org/project/masscube/1.2.23/"
+      ],
+      "published": "2026-12-04T00:19:11.930"
+    },
+    {
+      "id": "CVE-2026-144448",
+      "description": "Cell-ACDC through 1.9.0 contains a code injection vulnerability that allows attackers to execute code by supplying malicious combined-measurement equations evaluated with pandas DataFrame.eval. Attackers can place a crafted custom_combine_metrics.ini file in an experiment folder containing equations",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-95"
+      ],
+      "references": [
+        "https://github.com/SchmollerLab/Cell_ACDC/blob/v1.9.0/cellacdc/cli.py#L2061-L2071",
+        "https://github.com/SchmollerLab/Cell_ACDC/blob/v1.9.0/cellacdc/load.py#L2252-L2254",
+        "https://github.com/SchmollerLab/Cell_ACDC/commit/bd779703964f1251f17819abcb793dcb02f1ecd9"
+      ],
+      "published": "2026-12-04T00:19:12.103"
+    },
+    {
+      "id": "CVE-2026-144449",
+      "description": "NNPDF EKO through 0.15.8 contains a path traversal vulnerability in EKO.read that allows attackers to write files outside the extraction directory via symbolic link tar members. Attackers can supply a crafted EKO tarball whose safe_extractall check ignores link targets, planting files like usercusto",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-59"
+      ],
+      "references": [
+        "https://github.com/NNPDF/eko/blob/v0.15.8/src/eko/io/raw.py#L34-L65",
+        "https://github.com/NNPDF/eko/blob/v0.15.8/src/eko/io/struct.py#L378-L389",
+        "https://github.com/NNPDF/eko/commit/1f70df9e1b1dc6075d5cac5051aaae0615c15b26"
+      ],
+      "published": "2026-12-04T00:19:12.297"
+    },
+    {
+      "id": "CVE-2026-144450",
+      "description": "galpy through 1.12.2 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying a crafted pickle file loaded via the savefilename argument. Attackers can provide a malicious shared plot cache that plotPotentials, plotRotcurve, or similar functions unpickle ",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/jobovy/galpy/blob/v1.12.2/galpy/potential/Potential.py#L2698-L2703",
+        "https://github.com/jobovy/galpy/blob/v1.12.2/galpy/potential/linearPotential.py#L527-L531",
+        "https://github.com/jobovy/galpy/commit/77ccfd551a266b951a78dc926344f7e198ccf974"
+      ],
+      "published": "2026-12-04T00:19:12.480"
+    },
+    {
+      "id": "CVE-2026-144451",
+      "description": "VIP (vip-hci) through 2.1.2 contains an unsafe deserialization vulnerability in Saveable.load that allows attackers to execute code by supplying crafted .npz files loaded with allow_pickle enabled. Attackers can embed a pickle __reduce__ payload in the _vip_object member that runs before class-name ",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/vortex-exoplanet/VIP/blob/v2.1.2/src/vip_hci/config/utils_conf.py#L86-L97",
+        "https://github.com/vortex-exoplanet/VIP/commit/a2665bc4548ce2c56480b2f9593189fade074fb3",
+        "https://github.com/vortex-exoplanet/VIP/issues/744"
+      ],
+      "published": "2026-12-04T00:19:12.667"
+    },
+    {
+      "id": "CVE-2026-144458",
+      "description": "CERN ROOT before 6.40.00 contains a heap-based buffer overflow vulnerability in the loops that decompress multi-block payloads, including TBasket::ReadBasketBuffers(), TKey::ReadObj(), TKey::ReadObjWithBuffer(), TKey::ReadObjectAny(), TKey::Read(), TTreeCacheUnzip::UnzipBuffer(), TMessage::Uncompres",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-122"
+      ],
+      "references": [
+        "https://github.com/root-project/root",
+        "https://github.com/root-project/root/commit/62d7fc5c1e3b0e3cb655e08ecc6e7b956c67b38c",
+        "https://github.com/root-project/root/commit/657616fed91e2bfe1ba3672032536949379a5ded"
+      ],
+      "published": "2026-12-04T00:19:13.977"
+    },
+    {
+      "id": "CVE-2026-144457",
+      "description": "CERN ROOT before 6.40.00 contains a stack-based buffer overflow vulnerability in TAuthenticate::SecureRecv() in net/auth/src/TAuthenticate.cxx, which reads a length string from the peer and receives that many bytes into a fixed 4096-byte stack buffer without checking the length against the buffer si",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-121"
+      ],
+      "references": [
+        "https://github.com/root-project/root",
+        "https://github.com/root-project/root/commit/c031659626af57d1b9cdd7d9aebc1814d5ef365f",
+        "https://github.com/root-project/root/issues/20948"
+      ],
+      "published": "2026-12-04T00:19:13.790"
+    },
+    {
+      "id": "CVE-2026-126604",
+      "description": "sanitize-filename (PyPI) < 1.2.1 is vulnerable to path traversal attacks. sanitize() removed blacklisted characters before applying Unicode NFKD normalization. Characters such as FULLWIDTH SOLIDUS (U+FF0F), FULLWIDTH REVERSE SOLIDUS (U+FF3C) and SMALL REVERSE SOLIDUS (U+FE68) passed the blacklist an",
+      "severity": "HIGH",
+      "score": 7.4,
+      "cwes": [
+        "CWE-180"
+      ],
+      "references": [
+        "https://gitlab.com/jplusplus/sanitize-filename/-/tags/1.2.1"
+      ],
+      "published": "2026-12-04T00:19:10.997"
+    },
+    {
+      "id": "CVE-2026-144452",
+      "description": "greptimedb-mcp-server before 0.6.2 contains a read-only mode bypass vulnerability in security_gate that allows attackers to run write statements by hiding them behind comment markers inside SQL string literals. Attackers influencing model-generated SQL, such as through prompt injection, can stack IN",
+      "severity": "MEDIUM",
+      "score": 6.8,
+      "cwes": [
+        "CWE-184"
+      ],
+      "references": [
+        "https://github.com/GreptimeTeam/greptimedb-mcp-server/blob/v0.6.1/src/greptimedb_mcp_server/utils.py#L21-L75",
+        "https://github.com/GreptimeTeam/greptimedb-mcp-server/commit/80ffa31d571415eb5b506dee30d8d001c001dec1",
+        "https://github.com/GreptimeTeam/greptimedb-mcp-server/pull/57"
+      ],
+      "published": "2026-12-04T00:19:12.850"
+    },
+    {
+      "id": "CVE-2026-144453",
+      "description": "AgentCrew before 0.25.1 contains a server-side request forgery and local file read vulnerability that allows malicious MCP servers to fetch internal URLs and local files by supplying crafted $ref values in tool inputSchema. Attackers controlling an added MCP server can return schemas referencing cre",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/saigontechnology/AgentCrew/blob/v0.25.0/AgentCrew/modules/mcpclient/service.py#L844-L870",
+        "https://github.com/saigontechnology/AgentCrew/commit/9b566e7e924cefc53f2fd64073998a63feb6428d",
+        "https://github.com/saigontechnology/AgentCrew/issues/53"
+      ],
+      "published": "2026-12-04T00:19:13.040"
+    },
+    {
+      "id": "CVE-2026-144455",
+      "description": "FFmpeg 6.0 before 6.1.7, 7.0 before 7.1.5, and 8.0 before 8.0.3 contains an out-of-bounds write vulnerability in the LoongArch LASX YUV420P-to-RGB converters in libswscale/loongarch/yuv2rgb_lasx.c, such as yuv420_rgb24_lasx() and yuv420_rgba32_lasx(), which round the output width up to a multiple of",
+      "severity": "MEDIUM",
+      "score": 5.8,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/20895",
+        "https://github.com/FFmpeg/FFmpeg",
+        "https://github.com/FFmpeg/FFmpeg/blob/n8.0.2/libswscale/loongarch/yuv2rgb_lasx.c#L176"
+      ],
+      "published": "2026-12-04T00:19:13.407"
+    },
+    {
+      "id": "CVE-2026-144456",
+      "description": "FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 before 8.0.4, and 8.1 before 8.1.3 contains a NULL pointer dereference vulnerability in get_fragment() (named get_Fragment() before 8.0) in libavformat/dashdec.c, which passes the tokens that av_strtok() returns for a SegmentList Initi",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://code.ffmpeg.org/FFmpeg/FFmpeg/issues/23057",
+        "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/23482",
+        "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/23666"
+      ],
+      "published": "2026-12-04T00:19:13.593"
+    },
+    {
+      "id": "CVE-2026-144459",
+      "description": "Orthanc 1.11.0 before 1.12.11 contains an HTTP response header injection vulnerability in OrthancFramework/Sources/HttpServer/HttpOutput.cpp, where HttpOutput::StateMachine::SetContentFilename() and HttpOutput::AnswerWithoutBuffering() write a caller-supplied file name into the Content-Disposition h",
+      "severity": "MEDIUM",
+      "score": 4.4,
+      "cwes": [
+        "CWE-113"
+      ],
+      "references": [
+        "https://github.com/jodogne/OrthancMirror/commit/79444cbd7ac4fa56da41360623e1de86ad0ae2a3",
+        "https://github.com/jodogne/OrthancMirror/commit/9ab548d2ecd88a00c356787f2e1ca4e0ce018c11",
+        "https://orthanc.uclouvain.be/hg/orthanc/"
+      ],
+      "published": "2026-12-04T00:19:14.180"
+    },
+    {
+      "id": "CVE-2026-144460",
+      "description": "OPNsense 25.1 before 25.7.3 contains a cross-site request forgery vulnerability in HasyncStatusController::restartAllAction() (src/opnsense/mvc/app/controllers/OPNsense/Core/Api/HasyncStatusController.php), whose request method check was disabled by an unconditional 'true ||', so the state-changing ",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-352"
+      ],
+      "references": [
+        "https://github.com/opnsense/changelog/blob/master/community/25.7/25.7.3",
+        "https://github.com/opnsense/core",
+        "https://github.com/opnsense/core/commit/12e9b1752a2c7aac032666e9d0c50d0c7b7e69dc"
+      ],
+      "published": "2026-12-04T00:19:14.570"
+    },
+    {
+      "id": "CVE-2025-71478",
+      "description": "Zipware for Windows through 1.6 contains a Mark-of-the-Web bypass vulnerability because it does not propagate the Zone.Identifier alternate data stream to extracted files. Attackers can persuade victims to download and extract ZIP archives containing malicious .bat, .cmd, .js or .hta scripts that ru",
+      "severity": "LOW",
+      "score": 3.3,
+      "cwes": [
+        "CWE-693"
+      ],
+      "references": [
+        "https://github.com/EnisAksu/Argonis/blob/242c61ac944bbd2e517e113d688cccc95c8da30b/CVEs/Zipware/Zipware_MoTW_Bypass.md",
+        "https://github.com/EnisAksu/Argonis/security/advisories/GHSA-c7xm-86xw-ch6f",
+        "https://www.vulncheck.com/advisories/zipware-through-1.6-mark-of-the-web-bypass-via-archive-extraction"
+      ],
+      "published": "2026-12-04T00:19:09.183"
+    },
+    {
+      "id": "CVE-2026-144454",
+      "description": "Signal-Android 4.71.0 before 7.56.5 contains an uncontrolled memory allocation vulnerability in its APNG decoder, where APNGDecoder.read() and FrameSeqDecoder.initCanvasBounds() size frame buffers from the IHDR width and height without validating them. Attackers who place a small crafted APNG with v",
+      "severity": "LOW",
+      "score": 3.3,
+      "cwes": [
+        "CWE-789"
+      ],
+      "references": [
+        "https://github.com/signalapp/Signal-Android",
+        "https://github.com/signalapp/Signal-Android/commit/57319d3189f21f24dbf8cd2549418d3d62e57228",
+        "https://github.com/signalapp/Signal-Android/releases/tag/v7.56.5"
+      ],
+      "published": "2026-12-04T00:19:13.237"
+    }
+  ]
+}
