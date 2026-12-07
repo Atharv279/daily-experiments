@@ -1,0 +1,330 @@
+{
+  "timestamp": "2026-12-07T01:57:27.218104+00:00",
+  "scan_id": "09734cd52b",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 2,
+      "MEDIUM": 7,
+      "UNKNOWN": 11
+    },
+    "top_cwes": [
+      [
+        "CWE-476",
+        2
+      ],
+      [
+        "CWE-843",
+        2
+      ],
+      [
+        "CWE-346",
+        1
+      ],
+      [
+        "CWE-131",
+        1
+      ],
+      [
+        "CWE-416",
+        1
+      ]
+    ],
+    "threat_index": 126.3,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 126.3,
+        "yesterday": 399.3,
+        "change_pct": -68.4
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 3,
+        "change_pct": -100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-143409",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsh: intc: Sort the prio and sense lists after filling them\n\nregister_intc_controller() sorts d->prio and d->sense right after\nallocating them, with hw->nr_prio_regs and hw->nr_sense_regs as the\nelement count. The lists hold hw->nr_",
+      "severity": "HIGH",
+      "score": 8.4,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/16d83a039d03eccd0d26e84975fd504b2a073cb6",
+        "https://git.kernel.org/stable/c/32f64839b58d2b0e846204eca3934f9d9719116a",
+        "https://git.kernel.org/stable/c/35acdbaaddd2e69882edea445122e484b59a2c1e"
+      ],
+      "published": "2026-12-05T03:19:51.247"
+    },
+    {
+      "id": "CVE-2026-144497",
+      "description": "Chaptarr before 0.9.999 contains an authentication bypass vulnerability that allows remote attackers to access the UI by exploiting missing HTTP Host header validation when local-address authentication is disabled. Attackers can lure a local user to a DNS rebinding page and read /initialize.json for",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-346"
+      ],
+      "references": [
+        "https://github.com/Chaptarr/chaptarr/blob/v0.9.965/src/Chaptarr.Http/Authentication/UiAuthorizationHandler.cs#L25-L31",
+        "https://github.com/Chaptarr/chaptarr/blob/v0.9.965/src/Chaptarr.Http/Frontend/InitializeJsonController.cs#L23-L33",
+        "https://github.com/Chaptarr/chaptarr/commit/c93697ef54de52d228526a9b9efef40567cffdaf"
+      ],
+      "published": "2026-12-05T01:16:40.707"
+    },
+    {
+      "id": "CVE-2026-145488",
+      "description": "GPAC through 26.07.0 contains a NULL pointer dereference vulnerability that allows attackers to crash the process by supplying SDP fmtp parameters without values. Attackers can deliver a crafted .sdp file or a malicious RTSP DESCRIBE response whose a=fmtp line contains a bare parameter name, causing",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/ietf/rtp_depacketizer.c#L1255-L1276",
+        "https://github.com/gpac/gpac/commit/c14f82f862bbbdd98e3a3d6fd3a7df2f611fd30f"
+      ],
+      "published": "2026-12-05T01:16:41.967"
+    },
+    {
+      "id": "CVE-2026-145483",
+      "description": "GPAC through 26.07.0 contains a type confusion vulnerability in ils2d_check_changes() that allows attackers to trigger a heap out-of-bounds read by placing an incompatible node in the IndexedLineSet2D coord field. Attackers can craft an XMT/BIFS scene that crashes GPAC when processed, for example by",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-843"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/mpeg4_geometry_ils2d.c#L48-L67",
+        "https://github.com/gpac/gpac/commit/141167d2d9f71b51e059014bdfc6b96416e1476f"
+      ],
+      "published": "2026-12-05T01:16:40.890"
+    },
+    {
+      "id": "CVE-2026-145484",
+      "description": "GPAC through 26.07.0 contains a heap buffer overflow vulnerability in stbl_AddCTS() that allows attackers to corrupt heap memory by supplying a crafted MP4 file whose ctts box covers fewer samples than stsz. Attackers can convince a user to import the file with MP4Box -add, causing an out-of-bounds ",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-131"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/isomedia/stbl_write.c#L325-L345",
+        "https://github.com/gpac/gpac/commit/28439dbfe389daac9be2d4280fc06d1a76667136"
+      ],
+      "published": "2026-12-05T01:16:41.110"
+    },
+    {
+      "id": "CVE-2026-145485",
+      "description": "GPAC through 26.07.0 contains a type confusion vulnerability in PointSet2D_Draw() that allows attackers to crash the application by casting the PointSet2D color field to M_Color without checking the node tag. Attackers can craft an XMT/BIFS scene placing an incompatible node in the color field, caus",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-843"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/mpeg4_geometry_2d.c#L701-L716",
+        "https://github.com/gpac/gpac/commit/bdfe7c2ad1a4d57cbce17302249f0a1320f2ed9f"
+      ],
+      "published": "2026-12-05T01:16:41.317"
+    },
+    {
+      "id": "CVE-2026-145486",
+      "description": "GPAC through 26.07.0 contains a NULL pointer dereference vulnerability in gf_vrml_node_clone() that allows attackers to crash the application by supplying a PROTO with a malformed interface. Attackers can craft an XMT-A scene whose PROTO instance field list is shorter than its interface, causing a c",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/vrml_proto.c#L435-L458",
+        "https://github.com/gpac/gpac/commit/94fa5dca3aefe34d0bfd42422eef823b9531bd28"
+      ],
+      "published": "2026-12-05T01:16:41.547"
+    },
+    {
+      "id": "CVE-2026-145487",
+      "description": "GPAC through 26.07.0 contains a heap use-after-free vulnerability in xmt_find_node() in loader_xmt.c that allows attackers to crash the application through freed forward-referenced nodes left in parser->peeked_nodes. Attackers can craft an XMT-A scene where a discarded USE-referenced node is later l",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://github.com/gpac/gpac",
+        "https://github.com/gpac/gpac/blob/v26.07.0/src/scene_manager/loader_xmt.c#L720-L734",
+        "https://github.com/gpac/gpac/commit/fb67716eaf9e013e5180acbaa1c9801893cbe13b"
+      ],
+      "published": "2026-12-05T01:16:41.760"
+    },
+    {
+      "id": "CVE-2026-130149",
+      "description": "The GDPR Framework By Data443 plugin for WordPress is vulnerable to Arbitrary Comment Deletion in all versions up to, and including, 2.5.3. This is due to the plugin's `forget` action resolving the data-subject identity by reading the authenticated user's `user_email` field via `DataSubjectManager::",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-639"
+      ],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/gdpr-framework/tags/2.5.3/src/Components/PrivacyToolsPage/PrivacyToolsPageController.php#L336",
+        "https://plugins.trac.wordpress.org/browser/gdpr-framework/tags/2.5.3/src/Components/WordpressComments/WordpressComments.php#L192",
+        "https://plugins.trac.wordpress.org/browser/gdpr-framework/tags/2.5.3/src/DataSubject/DataRepository.php#L135"
+      ],
+      "published": "2026-12-05T03:19:44.723"
+    },
+    {
+      "id": "CVE-2026-139939",
+      "description": "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://www.facebook.com/security/advisories/cve-2026-139939"
+      ],
+      "published": "2026-12-05T03:19:46.380"
+    },
+    {
+      "id": "CVE-2026-143402",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nerofs: hold real inodes for shared files\n\nEROFS page cache sharing uses shared inodes. However, a mmaped VMA\nkeeps the shared file even after the corresponding fd is closed, while\ncurrently the real inode is never held by any refer",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/6d522543220915cbe36948730d006c88d993fa45",
+        "https://git.kernel.org/stable/c/7259fb011c14977661b7a4680886b466a3089ea7"
+      ],
+      "published": "2026-12-05T03:19:50.317"
+    },
+    {
+      "id": "CVE-2026-143403",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: fail the mount when $MFT's data size exceeds its allocation\n\nntfs_read_inode_mount() takes $MFT's i_size from data_size without\nchecking it against allocated_size, unlike the resident case in\nntfs_read_locked_inode().  mft re",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/6aa650510f6607b6df8b0626f6370ca47da68eee",
+        "https://git.kernel.org/stable/c/82a5e003ef09113c10b791d687297ef455bb1552"
+      ],
+      "published": "2026-12-05T03:19:50.447"
+    },
+    {
+      "id": "CVE-2026-143404",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmfd: tps65217: Fix NULL pointer dereference on IRQ init failure\n\ntps65217_probe() ignores the return value of tps65217_irq_init(), so\nwhen the irq domain creation fails the probe still completes and the\ndriver ends up bound with a ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/0473a5b0663663b75573bf284beb77459e07c461",
+        "https://git.kernel.org/stable/c/39be48ca2c2cee1b45783d8936aaa64c3fca1c78",
+        "https://git.kernel.org/stable/c/63d3cd4810577cb5c84816c3a1397a9acbf4e6fe"
+      ],
+      "published": "2026-12-05T03:19:50.553"
+    },
+    {
+      "id": "CVE-2026-143405",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi: npcm-fiu: limit UMA data_size to the 16-byte staging buffer\n\nnpcm_fiu_uma_read() and npcm_fiu_uma_write() use a 16-byte on-stack\nstaging buffer (u32 data_reg[4]) and move data_size bytes to or from\nit. data_size comes straight",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/07b9c1c9c9cac5e80725e1822631091d2a31681f",
+        "https://git.kernel.org/stable/c/2df0db1ab5e8b586f89920da72cfeffcac4d14ba",
+        "https://git.kernel.org/stable/c/320a86166cf323a982255b6af5c86325f5be2f1c"
+      ],
+      "published": "2026-12-05T03:19:50.693"
+    },
+    {
+      "id": "CVE-2026-143406",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi: jcore: fix divide-by-zero when speed_hz is zero\n\njcore_spi_baudrate() computes hw->clock_freq / 2 / speed without\nvalidating speed. The SPI core fills transfer.speed_hz from\nspi->max_speed_hz when it is zero, and jcore_spi_pro",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/10982e43876212fe06ec00cff936b0569e5ab7ee",
+        "https://git.kernel.org/stable/c/1b8f9d14d2961f894035e3246307cf32fca52c30",
+        "https://git.kernel.org/stable/c/7db773075501248893c22b11bedc6745d6d0be45"
+      ],
+      "published": "2026-12-05T03:19:50.840"
+    },
+    {
+      "id": "CVE-2026-143407",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto: qat - fix use of destroyed vf2pf_lock on VF restart\n\nadf_dev_stop_async() sends the RESTARTING_COMPLETE message after\nadf_dev_down() has returned, but adf_dev_down() already destroyed the\nlock that message takes.\n\nBoth run ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/0ef0d14f1b2641e274599c82e639f50facac2d8d",
+        "https://git.kernel.org/stable/c/335a0eaaa0d72197c52ba7230c869ef587904109",
+        "https://git.kernel.org/stable/c/3377a6a9ebb921829767524bf801b720c822b51d"
+      ],
+      "published": "2026-12-05T03:19:50.980"
+    },
+    {
+      "id": "CVE-2026-143408",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto: qat - initialise state_lock on every path in adf_devmgr_add_dev()\n\nstate_lock is initialised at the end of adf_devmgr_add_dev(), but the VF\non host path whose id mapping already exists returns earlier via\n'goto unlock'. Tha",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/2bd1bac960fae5d723dc8e8ae4b86035530879bd",
+        "https://git.kernel.org/stable/c/486ed582d83aa64c4f7c25823944ea761c5d0036",
+        "https://git.kernel.org/stable/c/4ad7c1bd5f3dcd3fd6efbb068d6ee2a68dddfece"
+      ],
+      "published": "2026-12-05T03:19:51.107"
+    },
+    {
+      "id": "CVE-2026-143410",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfbdev: ssd1307fb: check for fb_deferred_io_init() error\n\nfb_deferred_io_init() allocates deferred I/O state, populating\ninfo->fbdefio_state, or leaving it NULL if an error occurs.\n\nCurrently ssd1307fb_probe() ignores its return val",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/50511d21a6c539f517fcbe061782632a0bb47118",
+        "https://git.kernel.org/stable/c/51d8437aff718696241a8ba7aaa67a2d0bab2a38",
+        "https://git.kernel.org/stable/c/55ac00e3188dee33b091bc016068ece03f5d34ac"
+      ],
+      "published": "2026-12-05T03:19:51.393"
+    },
+    {
+      "id": "CVE-2026-143411",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nplatform/x86/amd/pmf: Validate the APTS state index\n\nThe static slider APTS state index is supplied by the BIOS as an 8-bit\nvalue, but apts_config_store contains only APTS_MAX_STATES entries. An\ninvalid firmware value can therefore",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/0beb6ba8c6b5b50be88a037392eb4693dd6e44ba",
+        "https://git.kernel.org/stable/c/192dddd5aa45166450820cef16521bdf23976a73",
+        "https://git.kernel.org/stable/c/c83b7320a4a35697847cc1fd11a24986d4061628"
+      ],
+      "published": "2026-12-05T03:19:51.523"
+    },
+    {
+      "id": "CVE-2026-143412",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmailbox: bcm74110: Cap rx_svc_init_list growth to prevent PMC-induced OOM\n\nbcm74110_rx_push_init_msg() allocates a GFP_ATOMIC struct for every\nBCM_MSG_SVC_INIT word received from the PMC co-processor and appends it\nto rx_svc_init_l",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/9db206e80d084988ff5c58ebd74a26b98335fc85",
+        "https://git.kernel.org/stable/c/a0fff512d8fceed8274d526837eda2e2e90aa271",
+        "https://git.kernel.org/stable/c/eb2ee504757674450a5e03e36e6b9340f064e599"
+      ],
+      "published": "2026-12-05T03:19:51.657"
+    }
+  ]
+}
