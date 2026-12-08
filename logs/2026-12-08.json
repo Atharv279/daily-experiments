@@ -1,0 +1,353 @@
+{
+  "timestamp": "2026-12-08T03:39:21.093564+00:00",
+  "scan_id": "3764c54efe",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 7,
+      "MEDIUM": 12
+    },
+    "top_cwes": [
+      [
+        "CWE-347",
+        3
+      ],
+      [
+        "CWE-400",
+        2
+      ],
+      [
+        "CWE-770",
+        2
+      ],
+      [
+        "CWE-918",
+        2
+      ],
+      [
+        "CWE-862",
+        1
+      ]
+    ],
+    "threat_index": 329.5,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 329.5,
+        "yesterday": 126.3,
+        "change_pct": 160.9
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-137701",
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so a rewritten user ID names the signer of a genuine signature.\n\nA key block's primary user ID is the first user ID packet in the block, whatever it says. A user ID is tied to the key",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "cwes": [
+        "CWE-347"
+      ],
+      "references": [
+        "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/503ab4d46ac8d6934cbdd074bd9daedebff6fdf0.patch",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+      ],
+      "published": "2026-12-06T00:17:24.963"
+    },
+    {
+      "id": "CVE-2026-145581",
+      "description": "Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environment role can open a WebSocket upgrade to /api/containers/{id}/exec with user=ro",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/Finsys/dockhand/security/advisories/GHSA-8mxv-qwjg-g2vc",
+        "https://www.vulncheck.com/advisories/dockhand-before-1.0.43-missing-authorization-via-websocket-terminal-exec-path"
+      ],
+      "published": "2026-12-06T01:18:10.153"
+    },
+    {
+      "id": "CVE-2026-145578",
+      "description": "Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands by crafting Docker network names evaluated by the self-update helper. In the Enterprise edition, users granted networks:create and networks:connect can attach a",
+      "severity": "HIGH",
+      "score": 8.0,
+      "cwes": [
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/Finsys/dockhand/security/advisories/GHSA-vqp3-34mh-9g7p",
+        "https://www.vulncheck.com/advisories/dockhand-1.0.18-before-1.0.50-command-injection-via-network-name-in-self-update"
+      ],
+      "published": "2026-12-06T01:18:09.620"
+    },
+    {
+      "id": "CVE-2026-134725",
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl die on malformed messages in verify and decrypt instead of returning an error.\n\nverify and decrypt, and handle which calls them, use packets from the message and from the decrypted content as the expected kind without checking what they are. A signature w",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-248"
+      ],
+      "references": [
+        "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/5d1d3bc5d1d74f7abb0cbddddf7863b026b51da7.patch",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+      ],
+      "published": "2026-12-06T00:17:23.643"
+    },
+    {
+      "id": "CVE-2026-134729",
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl accept a signature over text to which trailing whitespace has been added, as verify tries the hash with and without it.\n\nFor a text signature, verify hashes the data twice, with and without whitespace at the end of each line removed, and accepts the signa",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-347"
+      ],
+      "references": [
+        "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/d7ba121dc26101b7786e06b33fa9b751658e23b5.patch",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+      ],
+      "published": "2026-12-06T00:17:24.633"
+    },
+    {
+      "id": "CVE-2026-134760",
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl report a valid signature for data the signer did not sign when the input to verify carries a signed message of its own.\n\nverify, and handle which calls it, hash the data carried next to the signature whenever the input has any. Data or Files given with a ",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-347"
+      ],
+      "references": [
+        "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/bfd1d7dc396e7f32d750bc5d09531d981b7a19e6.patch",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Message.pm"
+      ],
+      "published": "2026-12-06T00:17:24.743"
+    },
+    {
+      "id": "CVE-2026-134869",
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a signed and encrypted message cannot be verified.\n\npgplet --decrypt prints the text decrypt returns, which it does whether or not the signature on it is good. The warning for a sign",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-392",
+        "CWE-393"
+      ],
+      "references": [
+        "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/2560a40d922679b67ec0131e26b57f418377e6ef.patch",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/bin/pgplet",
+        "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+      ],
+      "published": "2026-12-06T00:17:24.853"
+    },
+    {
+      "id": "CVE-2026-145589",
+      "description": "Crawl4AI before 0.9.6 declares a brotli>=1.1.0 dependency that permits, and its Docker image ships, brotli versions affected by CVE-2026-111497, an out-of-bounds write in the Brotli decoder. A malicious web server that Crawl4AI crawls can return a crafted Content-Encoding: br response that aiohttp d",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-phmg-6873-j3gj",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-vulnerable-brotli-decoder-dependency-out-of-bounds-write",
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-phmg-6873-j3gj"
+      ],
+      "published": "2026-12-06T01:18:11.837"
+    },
+    {
+      "id": "CVE-2026-145582",
+      "description": "Crawl4AI before 0.9.6 contains a denial of service vulnerability that allows authenticated API clients to exhaust browser page permits by setting an unbounded screenshot_wait_for value. Attackers can send 40 POST /screenshot requests with huge wait times to block all crawls, screenshots, and PDFs fo",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-400"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-7628-8pmq-4xhq",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-denial-of-service-via-unbounded-screenshot-wait-for",
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-7628-8pmq-4xhq"
+      ],
+      "published": "2026-12-06T01:18:10.353"
+    },
+    {
+      "id": "CVE-2026-145584",
+      "description": "Crawl4AI before 0.9.6 contains a denial of service vulnerability that allows authenticated API clients to stall the Docker server by setting fetch_ssl_certificate in crawl requests. SSLCertificate.from_url() runs blocking socket and TLS handshake calls on the single asyncio event loop, so crawls tar",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-400"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-363x-fqh9-cvp2",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-denial-of-service-via-fetch-ssl-certificate-event-loop-blocking",
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-363x-fqh9-cvp2"
+      ],
+      "published": "2026-12-06T01:18:10.747"
+    },
+    {
+      "id": "CVE-2026-145585",
+      "description": "Crawl4AI before 0.9.6 contains a denial of service vulnerability in the Docker API server's BodySizeLimitMiddleware, which only enforces limits.max_body_bytes against the Content-Length header. Authenticated attackers can send oversized bodies with chunked transfer encoding to endpoints like POST /c",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-3q59-v69g-m9vc",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-denial-of-service-via-chunked-request-bodies"
+      ],
+      "published": "2026-12-06T01:18:10.977"
+    },
+    {
+      "id": "CVE-2026-145587",
+      "description": "Crawl4AI before 0.9.6 contains an uncontrolled resource consumption vulnerability in AsyncUrlSeeder and DomainMapper that allows hostile sites to exhaust memory through unbounded sitemap index following. Attackers can serve self-referencing sitemap indexes or gzip bombs to seeding jobs, causing endl",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-409"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-8x85-mx8f-wj4v",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-denial-of-service-via-asyncurlseeder-sitemap-index-following",
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-8x85-mx8f-wj4v"
+      ],
+      "published": "2026-12-06T01:18:11.453"
+    },
+    {
+      "id": "CVE-2026-145588",
+      "description": "Crawl4AI Docker server before 0.9.6 contains a memory exhaustion vulnerability that allows authenticated API clients to crash workers by passing unchecked DefaultMarkdownGenerator options to html2text. Attackers can set the internal blockquote counter to a huge value via /crawl, /crawl/stream, /craw",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-jfhw-vrxg-wpcw",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-memory-exhaustion-via-defaultmarkdowngenerator-options"
+      ],
+      "published": "2026-12-06T01:18:11.647"
+    },
+    {
+      "id": "CVE-2026-145586",
+      "description": "Crawl4AI before 0.9.6 Docker API server contains an information disclosure vulnerability that allows authenticated API clients to inherit another client's declarative hooks left attached to the shared pooled crawler. Attackers can crawl a URL they control after another client's hooked crawl to recei",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-x4gh-gvcx-p9gp",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-cross-client-hook-leakage-via-pooled-crawler",
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-x4gh-gvcx-p9gp"
+      ],
+      "published": "2026-12-06T01:18:11.250"
+    },
+    {
+      "id": "CVE-2026-145363",
+      "description": "VideoLAN libdca through 0.0.7 contains an out-of-bounds read vulnerability in bitstream_fill_current() because the bitstream reader lacks end-of-buffer tracking. Attackers can supply a crafted DTS frame whose header fields demand excess bits, causing heap over-reads in dca_subframe_header() and dca_",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-125"
+      ],
+      "references": [
+        "https://code.videolan.org/videolan/libdca",
+        "https://code.videolan.org/videolan/libdca/-/blob/95c4bd8baee808ec563120f463111e2cd6cd240e/libdca/bitstream.c#L51-L66",
+        "https://github.com/ojaneri/security-advisories/blob/main/advisories/libdca-bitstream-oob-read.md"
+      ],
+      "published": "2026-12-06T01:18:09.267"
+    },
+    {
+      "id": "CVE-2026-145362",
+      "description": "VideoLAN libdca through 0.0.7 contains an out-of-bounds read vulnerability in dca_subframe_header() in parse.c that allows attackers to read outside the scale_factor_quant6 table via unchecked differential scale sums. Attackers can supply a crafted DTS frame driving scale_sum above 63 or below 0 to ",
+      "severity": "MEDIUM",
+      "score": 4.4,
+      "cwes": [
+        "CWE-129"
+      ],
+      "references": [
+        "https://code.videolan.org/videolan/libdca",
+        "https://code.videolan.org/videolan/libdca/-/blob/95c4bd8baee808ec563120f463111e2cd6cd240e/libdca/parse.c#L580-L621",
+        "https://github.com/ojaneri/security-advisories/blob/main/advisories/libdca-scalefactor-oob-read.md"
+      ],
+      "published": "2026-12-06T01:18:09.067"
+    },
+    {
+      "id": "CVE-2025-71479",
+      "description": "pyLoad before 0.5.0b3.dev89 contains a log injection vulnerability in the /json/add_package API because newline characters in the add_name parameter are not escaped when the 'Added package' log entry is written. Authenticated users with add packages permission can embed newline-delimited fake entrie",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-117"
+      ],
+      "references": [
+        "https://github.com/pyload/pyload/security/advisories/GHSA-3wwm-hjv7-23r3",
+        "https://www.vulncheck.com/advisories/pyload-before-0.5-0b3-dev89-log-injection-via-json-add-package-add-name",
+        "https://github.com/pyload/pyload/security/advisories/GHSA-3wwm-hjv7-23r3"
+      ],
+      "published": "2026-12-06T01:17:10.143"
+    },
+    {
+      "id": "CVE-2026-145583",
+      "description": "Crawl4AI before 0.9.6 contains a resource exhaustion vulnerability in its Docker API server that allows authenticated clients to grow server memory without limit by sending rejected /crawl requests. Attackers can repeatedly submit POST /crawl requests for blocked URLs whose active-request records ar",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-401"
+      ],
+      "references": [
+        "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-2prc-jrcf-ccrm",
+        "https://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-memory-exhaustion-via-rejected-crawl-requests"
+      ],
+      "published": "2026-12-06T01:18:10.557"
+    },
+    {
+      "id": "CVE-2026-145579",
+      "description": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL safety checks by using hostnames resolving to private addresses. Attackers can configure webhook, ntfy, Gotify, or Apprise channels with a rebinding hostname to r",
+      "severity": "MEDIUM",
+      "score": 4.1,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/Finsys/dockhand/security/advisories/GHSA-rw9p-wgwm-pp4v",
+        "https://www.vulncheck.com/advisories/dockhand-before-1.0.58-ssrf-via-dns-rebinding-in-notification-url-checks"
+      ],
+      "published": "2026-12-06T01:18:09.800"
+    },
+    {
+      "id": "CVE-2026-145580",
+      "description": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows users with settings:edit permission to reach internal hosts by supplying unvalidated SMTP hosts. Attackers can set the SMTP host in src/lib/server/notifications/smtp.ts to internal or cloud metadata addresses, le",
+      "severity": "MEDIUM",
+      "score": 4.1,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/Finsys/dockhand/security/advisories/GHSA-m325-jpjj-xwrw",
+        "https://www.vulncheck.com/advisories/dockhand-before-1.0.58-ssrf-via-smtp-notification-host-setting",
+        "https://github.com/Finsys/dockhand/security/advisories/GHSA-m325-jpjj-xwrw"
+      ],
+      "published": "2026-12-06T01:18:09.980"
+    }
+  ]
+}
