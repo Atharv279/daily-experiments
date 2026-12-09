@@ -1,0 +1,341 @@
+{
+  "timestamp": "2026-12-09T00:50:47.839409+00:00",
+  "scan_id": "c0e2218669",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 5,
+      "HIGH": 3,
+      "MEDIUM": 3,
+      "UNKNOWN": 9
+    },
+    "top_cwes": [
+      [
+        "CWE-77",
+        5
+      ],
+      [
+        "CWE-74",
+        3
+      ],
+      [
+        "CWE-78",
+        3
+      ],
+      [
+        "CWE-20",
+        2
+      ],
+      [
+        "CWE-1236",
+        1
+      ]
+    ],
+    "threat_index": 302.2,
+    "critical_count": 5
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 302.2,
+        "yesterday": 329.5,
+        "change_pct": -8.3
+      },
+      "critical_count": {
+        "today": 5,
+        "yesterday": 1,
+        "change_pct": 400.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-145767",
+      "description": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be used",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-74",
+        "CWE-77"
+      ],
+      "references": [
+        "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formAccept",
+        "https://vuldb.com/cve/CVE-2026-145767",
+        "https://vuldb.com/submit/1090060"
+      ],
+      "published": "2026-12-07T00:18:34.550"
+    },
+    {
+      "id": "CVE-2026-145768",
+      "description": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public ",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formAutoFWupgrade",
+        "https://vuldb.com/cve/CVE-2026-145768",
+        "https://vuldb.com/submit/1090061"
+      ],
+      "published": "2026-12-07T00:18:34.837"
+    },
+    {
+      "id": "CVE-2026-145769",
+      "description": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been pu",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlanMP",
+        "https://vuldb.com/cve/CVE-2026-145769",
+        "https://vuldb.com/submit/1090062"
+      ],
+      "published": "2026-12-07T01:17:31.363"
+    },
+    {
+      "id": "CVE-2026-145770",
+      "description": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. The exploit is public",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-74",
+        "CWE-77"
+      ],
+      "references": [
+        "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlbasic",
+        "https://vuldb.com/cve/CVE-2026-145770",
+        "https://vuldb.com/submit/1090063"
+      ],
+      "published": "2026-12-07T01:17:31.663"
+    },
+    {
+      "id": "CVE-2026-145771",
+      "description": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released to",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlbasic5G",
+        "https://vuldb.com/cve/CVE-2026-145771",
+        "https://vuldb.com/submit/1090064"
+      ],
+      "published": "2026-12-07T01:17:31.980"
+    },
+    {
+      "id": "CVE-2026-143466",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: Remove IPV6_ADDRFORM.\n\nRecently, IPV6_ADDRFORM has received many AI-driven bug reports.\nFixing them properly would needlessly churn the fast paths in TCP\nand UDP.\n\nIPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,\nb",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/31c5ea8a3296e1486ac34bccea452bfe8c0bb1f9",
+        "https://git.kernel.org/stable/c/4856bd8d32c2a0344014e89a39739bb66045f1d1",
+        "https://git.kernel.org/stable/c/a4f8aa1c6107954e29cf400ef94a7faec82149a7"
+      ],
+      "published": "2026-12-07T02:18:14.260"
+    },
+    {
+      "id": "CVE-2026-143471",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipvs: fix problems during connection deletion\n\nSashiko reports for problem when deleting connections.\n\nIf connection timer expires, its callback can not be\nconcurrently running but if connection is deleted\nthe callback can be runni",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/485c027641e45ab1aecee9ec55d1b09950aacb77",
+        "https://git.kernel.org/stable/c/5ae07c10854f7ac38da02e8313a59dfcfeb44a61"
+      ],
+      "published": "2026-12-07T02:18:14.793"
+    },
+    {
+      "id": "CVE-2026-143475",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\naccel/rocket: Fix drm_mm UAF on close vs in-flight job\n\nThe drm_mm and its mutex live in rocket_file_priv, which\nrocket_postclose() frees on fd close.  But a BO held by an\nin-flight job is only freed after close, from the drm_sched",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/b06f7929cfc7da77eac093b7079afde864ac40e3",
+        "https://git.kernel.org/stable/c/c3fe8795ecd844d0bf76102217bec01cce01b715",
+        "https://git.kernel.org/stable/c/d3fb99546e1c7032a60b07ef43a628daa8d72017"
+      ],
+      "published": "2026-12-07T02:18:15.237"
+    },
+    {
+      "id": "CVE-2026-145763",
+      "description": "A vulnerability was determined in osTicket up to 1.17.8/1.18.4. This affects the function CsvExporter::escape of the file include/class.export.php of the component CSV Export Handler. This manipulation causes csv injection. The attack may be initiated remotely. The exploit has been publicly disclose",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-1236"
+      ],
+      "references": [
+        "https://github.com/osTicket/osTicket/",
+        "https://github.com/osTicket/osTicket/commit/cc4c516054b64186f0017b1244acc73c5e0483e4",
+        "https://github.com/osTicket/osTicket/pull/7034"
+      ],
+      "published": "2026-12-07T00:18:33.970"
+    },
+    {
+      "id": "CVE-2026-145772",
+      "description": "A weakness has been identified in elunez eladmin up to 2.7. Affected is the function getAdminFilePath/getFrontFilePath of the file GenUtil.java of the component eladmin-generator. This manipulation of the argument moduleName/path/apiPath causes path traversal. The attack may be initiated remotely. T",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://gist.github.com/meikeneng/eecf22a51199aa7abd81d7fa0a21c533",
+        "https://github.com/elunez/eladmin/",
+        "https://github.com/elunez/eladmin/commit/3f10d8eeb78c26fcb8eaf2c646a5655466ec9de0"
+      ],
+      "published": "2026-12-07T01:17:32.290"
+    },
+    {
+      "id": "CVE-2026-145766",
+      "description": "A flaw has been found in jobic10 student-management-using-django up to 066dcaeffc52fe52e9279d93e2a00c15909544ae. This issue affects the function EditResultView.post of the file main_app/EditResultView.py of the component Result Management. This manipulation of the argument student causes improper au",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-266",
+        "CWE-285"
+      ],
+      "references": [
+        "https://github.com/jobic10/student-management-using-django/",
+        "https://github.com/jobic10/student-management-using-django/commit/93354d0aa1b55c81222db79e31068d4cac472a16",
+        "https://github.com/jobic10/student-management-using-django/issues/18"
+      ],
+      "published": "2026-12-07T00:18:34.273"
+    },
+    {
+      "id": "CVE-2026-144700",
+      "description": "In affected versions of Octopus Server, insufficient validation of login usernames when Active Directory authentication is enabled would allow an unauthenticated user to control which server Octopus Server contacted during login. This could result in internal network reconnaissance and exposure of t",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-20"
+      ],
+      "references": [
+        "https://advisories.octopus.com/post/2026/sa2026-31"
+      ],
+      "published": "2026-12-07T00:18:33.817"
+    },
+    {
+      "id": "CVE-2026-103639",
+      "description": "Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and Privilege Escalation.\n\nThis issue affects Genian ZTNA V6.0: from Genian ZTNA 6.0.26 LTS Release(Revision 129270) before Genian ZTNA 6.0.26 LTS Release(Revision 151669), from Genian ZTNA 6.0.35 LTS Re",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-20"
+      ],
+      "references": [
+        "https://docs.genians.com/nac/6.0/release/ko/advisories/GZ-SA-2026-004.html",
+        "https://github.com/genians/security-research/security/advisories/GHSA-28jg-9x3h-w28j",
+        "https://www.cve.org/CVERecord?id=CVE-2026-103639"
+      ],
+      "published": "2026-12-07T02:18:13.197"
+    },
+    {
+      "id": "CVE-2026-143467",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvhost: split out-of-order used ring batches at every wrap\n\nWhen a completion batch larger than the remaining space in the used\nring is added without VIRTIO_F_IN_ORDER, vhost_add_used_n_ooo() splits\nit at the ring boundary only once",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/13226cacd346efcb8b8c5b1fd4898f793b9a6882",
+        "https://git.kernel.org/stable/c/5570a998b884c988dbe105430d7e2d8e9411e37e",
+        "https://git.kernel.org/stable/c/9772f33db33cc4535756cfb73a08b3ca0fe934c1"
+      ],
+      "published": "2026-12-07T02:18:14.390"
+    },
+    {
+      "id": "CVE-2026-143468",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: usb: lan78xx: let unregister_netdev() stop phylink\n\nlan78xx_disconnect() stops phylink before unregistering the net device.\nphylink_start() is only called from lan78xx_open(), so when the device is\nunplugged before the interfa",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/804e9f713633e25d903690fa712d7dc995d370bf",
+        "https://git.kernel.org/stable/c/9280128245612b30ca4a238daa6a777b0f4e583e",
+        "https://git.kernel.org/stable/c/fbaa4b7774bb079f004dd5d7cefb8ae946b69db9"
+      ],
+      "published": "2026-12-07T02:18:14.490"
+    },
+    {
+      "id": "CVE-2026-143469",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/shmem: don't drop a folio whose swap write failed\n\nshmem_swapin_folio() drops a large folio that does not fit the mapping\nfrom the swap cache if the folio is neither dirty nor under writeback.\nThe folio can belong to another fil",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/1fd43cb096f3f9ce1e3e5e25ff2c991f3f2c7c17",
+        "https://git.kernel.org/stable/c/e3464357e282d164ce873bfb4e259996cea3a564"
+      ],
+      "published": "2026-12-07T02:18:14.590"
+    },
+    {
+      "id": "CVE-2026-143470",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipvs: avoid stack overflow from recursive connection expiration\n\nWhen a controlled IPVS connection expires, its controller may be expired\nsynchronously if it has no remaining controlled connections. A chain of\ncontrolled connection",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/3fdd20c047683c46683163b7b5af0d4177a2918c",
+        "https://git.kernel.org/stable/c/d4e4cd04de2c47ed05f837a26edd20c56be3f097"
+      ],
+      "published": "2026-12-07T02:18:14.690"
+    },
+    {
+      "id": "CVE-2026-143472",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ni40e: avoid resetting BQL state when freeing temporary Tx rings in set_ringparam\n\nTemporary Tx rings built by i40e_set_ringparam() while resizing\ndescriptor counts are shallow struct copies of the live vsi->tx_rings[]\nentries, so t",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/2a4cdc0bf6229fe87b601d6812682e68c94a2e0e",
+        "https://git.kernel.org/stable/c/a7cd7650d10dae35d4aeace96caaeddfb037effe",
+        "https://git.kernel.org/stable/c/e3916fa03f4d300be91468a7b7a608d38b6b3277"
+      ],
+      "published": "2026-12-07T02:18:14.913"
+    },
+    {
+      "id": "CVE-2026-143473",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpiolib: free the label of lines released after their chip was removed\n\ngpiod_free_commit() drops the consumer label only while the chip is\nstill there. A line that user space keeps requested across\ngpiochip_remove() is released wh",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/1b5732ac09f41966b2599d908778f8d843f510b3",
+        "https://git.kernel.org/stable/c/4bc5e234e10866ebaad01ce11ed08f64333dcac0",
+        "https://git.kernel.org/stable/c/ac2946fe50c0aa4d211ec1157da7c0335b12cc57"
+      ],
+      "published": "2026-12-07T02:18:15.027"
+    },
+    {
+      "id": "CVE-2026-143474",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpiolib: don't overwrite the entire flags field in gpiod_free_commit()\n\nUse set_mask_bits() to clear all request-related flags in one go\ninstead of risking racing with concurrent users and overwriting any\nchanges they could have do",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [
+        "https://git.kernel.org/stable/c/63d7aedf6add8a24415af4c010588f63fa7296ab",
+        "https://git.kernel.org/stable/c/7a50ca796e49173a0f9c2b19f34dfc67de8a4d62",
+        "https://git.kernel.org/stable/c/9a53fd19aef07d061c3de24460d0f478ee426539"
+      ],
+      "published": "2026-12-07T02:18:15.133"
+    }
+  ]
+}
