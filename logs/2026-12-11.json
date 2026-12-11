@@ -1,0 +1,316 @@
+{
+  "timestamp": "2026-12-11T01:39:57.573208+00:00",
+  "scan_id": "c7c7126578",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 9,
+      "MEDIUM": 5,
+      "LOW": 3,
+      "UNKNOWN": 2
+    },
+    "top_cwes": [
+      [
+        "CWE-79",
+        5
+      ],
+      [
+        "CWE-78",
+        3
+      ],
+      [
+        "CWE-94",
+        2
+      ],
+      [
+        "CWE-22",
+        2
+      ],
+      [
+        "CWE-89",
+        1
+      ]
+    ],
+    "threat_index": 315.1,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 315.1,
+        "yesterday": 355.0,
+        "change_pct": -11.2
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 3,
+        "change_pct": -66.7
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-118044",
+      "description": "The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statements, allowing unauthenticated attackers to delete columns from and rename arbitra",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-89"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/566360c0-665a-477f-a86e-3a5795e09fda/"
+      ],
+      "published": "2026-12-09T07:19:12.947"
+    },
+    {
+      "id": "CVE-2025-71481",
+      "description": "Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.superAuth and superUserAuth that accepts the stored superuser password hash from super.json as a valid password. Attackers who obtain the hash, such as by reading super.json through a file disclosure flaw, can log in",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-836"
+      ],
+      "references": [
+        "https://github.com/eric-m-holub/shinobreach",
+        "https://gitlab.com/Shinobi-Systems/Shinobi",
+        "https://gitlab.com/Shinobi-Systems/Shinobi/-/blob/92d34a6337eb735d52f23de1ab72abcdcccb9b83/libs/auth.js#L231-280"
+      ],
+      "published": "2026-12-09T07:19:06.533"
+    },
+    {
+      "id": "CVE-2026-101332",
+      "description": "The BackWPup  WordPress plugin before 5.7.9 does not avoid storing a reusable administrator authentication cookie in the database included in its backups, allowing unauthenticated attackers who can download a backup on servers that ignore .htaccess to forge an administrator session when a non-defaul",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/e7b2f4f8-6ff4-49fe-a8b2-b924fc03b6c5/"
+      ],
+      "published": "2026-12-09T07:19:07.350"
+    },
+    {
+      "id": "CVE-2026-103698",
+      "description": "The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not require authentication on its quarantine-restore functionality and can be made to disclose an administrator's internal access token to unauthenticated users, allowing an unauthenticated attacker to restore pr",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-94"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/02f158ed-5320-4eb3-b518-16a30bf38094/"
+      ],
+      "published": "2026-12-09T07:19:08.183"
+    },
+    {
+      "id": "CVE-2026-103699",
+      "description": "The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not use WordPress nonces and builds its own anti-CSRF token from a client-supplied header without a trusted-proxy check, allowing an unauthenticated attacker to forge a token that is accepted in an administrator'",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-352"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/b2b7ec60-dd86-4547-b125-f52c52e6aaba/"
+      ],
+      "published": "2026-12-09T07:19:08.333"
+    },
+    {
+      "id": "CVE-2024-58345",
+      "description": "OS Command Injection Vulnerability in Hitachi Storage Navigator.\n\nThis issue affects Hitachi Virtual Storage Platform G1000, G1500, F1500: before DKCMAIN 80-06-95-00/00, SVP 80-06-90/00; Hitachi Virtual Storage Platform 5100, 5500, 5100H, 5500H, 5200, 5600, 5200H, 5600H: before DKCMAIN 90-09-23-00/0",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-78"
+      ],
+      "references": [
+        "https://www.hitachi.com/products/it/storage-solutions/sec_info/2026/2026_325.html"
+      ],
+      "published": "2026-12-09T07:19:05.293"
+    },
+    {
+      "id": "CVE-2024-58346",
+      "description": "OS Command Injection Vulnerability in Hitachi Storage Navigator.\n\nThis issue affects Hitachi Virtual Storage Platform G1000, G1500, F1500: before DKCMAIN 80-06-96-00/00, SVP 80-06-91/00; Hitachi Virtual Storage Platform 5100, 5500, 5100H, 5500H, 5200, 5600, 5200H, 5600H: before DKCMAIN 90-09-24-00/0",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-78"
+      ],
+      "references": [
+        "https://www.hitachi.com/products/it/storage-solutions/sec_info/2026/2026_326.html"
+      ],
+      "published": "2026-12-09T07:19:05.580"
+    },
+    {
+      "id": "CVE-2024-58347",
+      "description": "OS Command Injection Vulnerability in Hitachi Storage Navigator.\n\nThis issue affects Hitachi Virtual Storage Platform G100, G200, G400, G600, G800, F400, F600, F800: before DKCMAIN 83-06-23-X0/00, SVP 83-06-24-X0/00; Hitachi Virtual Storage Platform G130, G150, G350, G370, G700, G900, F350, F370, F7",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-78"
+      ],
+      "references": [
+        "https://www.hitachi.com/products/it/storage-solutions/sec_info/2026/2026_327.html"
+      ],
+      "published": "2026-12-09T07:19:05.793"
+    },
+    {
+      "id": "CVE-2026-117589",
+      "description": "The Flying Scripts: Delay JavaScript to Improve Site Speed & Performance WordPress plugin before 1.2.6 does not properly sanitize and escape comment content, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks that execute in the browser of any visitor who views an affected",
+      "severity": "HIGH",
+      "score": 7.2,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/41829604-4e36-4fe2-a601-311c6c3d5f33/"
+      ],
+      "published": "2026-12-09T07:19:12.650"
+    },
+    {
+      "id": "CVE-2026-103700",
+      "description": "The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not escape stored firewall-definition data before rendering it on its own administration screen and does not use WordPress nonces, so an unauthenticated attacker who forges the Anti-Malware Security and Brute-For",
+      "severity": "HIGH",
+      "score": 7.1,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/f42884f1-c185-43da-b8e5-150920ccea58/"
+      ],
+      "published": "2026-12-09T07:19:08.483"
+    },
+    {
+      "id": "CVE-2026-111963",
+      "description": "The Total Upkeep  WordPress plugin before 1.17.5 does not validate or contain file paths supplied by the remote source of a Direct Transfer migration before writing the received files to disk, allowing a malicious or compromised migration source to write arbitrary files anywhere the web server can w",
+      "severity": "MEDIUM",
+      "score": 6.6,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/3252cc2e-b8a1-486d-82a1-62c27face868/"
+      ],
+      "published": "2026-12-09T07:19:11.040"
+    },
+    {
+      "id": "CVE-2026-111964",
+      "description": "The Total Upkeep  WordPress plugin before 1.17.5 does not validate a value it receives from a remote migration source before writing it into the site's main configuration file, allowing a malicious or compromised source to inject arbitrary PHP code that then executes persistently on the destination ",
+      "severity": "MEDIUM",
+      "score": 6.6,
+      "cwes": [
+        "CWE-94"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/ae020e8f-e9ea-46d9-8666-9fca52fc6d87/"
+      ],
+      "published": "2026-12-09T07:19:11.197"
+    },
+    {
+      "id": "CVE-2025-71480",
+      "description": "Shinobi before commit 92d34a63 contains a path traversal vulnerability in the HLS stream API route in libs/webServerStreamPaths.js that allows authenticated attackers to read arbitrary files via the :file parameter. Low-privileged accounts permitted to watch a monitor's stream can send encoded ..%2f",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/eric-m-holub/shinobreach",
+        "https://gitlab.com/Shinobi-Systems/Shinobi",
+        "https://gitlab.com/Shinobi-Systems/Shinobi/-/blob/915642753ca899264ab5a2e505882cc3e58c148b/libs/webServerStreamPaths.js#L225-255"
+      ],
+      "published": "2026-12-09T07:19:06.223"
+    },
+    {
+      "id": "CVE-2025-9480",
+      "description": "Insecure Inherited Permissions in Hitachi Storage Navigator.\n\nThis issue affects Hitachi Virtual Storage Platform G130, G150, G350, G370, G700, G900, F350, F370, F700, F900: before DKCMAIN 88-08-18-xx/00, SVP 88-08-20-xx/00; Hitachi Virtual Storage Platform E390, E590, E790, E990, E1090, E390H, E590",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-277"
+      ],
+      "references": [
+        "https://www.hitachi.com/products/it/storage-solutions/sec_info/2026/2026_328.html"
+      ],
+      "published": "2026-12-09T07:19:06.770"
+    },
+    {
+      "id": "CVE-2026-102921",
+      "description": "The Mailchimp for WooCommerce WordPress plugin before 6.4 does not verify that a request comes from the owner of an email address before recording a subscribed marketing-consent status for it, allowing unauthenticated attackers to opt arbitrary email addresses into the store's Mailchimp audience.",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/1e2a722c-9f8c-45be-b474-61b8d9631e47/"
+      ],
+      "published": "2026-12-09T07:19:07.500"
+    },
+    {
+      "id": "CVE-2025-15717",
+      "description": "The UsersWP  WordPress plugin before 1.2.37 does not sanitise and escape the icon setting of its form builder fields before it is used in an admin page, which could allow high privilege users such as admin to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability is dis",
+      "severity": "LOW",
+      "score": 3.5,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/2d432fcb-8134-4eb9-b3e6-10f4acf3701d/"
+      ],
+      "published": "2026-12-09T07:19:06.020"
+    },
+    {
+      "id": "CVE-2026-113471",
+      "description": "The Depicter \u2014 Popup & Slider Builder WordPress plugin before 4.8.6 does not correctly prevent script elements from being stored in slider and popup documents when the site forbids unfiltered HTML: its input filtering can be bypassed with encoded markup or by choosing script as an element's tag, and",
+      "severity": "LOW",
+      "score": 3.5,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/d31079da-3ea7-46bb-8d79-1517de75768e/"
+      ],
+      "published": "2026-12-09T07:19:11.753"
+    },
+    {
+      "id": "CVE-2026-117590",
+      "description": "The Flying Scripts: Delay JavaScript to Improve Site Speed & Performance WordPress plugin before 1.2.7 does not properly escape one of its stored settings before printing it inside an inline script block on every front-end page, allowing high-privilege users such as administrators to inject arbitrar",
+      "severity": "LOW",
+      "score": 3.5,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/9194d41d-2794-45d6-9a58-29a42b32a3a4/"
+      ],
+      "published": "2026-12-09T07:19:12.800"
+    },
+    {
+      "id": "CVE-2026-111187",
+      "description": "Rejected reason: This CVE ID is a duplicate of CVE-2026-120505. Please use CVE-2026-120505 instead.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-09T07:19:10.593"
+    },
+    {
+      "id": "CVE-2026-111188",
+      "description": "Rejected reason: This CVE ID is a duplicate of CVE-2026-120506. Please use CVE-2026-120506 instead.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-09T07:19:10.720"
+    }
+  ]
+}
