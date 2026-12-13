@@ -1,0 +1,358 @@
+{
+  "timestamp": "2026-12-13T00:15:26.635618+00:00",
+  "scan_id": "dde8850a4f",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 5,
+      "MEDIUM": 14
+    },
+    "top_cwes": [
+      [
+        "CWE-863",
+        6
+      ],
+      [
+        "CWE-862",
+        3
+      ],
+      [
+        "CWE-835",
+        2
+      ],
+      [
+        "CWE-59",
+        2
+      ],
+      [
+        "CWE-639",
+        2
+      ]
+    ],
+    "threat_index": 308.7,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 308.7,
+        "yesterday": 264.2,
+        "change_pct": 16.8
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 2,
+        "change_pct": -50.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-149967",
+      "description": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another organization's site via",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/fosrl/pangolin/blob/1.26.0/server/routers/integration.ts#L707-L714",
+        "https://github.com/fosrl/pangolin/blob/1.26.0/server/routers/target/createTarget.ts#L289-L332",
+        "https://github.com/fosrl/pangolin/commit/bfe6dda7e8fdfa329ac9d8a9f5602701f5f43c3a"
+      ],
+      "published": "2026-12-11T00:17:17.340"
+    },
+    {
+      "id": "CVE-2026-149959",
+      "description": "Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users to open log and terminal WebSockets, reading pod logs and driving pod, node or ",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-1385"
+      ],
+      "references": [
+        "https://github.com/kite-org/kite/blob/v0.18.0/pkg/wsutil/wsutil.go#L36-L40",
+        "https://github.com/kite-org/kite/blob/v0.18.0/routes.go#L179-L188",
+        "https://github.com/kite-org/kite/commit/5173a680ce9ec79656a2109e56ba4b3d7a7b579e"
+      ],
+      "published": "2026-12-11T00:17:15.857"
+    },
+    {
+      "id": "CVE-2026-149952",
+      "description": "Pangolin 1.19.3 before 1.27.2 contains a missing authorization vulnerability in the /rdp, /ssh and /vnc browser gateway pages that trusts the client-supplied p-host header. Unauthenticated attackers who know a resource's domain can request the /rdp page with p-host set to it to obtain the decrypted ",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/browserGatewayTarget/getBrowserTarget.ts#L40-L80",
+        "https://github.com/fosrl/pangolin/blob/1.27.1/src/app/rdp/page.tsx#L14-L30",
+        "https://github.com/fosrl/pangolin/blob/1.27.1/src/lib/getBrowserTargetForRequest.ts#L7-L16"
+      ],
+      "published": "2026-12-11T00:17:14.473"
+    },
+    {
+      "id": "CVE-2026-149956",
+      "description": "aiortc before 1.17.0 contains an infinite loop vulnerability in decode_params() that allows remote WebRTC peers to exhaust memory by sending zero-length SCTP chunk parameters. Attackers completing the DTLS handshake can send a single INIT or RE-CONFIG packet with a zero-length parameter to block the",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-835"
+      ],
+      "references": [
+        "https://github.com/aiortc/aiortc/blob/1.16.0/src/aiortc/rtcsctptransport.py#L112-L119",
+        "https://github.com/aiortc/aiortc/commit/822dd8e6e6ce0813991505ee641b4c9629f455e9",
+        "https://github.com/aiortc/aiortc/releases/tag/1.17.0"
+      ],
+      "published": "2026-12-11T00:17:15.230"
+    },
+    {
+      "id": "CVE-2026-149957",
+      "description": "VoidAuth 1.18.1 before 1.19.2 contains an infinite loop vulnerability in its optional LDAP server where readLength() decodes four-byte BER lengths into negative values. Unauthenticated attackers can send a six-byte frame with length 0x80000000 before binding, causing processBuffer() to loop without ",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-835"
+      ],
+      "references": [
+        "https://github.com/voidauth/voidauth/blob/v1.19.1/server/ldap/ber.ts#L127-L141",
+        "https://github.com/voidauth/voidauth/blob/v1.19.1/server/ldap/server.ts#L152-L187",
+        "https://github.com/voidauth/voidauth/commit/f8a0df8f32589ba045687673b42fcfb56639a845"
+      ],
+      "published": "2026-12-11T00:17:15.487"
+    },
+    {
+      "id": "CVE-2026-149954",
+      "description": "smolvm before 1.36.0 contains a link following vulnerability in safe_unpack_skipping() that allows attackers to escape the extraction root via symlinks planted in earlier layers of multi-layer .smolmachine packs. Attackers can supply a crafted .smolmachine file whose .wh. whiteout or .wh..wh..opq ma",
+      "severity": "HIGH",
+      "score": 7.1,
+      "cwes": [
+        "CWE-59"
+      ],
+      "references": [
+        "https://github.com/smol-machines/smolvm/blob/v1.35.4/crates/smolvm-pack/src/extract.rs#L1132-L1152",
+        "https://github.com/smol-machines/smolvm/commit/d07406fb1eb6e3d87f9e7486f542974190b56e54",
+        "https://github.com/smol-machines/smolvm/commit/fd0d5d9568a27194cef1685b3cf2f7fece7ebcfc"
+      ],
+      "published": "2026-12-11T00:17:14.847"
+    },
+    {
+      "id": "CVE-2026-149950",
+      "description": "WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability in the AutoPostOnSocialMedia plugin endpoints post.json.php and autopost.json.php that accept any valid application token. Unauthenticated attackers can read the globalToken exposed by head.php and replay it with a same-sit",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/plugin/AutoPostOnSocialMedia/autopost.json.php#L15-L30",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/plugin/AutoPostOnSocialMedia/post.json.php#L16-L32",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/view/include/head.php#L195"
+      ],
+      "published": "2026-12-11T00:17:14.087"
+    },
+    {
+      "id": "CVE-2026-149955",
+      "description": "FreeScout before 1.8.248 contains an allocation of resources without limits vulnerability in the POST /polycast/receive endpoint that lets authenticated users grow the shared conv_view cache. Low-privileged attackers can send unique unvalidated conversation_id values to unboundedly expand the cache,",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://github.com/freescout-help-desk/freescout/blob/1.8.247/app/Providers/PolycastServiceProvider.php#L132-L145",
+        "https://github.com/freescout-help-desk/freescout/blob/1.8.247/app/Providers/PolycastServiceProvider.php#L192-L195",
+        "https://github.com/freescout-help-desk/freescout/commit/5d2f4a7d3f03828fcf4437575df4df69b2b02c69"
+      ],
+      "published": "2026-12-11T00:17:15.037"
+    },
+    {
+      "id": "CVE-2026-149960",
+      "description": "Authorizer 2.4.0-rc.5 before 2.4.8 contains an incorrect authorization vulnerability in the SCIM PATCH /scim/v2/Users/{id} endpoint that allows changing the global email of multi-organization users. Attackers holding one organization's SCIM token can set a shared user's email to an address they cont",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/authorizerdev/authorizer/blob/2.4.7/internal/http_handlers/scim/users.go#L364-L394",
+        "https://github.com/authorizerdev/authorizer/blob/2.4.7/internal/service/scim/scim.go#L285-L294",
+        "https://github.com/authorizerdev/authorizer/blob/2.4.7/internal/service/scim/scim.go#L861-L905"
+      ],
+      "published": "2026-12-11T00:17:16.037"
+    },
+    {
+      "id": "CVE-2026-149966",
+      "description": "Rejetto HFS 3.4.0 before 3.4.2 contains a stored cross-site scripting vulnerability that allows users with upload permission to bypass the upload approval check for active content when the fs-x-attributes module cannot load. Attackers, including anonymous users where uploads are public, can upload H",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/rejetto/hfs/blob/v3.4.1/src/fileAttr.ts#L40-L45",
+        "https://github.com/rejetto/hfs/blob/v3.4.1/src/serveFile.ts#L60-L63",
+        "https://github.com/rejetto/hfs/commit/96e4659362e4ac01714b295a895692cc156773b8"
+      ],
+      "published": "2026-12-11T00:17:17.170"
+    },
+    {
+      "id": "CVE-2026-149948",
+      "description": "WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability that allows restricted administrators to bypass disableAdvancedConfigurations by renaming plugin rows via pluginSwitch.json.php. Attackers can rename a plugin so getDangerousConfigKeys() returns no locked keys, then save at",
+      "severity": "MEDIUM",
+      "score": 6.0,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/dangerousConfigurations.php#L47-L55",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/pluginAddDataObject.json.php#L22-L28",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/pluginSwitch.json.php#L9-L25"
+      ],
+      "published": "2026-12-11T00:17:13.670"
+    },
+    {
+      "id": "CVE-2026-149958",
+      "description": "Exarch 0.2.4 before 0.8.0 contains a link following vulnerability in TAR and ZIP extraction because DirCache::ensure_dir() trusts pre-existing directory symlinks and skips path canonicalization. Attackers can supply archives with a directory entry and nested file matching an existing destination sym",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-59"
+      ],
+      "references": [
+        "https://github.com/bug-ops/exarch/blob/v0.6.1/crates/exarch-core/src/formats/common.rs#L293-L299",
+        "https://github.com/bug-ops/exarch/blob/v0.6.1/crates/exarch-core/src/types/safe_path.rs#L254-L276",
+        "https://github.com/bug-ops/exarch/commit/9c6a9862d3596dec214fc6cd16ed543f513c7aa8"
+      ],
+      "published": "2026-12-11T00:17:15.663"
+    },
+    {
+      "id": "CVE-2026-149964",
+      "description": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELETE, or cancel reques",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-639"
+      ],
+      "references": [
+        "https://github.com/tbphp/gpt-load/blob/v2.0.0-rc.63/internal/dialect/openai_responses.go#L36-L83",
+        "https://github.com/tbphp/gpt-load/blob/v2.0.0-rc.63/internal/gateway/handler.go#L665-L671",
+        "https://github.com/tbphp/gpt-load/commit/3825df85d2538138f05fbfc595df9d1eae381bb2"
+      ],
+      "published": "2026-12-11T00:17:16.797"
+    },
+    {
+      "id": "CVE-2026-149951",
+      "description": "WWBN AVideo before 29.13.0 contains a missing authorization vulnerability in view/mini-upload-form/upload.php that allows authenticated uploaders to change other users' video status without ownership checks. Attackers can send a /fileUpload request naming another user's videos_id, triggering Video::",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/view/mini-upload-form/upload.php#L104-L106",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/view/mini-upload-form/upload.php#L36-L46",
+        "https://github.com/WWBN/AVideo/commit/362092d49b6e580e04289c41c004c3d805618240"
+      ],
+      "published": "2026-12-11T00:17:14.283"
+    },
+    {
+      "id": "CVE-2026-149961",
+      "description": "ProjectSend 2.5.0 before 2.8.0 contains a missing authorization vulnerability that allows authenticated client users to access and revoke staff-created public share links on files they uploaded. Clients with edit_files but without upload_public can read the /s/{token} bearer URL from GET /my-files/{",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/projectsend/projectsend/blob/v2.7.1/app/Modules/Files/Http/Controllers/MyFilesController.php#L420-L467",
+        "https://github.com/projectsend/projectsend/blob/v2.7.1/app/Modules/Files/Http/Controllers/ShareLinksController.php#L120-L135",
+        "https://github.com/projectsend/projectsend/commit/c52247dc37c6f3202f720b88aa2e81a9fa38bd62"
+      ],
+      "published": "2026-12-11T00:17:16.227"
+    },
+    {
+      "id": "CVE-2026-149963",
+      "description": "Semaphore UI before 2.19.20 contains an authorization bypass vulnerability that allows authenticated Manager-role users to hijack other projects' template vault bindings by supplying foreign binding IDs. Attackers can send POST /api/project/{project_id}/templates or update their own templates with a",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-639"
+      ],
+      "references": [
+        "https://github.com/semaphoreui/semaphore/blob/v2.19.18/db/sql/template.go#L66-L73",
+        "https://github.com/semaphoreui/semaphore/blob/v2.19.18/db/sql/template_vault.go#L46-L84",
+        "https://github.com/semaphoreui/semaphore/commit/9445ee9101ba3c49f5adc53cd73aae437c65a74f"
+      ],
+      "published": "2026-12-11T00:17:16.603"
+    },
+    {
+      "id": "CVE-2026-149965",
+      "description": "AdventureLog 0.12.1 before 0.14.0 contains an improper authentication vulnerability that allows deactivated users to keep authenticating because APIKey.authenticate() skips the is_active check. Deactivated users can present API keys issued before deactivation to read and modify account data through ",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/seanmorley15/AdventureLog/blob/v0.13.1/backend/server/users/authentication.py#L22-L35",
+        "https://github.com/seanmorley15/AdventureLog/blob/v0.13.1/backend/server/users/models.py#L153-L167",
+        "https://github.com/seanmorley15/AdventureLog/commit/a05c611b1c933722dcf5ab675bc82e5a2931cba0"
+      ],
+      "published": "2026-12-11T00:17:16.990"
+    },
+    {
+      "id": "CVE-2026-149953",
+      "description": "VoidAuth before 1.19.2 contains an incorrect authorization vulnerability in the registration handlers of server/routes/interaction.ts that accepts invalid invitation challenges when open signup is enabled. Unauthenticated attackers knowing an unredeemed invitation ID can register an account with the",
+      "severity": "MEDIUM",
+      "score": 4.8,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/voidauth/voidauth/blob/v1.19.1/server/routes/interaction.ts#L373-L392",
+        "https://github.com/voidauth/voidauth/commit/4aad1a25623aa11489f81a55cadda8e2a9afc76c",
+        "https://github.com/voidauth/voidauth/releases/tag/v1.19.2"
+      ],
+      "published": "2026-12-11T00:17:14.660"
+    },
+    {
+      "id": "CVE-2026-149949",
+      "description": "WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability in objects/videoAddNew.json.php that allows authenticated uploaders to create videos owned by other users. Attackers can submit a new video with users_id set to any user with an active affiliation to publish attacker-chosen",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/videoAddNew.json.php#L278-L281",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/plugin/CustomizeUser/Objects/Users_affiliations.php#L272-L290",
+        "https://github.com/WWBN/AVideo/blob/v29.12.8/plugin/CustomizeUser/Objects/Users_affiliations.php#L75-L91"
+      ],
+      "published": "2026-12-11T00:17:13.880"
+    },
+    {
+      "id": "CVE-2026-149962",
+      "description": "Zerobyte before 0.44.1 contains a cross-site request forgery vulnerability in its cookie-authenticated /api/v1 API that lacks CSRF token or Origin checks on SameSite=Lax session cookies. Attackers controlling a same-site origin can lure a signed-in operator into submitting a form to POST /api/v1/bac",
+      "severity": "MEDIUM",
+      "score": 4.2,
+      "cwes": [
+        "CWE-352"
+      ],
+      "references": [
+        "https://github.com/nicotsx/zerobyte/blob/v0.44.0/app/server/modules/auth/auth.middleware.ts#L31-L117",
+        "https://github.com/nicotsx/zerobyte/blob/v0.44.0/app/server/modules/backups/backups.controller.ts#L107-L113",
+        "https://github.com/nicotsx/zerobyte/commit/c0c4ab75bed928869e0863d711610c98e0e6aab9"
+      ],
+      "published": "2026-12-11T00:17:16.423"
+    }
+  ]
+}
