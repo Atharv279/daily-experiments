@@ -1,0 +1,353 @@
+{
+  "timestamp": "2026-12-14T05:09:14.153070+00:00",
+  "scan_id": "01277c9451",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 10,
+      "MEDIUM": 7,
+      "UNKNOWN": 2
+    },
+    "top_cwes": [
+      [
+        "CWE-863",
+        5
+      ],
+      [
+        "CWE-269",
+        2
+      ],
+      [
+        "CWE-125",
+        2
+      ],
+      [
+        "CWE-862",
+        2
+      ],
+      [
+        "CWE-200",
+        2
+      ]
+    ],
+    "threat_index": 366.8,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 366.8,
+        "yesterday": 308.7,
+        "change_pct": 18.8
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 1,
+        "change_pct": 0.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-150514",
+      "description": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/creat",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/wollomatic/socket-proxy/blob/1.12.3/cmd/socket-proxy/bindmount.go#L113-L175",
+        "https://github.com/wollomatic/socket-proxy/blob/1.12.3/cmd/socket-proxy/bindmount.go#L92-L110",
+        "https://github.com/wollomatic/socket-proxy/commit/09b112400119677df2c57b2f6b856d8a2d6823b5"
+      ],
+      "published": "2026-12-12T01:17:12.117"
+    },
+    {
+      "id": "CVE-2026-150494",
+      "description": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClient with tenant-controlled redirect behavior or delete a selected client. A namesp",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-269"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-150494",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+      ],
+      "published": "2026-12-12T00:17:53.923"
+    },
+    {
+      "id": "CVE-2026-150496",
+      "description": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant r",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-269"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-150496",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+      ],
+      "published": "2026-12-12T00:17:54.110"
+    },
+    {
+      "id": "CVE-2026-150505",
+      "description": "Cockpit CMS before 2.14.2 contains an unrestricted file upload vulnerability in modules/Assets/bootstrap.php that allows users with assets/upload permission to store executable PHP files. Attackers can upload a GIF89a-prefixed web shell with php3, php5, php7, php8 or pht extensions to storage/upload",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-434"
+      ],
+      "references": [
+        "https://github.com/Cockpit-HQ/cockpit/blob/489c3330274c553cb8fb166297d640bd470b5d3a/modules/Assets/bootstrap.php#L89-L123",
+        "https://github.com/Cockpit-HQ/cockpit/commit/c009c300f71d7e01890d0cc3c962d0e66cbf45d0",
+        "https://github.com/Cockpit-HQ/cockpit/releases/tag/v2.14.2"
+      ],
+      "published": "2026-12-12T01:17:10.433"
+    },
+    {
+      "id": "CVE-2026-150511",
+      "description": "Wiki.js 3.0.0 before 3.3.1 contains a link following vulnerability in the Git storage module that allows attackers with repository write access to write files inside the .git directory. Attackers can commit a symlink pointing to ../.git and trigger an asset write that overwrites .git/config with a c",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-59"
+      ],
+      "references": [
+        "https://github.com/requarks/wiki/blob/3.3.0/backend/helpers/storageFiles.ts#L230-L236",
+        "https://github.com/requarks/wiki/blob/3.3.0/backend/modules/storage/git/storage.ts#L436-L447",
+        "https://github.com/requarks/wiki/blob/3.3.0/backend/modules/storage/git/storage.ts#L646-L655"
+      ],
+      "published": "2026-12-12T01:17:11.560"
+    },
+    {
+      "id": "CVE-2026-150139",
+      "description": "An integer overflow flaw was found in GStreamer's IIR equalizer plugins (gst-plugins-good before 1.28.10). Processing audio with an extremely large number of channels leads to an out-of-bounds write that can crash an application or potentially allow arbitrary code execution.",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-190"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-150139",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596969",
+        "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/merge_requests/13435"
+      ],
+      "published": "2026-12-12T01:17:10.017"
+    },
+    {
+      "id": "CVE-2026-150504",
+      "description": "Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-288"
+      ],
+      "references": [
+        "https://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/auth/routes.py#L137-L176",
+        "https://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/webauthn/routes.py#L384-L386",
+        "https://github.com/wizarrrr/wizarr/commit/e0618fad80cf004a7a47960088fe851a2ec0a85d"
+      ],
+      "published": "2026-12-12T01:17:10.210"
+    },
+    {
+      "id": "CVE-2026-150513",
+      "description": "Luzifer nginx-sso before 0.27.8 contains an incorrect authorization vulnerability that allows authenticated users to bypass ACL group deny rules depending on group ordering. Because checkAccess in acl.go returns on the first matching group, users in both allowed and denied groups can access backends",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/Luzifer/nginx-sso/blob/v0.27.7/acl.go#L117-L128",
+        "https://github.com/Luzifer/nginx-sso/commit/83bc0462e47ba7c816985ec2dbc8e33532fb0f08",
+        "https://github.com/Luzifer/nginx-sso/releases/tag/v0.27.8"
+      ],
+      "published": "2026-12-12T01:17:11.923"
+    },
+    {
+      "id": "CVE-2026-150515",
+      "description": "Hacdias WebDAV before 5.14.2 contains an authorization bypass vulnerability that allows users to evade path rules because newRequest and Rule.Matches evaluate unresolved request paths. Attackers can send dot-segment paths like /public/%2e%2e/secret/ or bare collection names to read, write, move, lis",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/hacdias/webdav/blob/v5.14.1/lib/permissions.go#L29-L36",
+        "https://github.com/hacdias/webdav/blob/v5.14.1/lib/permissions.go#L90-L95",
+        "https://github.com/hacdias/webdav/blob/v5.14.1/lib/request.go#L16-L57"
+      ],
+      "published": "2026-12-12T01:17:12.300"
+    },
+    {
+      "id": "CVE-2026-150516",
+      "description": "Hacdias WebDAV 5.14.2 before 5.15.1 contains an incorrect authorization vulnerability in UserPermissions.allowedAt in lib/permissions.go that applies broader path rules to bare collection requests. Attackers can MOVE, COPY, DELETE, or PROPFIND a denied collection like /data/secret using permissions ",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/hacdias/webdav/blob/v5.15.0/lib/permissions.go#L38-L47",
+        "https://github.com/hacdias/webdav/blob/v5.15.0/lib/permissions.go#L94-L114",
+        "https://github.com/hacdias/webdav/commit/3ded167a52b0babc082d2a2fb3cfa6c3f873209e"
+      ],
+      "published": "2026-12-12T01:17:12.480"
+    },
+    {
+      "id": "CVE-2026-150507",
+      "description": "Leafmap 0.17.1 before 0.64.8 contains an insecure deserialization vulnerability in maxar_items() in leafmap/stac.py that allows local attackers to execute code as another user. Attackers can pre-create a malicious pickle file at the predictable maxar cache path in the shared temporary directory, whi",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/opengeos/leafmap/blob/v0.64.7/leafmap/stac.py#L2684-L2690",
+        "https://github.com/opengeos/leafmap/commit/7b8fab89cbf65f573f874ea0ebee51ee57aa9bd7",
+        "https://github.com/opengeos/leafmap/commit/f976526482851ec4cc94642eae0f7df495ba8790"
+      ],
+      "published": "2026-12-12T01:17:10.827"
+    },
+    {
+      "id": "CVE-2026-150138",
+      "description": "An out-of-bounds read flaw was found in GStreamer's MXF demuxer (mxfdemux) in gst-plugins-bad. When parsing a descriptive metadata set of the DM Segment type, an inverted bounds check and a mishandled read position cause the demuxer to read past the end of the metadata buffer while parsing the file ",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-125"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-150138",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596967",
+        "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/merge_requests/13434"
+      ],
+      "published": "2026-12-12T01:17:09.830"
+    },
+    {
+      "id": "CVE-2026-150509",
+      "description": "Komodo before 2.4.0 contains a missing authorization vulnerability that allows Read-level users to obtain resource webhook_secret values through GetBuild, GetRepo, GetStack and other read handlers. Attackers can sign forged /listener webhooks with the disclosed secret to run builds, stack deploys, s",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://docs.mogh.tech/komodo/docs/releases/v2.4.0",
+        "https://github.com/moghtech/komodo/blob/v2.3.4/bin/core/src/api/listener/router.rs#L209-L240",
+        "https://github.com/moghtech/komodo/blob/v2.3.4/bin/core/src/api/read/build.rs#L32-L45"
+      ],
+      "published": "2026-12-12T01:17:11.183"
+    },
+    {
+      "id": "CVE-2026-118866",
+      "description": "A flaw was found in PackageKit when used with the classic DNF backend. An active local user can use UpdatePackages with ONLY_TRUSTED and without ALLOW_DOWNGRADE to install an older install-only package such as a prior kernel build. PackageKit authorizes this as a normal system update, while the back",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-118866",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2563249"
+      ],
+      "published": "2026-12-12T01:17:08.610"
+    },
+    {
+      "id": "CVE-2026-150506",
+      "description": "Cockpit CMS before 2.14.2 contains a stored cross-site scripting vulnerability in lib/SVGSanitizer.php that allows authenticated users with assets/upload permission to embed script in SVG files. Attackers can upload an SVG anchor with an animate element targeting href with javascript: values, execut",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/Cockpit-HQ/cockpit/blob/489c3330274c553cb8fb166297d640bd470b5d3a/lib/SVGSanitizer.php#L153-L174",
+        "https://github.com/Cockpit-HQ/cockpit/blob/489c3330274c553cb8fb166297d640bd470b5d3a/lib/SVGSanitizer.php#L589-L611",
+        "https://github.com/Cockpit-HQ/cockpit/commit/c009c300f71d7e01890d0cc3c962d0e66cbf45d0"
+      ],
+      "published": "2026-12-12T01:17:10.660"
+    },
+    {
+      "id": "CVE-2026-150510",
+      "description": "OneDev 17.2.6 before 17.2.9 contains a missing authorization vulnerability in AccessTokenAuthorizationResource that lets authenticated users modify other users' access token authorizations. Attackers can call createAuthorization() or updateAuthorization() on others' or service accounts' tokens to wi",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://code.onedev.io/onedev/server/~issues/3310",
+        "https://github.com/theonedev/onedev/blob/v17.2.6/server-core/src/main/java/io/onedev/server/rest/resource/AccessTokenAuthorizationResource.java#L52-L88",
+        "https://github.com/theonedev/onedev/commit/44ec3d62662c3c25a2b77e270e4fcc11f132e4ad"
+      ],
+      "published": "2026-12-12T01:17:11.377"
+    },
+    {
+      "id": "CVE-2026-150508",
+      "description": "RapidChat before 1.0.1 contains an information exposure vulnerability in rapidchat_guest_conversations() in main/ajax-guest.php that fails to exclude private 'note' and 'system' messages from the last-message subquery. Unauthenticated attackers with a self-created guest session can request the rapid",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://plugins.svn.wordpress.org/rapidchat/tags/1.0.0/main/ajax-guest.php",
+        "https://plugins.svn.wordpress.org/rapidchat/tags/1.0.1/readme.txt",
+        "https://wordpress.org/plugins/rapidchat/#developers"
+      ],
+      "published": "2026-12-12T01:17:11.000"
+    },
+    {
+      "id": "CVE-2026-150512",
+      "description": "Tandoor Recipes before 2.7.4 contains an information disclosure vulnerability in cookbook/serializer.py that allows unauthenticated share link holders to obtain recipe owner account details. Attackers with a valid share link token can request the recipe through the API to learn the owner's username,",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://github.com/TandoorRecipes/recipes/blob/2.7.3/cookbook/serializer.py#L1305-L1314",
+        "https://github.com/TandoorRecipes/recipes/blob/2.7.3/cookbook/serializer.py#L243-L254",
+        "https://github.com/TandoorRecipes/recipes/commit/d9282c0cab5add50c3a952428049d907e228d69a"
+      ],
+      "published": "2026-12-12T01:17:11.733"
+    },
+    {
+      "id": "CVE-2026-149992",
+      "description": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-125",
+        "CWE-427"
+      ],
+      "references": [
+        "https://github.com/cpan-authors/XML-Parser/pull/271",
+        "https://github.com/cpan-authors/XML-Parser/pull/295",
+        "https://github.com/cpan-authors/XML-Parser/pull/307"
+      ],
+      "published": "2026-12-12T00:17:53.120"
+    },
+    {
+      "id": "CVE-2026-138058",
+      "description": "Rejected reason: DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: none. Reason: This candidate was withdrawn by its CNA. It had been used by a party unaffiliated with the CVE Program for a fictitious vulnerability claim. Notes: none.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-12T01:17:09.553"
+    }
+  ]
+}
