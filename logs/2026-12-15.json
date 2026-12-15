@@ -1,0 +1,375 @@
+{
+  "timestamp": "2026-12-15T05:20:35.289503+00:00",
+  "scan_id": "03fceac385",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 2,
+      "HIGH": 5,
+      "MEDIUM": 7,
+      "LOW": 6
+    },
+    "top_cwes": [
+      [
+        "CWE-79",
+        5
+      ],
+      [
+        "CWE-94",
+        5
+      ],
+      [
+        "CWE-74",
+        4
+      ],
+      [
+        "CWE-89",
+        4
+      ],
+      [
+        "CWE-119",
+        2
+      ]
+    ],
+    "threat_index": 281.8,
+    "critical_count": 2
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 281.8,
+        "yesterday": 366.8,
+        "change_pct": -23.2
+      },
+      "critical_count": {
+        "today": 2,
+        "yesterday": 1,
+        "change_pct": 100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-150454",
+      "description": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit ",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-20"
+      ],
+      "references": [
+        "https://github.com/Axelioc/CVE/blob/main/NASA/cFS/TO_LAB_ProcessGroundCommand/TO_LAB_ProcessGroundCommand.md",
+        "https://vuldb.com/cve/CVE-2026-150454",
+        "https://vuldb.com/submit/1093940"
+      ],
+      "published": "2026-12-13T02:18:02.543"
+    },
+    {
+      "id": "CVE-2026-150458",
+      "description": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to th",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/blackvue-k970x-plus/01-gps-cgi-query-string-overflow",
+        "https://vuldb.com/cve/CVE-2026-150458",
+        "https://vuldb.com/submit/1096301"
+      ],
+      "published": "2026-12-13T02:18:03.613"
+    },
+    {
+      "id": "CVE-2026-150457",
+      "description": "A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/System/main_app. The manipulation of the argument sta_ssid leads to os command injection. An attack has to be approached locally. The exploit is publicly available and might ",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/blackvue-dr590x/01-upload-cgi-config-command-injection",
+        "https://vuldb.com/cve/CVE-2026-150457",
+        "https://vuldb.com/submit/1096300"
+      ],
+      "published": "2026-12-13T02:18:03.357"
+    },
+    {
+      "id": "CVE-2026-150439",
+      "description": "A vulnerability was detected in OutSystems Ultimate PDF up to 15.0.1. Affected is an unknown function of the file /UltimatePDF_Management/Home of the component UltimatePDF_Management. The manipulation results in missing authorization. The attack may be launched remotely. The exploit is now public an",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/0xWKZER/ultimate-pdf-outsystems-missing-authz/blob/main/README.md",
+        "https://vuldb.com/cve/CVE-2026-150439",
+        "https://vuldb.com/submit/1093822"
+      ],
+      "published": "2026-12-13T02:18:02.017"
+    },
+    {
+      "id": "CVE-2026-150440",
+      "description": "A flaw has been found in PromtEngineer localGPT-Vision up to f9fa76c55a8b512a2dd3e23e00bb864994acecbe. Affected by this vulnerability is the function chat of the file app.py. This manipulation of the argument session_id causes missing authentication. Remote exploitation of the attack is possible. Th",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://dpaste.org/jBUG8",
+        "https://github.com/PromtEngineer/localGPT-Vision/",
+        "https://github.com/PromtEngineer/localGPT-Vision/issues/35"
+      ],
+      "published": "2026-12-13T02:18:02.277"
+    },
+    {
+      "id": "CVE-2026-150456",
+      "description": "A vulnerability was determined in Microweber up to 2.0.20. This vulnerability affects unknown code. Executing a manipulation can lead to missing authentication. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 2.0.21 is able t",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/0xki29/microweber-unauth-rce",
+        "https://github.com/microweber/microweber/",
+        "https://github.com/microweber/microweber/commit/e639d26e61b989b100f8b6f6bb78c0cecca79b99"
+      ],
+      "published": "2026-12-13T02:18:03.100"
+    },
+    {
+      "id": "CVE-2026-150462",
+      "description": "A vulnerability was detected in code-projects Inventory Management System 1.0. This affects an unknown function of the file /php_action/fetchSelectedUser.php. Performing a manipulation of the argument userid results in sql injection. The attack may be initiated remotely. The exploit is now public an",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://code-projects.org/",
+        "https://github.com/TitoSantana609/CVEs/tree/main/inventory-management-system-1.0-fetchSelectedUser-sqli",
+        "https://vuldb.com/cve/CVE-2026-150462"
+      ],
+      "published": "2026-12-13T02:18:03.863"
+    },
+    {
+      "id": "CVE-2026-150465",
+      "description": "A vulnerability was found in FreeImage 3.18.0. Affected by this vulnerability is the function LoadDXT/DecodeDXTBlock/GetColor of the file Source/FreeImage/PluginDDS.cpp of the component DDS Plugin. The manipulation results in out-of-bounds write. The attack can be executed remotely. The exploit has ",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "references": [
+        "https://sourceforge.net/p/freeimage/patches/202/",
+        "https://vuldb.com/cve/CVE-2026-150465",
+        "https://vuldb.com/submit/1104746"
+      ],
+      "published": "2026-12-13T02:18:04.670"
+    },
+    {
+      "id": "CVE-2026-150466",
+      "description": "A vulnerability was determined in yangzongzhuan RuoYi-Vue up to 3.9.2. Affected by this issue is the function Avatar of the file ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java. This manipulation of the argument Avatar causes path traversal. The attack is possible",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/yangzongzhuan/RuoYi-Vue/",
+        "https://github.com/yangzongzhuan/RuoYi-Vue/commit/2bb73cf61ee564a44e37fdc664852edf7f876af2",
+        "https://vuldb.com/cve/CVE-2026-150466"
+      ],
+      "published": "2026-12-13T02:18:04.927"
+    },
+    {
+      "id": "CVE-2026-150467",
+      "description": "A vulnerability was identified in yangzongzhuan RuoYi up to 4.8.3. This affects the function updateAvatar of the file ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java of the component System Profile Module. Such manipulation of the argument Avatar leads to path tra",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/yangzongzhuan/RuoYi/",
+        "https://github.com/yangzongzhuan/RuoYi/commit/065fae54b008e9b7f0bbe05b6e8e6ba78f870f3f",
+        "https://github.com/yangzongzhuan/RuoYi/releases/tag/v4.8.4"
+      ],
+      "published": "2026-12-13T02:18:06.440"
+    },
+    {
+      "id": "CVE-2026-150437",
+      "description": "A weakness has been identified in modified eCommerce Shopsoftware up to 3.3.0. This affects an unknown function of the file admin/includes/graphs/banner_daily.php of the component Banner Statistics. Executing a manipulation of the argument Year can lead to sql injection. The attack can be launched r",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/douglasacademy7/security-advisories/blob/main/security-advisories/Security_Advisory_Time_Based_SQLi_Modified_Shop.md",
+        "https://github.com/modified-shop/modified-shop/commit/08aa9d6c43b4bff8d0b3b63f62c0c430d8afaf58",
+        "https://github.com/modified-shop/modified-shop/pull/3774"
+      ],
+      "published": "2026-12-13T02:18:01.480"
+    },
+    {
+      "id": "CVE-2026-150468",
+      "description": "A security flaw has been discovered in modified eCommerce Shopsoftware up to 3.3.0. This affects an unknown function of the file admin/modules.php of the component Module Configuration. The manipulation of the argument configuration results in sql injection. The attack can be executed remotely. The ",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/miguelmoraesx/advisory/blob/main/advisory-sql/advisory.md",
+        "https://github.com/modified-shop/modified-shop/commit/0337f941e3db3d035f8d947d8bea86de80a75de3",
+        "https://github.com/modified-shop/modified-shop/pull/3438"
+      ],
+      "published": "2026-12-13T02:18:06.683"
+    },
+    {
+      "id": "CVE-2026-150471",
+      "description": "A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. Affected by this vulnerability is an unknown functionality of the file admin/module_export.php of the component Admin Module Configuration. Performing a manipulation of the argument configuration results in sql injection. I",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export",
+        "https://github.com/modified-shop/modified-shop/commit/0337f941e3db3d035f8d947d8bea86de80a75de3",
+        "https://github.com/modified-shop/modified-shop/pull/3438"
+      ],
+      "published": "2026-12-13T02:18:07.447"
+    },
+    {
+      "id": "CVE-2026-150464",
+      "description": "A vulnerability has been found in BeikeShop up to 2.0.0.30. Affected is the function Add of the file beike/Shop/Http/Controllers/Account/WishlistController.php of the component Customer Wishlist. The manipulation of the argument product_id leads to information exposure through error message. Remote ",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-200",
+        "CWE-209"
+      ],
+      "references": [
+        "https://github.com/beikeshop/beikeshop/",
+        "https://github.com/beikeshop/beikeshop/commit/71174ccdd07b95f4339ae9586010c9d4982b64cf",
+        "https://github.com/beikeshop/beikeshop/issues/135"
+      ],
+      "published": "2026-12-13T02:18:04.407"
+    },
+    {
+      "id": "CVE-2026-150463",
+      "description": "A flaw has been found in BeikeShop up to 2.0.0.30. This impacts the function add/updateQuantity of the file beike/Shop/Services/CartService.php of the component Checkout Stock Validation. Executing a manipulation of the argument quantity can lead to race condition. The attack may be launched remotel",
+      "severity": "LOW",
+      "score": 3.7,
+      "cwes": [
+        "CWE-362"
+      ],
+      "references": [
+        "https://github.com/beikeshop/beikeshop/",
+        "https://github.com/beikeshop/beikeshop/commit/51bceb24cd66b3eadc92877da29f34a826642062",
+        "https://github.com/beikeshop/beikeshop/issues/136"
+      ],
+      "published": "2026-12-13T02:18:04.140"
+    },
+    {
+      "id": "CVE-2026-150455",
+      "description": "A vulnerability was found in FusionPBX up to 5.5.7/5.6.5. This affects an unknown part of the file core/contacts/contact_view.php of the component Contacts Module. Performing a manipulation results in cross site scripting. The attack is possible to be carried out remotely. The exploit has been made ",
+      "severity": "LOW",
+      "score": 3.5,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://gist.github.com/elangmp/d89142f2f36ff3badae16fd184d5911e",
+        "https://github.com/fusionpbx/fusionpbx/",
+        "https://github.com/fusionpbx/fusionpbx/commit/215a38f5cfbc5f42d80ea8181a201764d55191b7"
+      ],
+      "published": "2026-12-13T02:18:02.790"
+    },
+    {
+      "id": "CVE-2026-150438",
+      "description": "A security vulnerability has been detected in modified eCommerce Shopsoftware up to 3.3.0. This impacts an unknown function of the file admin/parcel_carriers.php of the component Parcel Carrier Management. The manipulation of the argument carrier_name/carrier_tracking_link leads to cross site script",
+      "severity": "LOW",
+      "score": 2.4,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/miguelmoraesx/advisory/blob/main/advisory-xss/advisory.md",
+        "https://vuldb.com/cve/CVE-2026-150438",
+        "https://vuldb.com/submit/1093806"
+      ],
+      "published": "2026-12-13T02:18:01.757"
+    },
+    {
+      "id": "CVE-2026-150469",
+      "description": "A weakness has been identified in modified eCommerce Shopsoftware up to 3.3.0. This impacts an unknown function of the file admin/countries.php of the component Countries Administrative Panel. This manipulation of the argument countries_name causes cross site scripting. The attack is possible to be ",
+      "severity": "LOW",
+      "score": 2.4,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries",
+        "https://vuldb.com/cve/CVE-2026-150469",
+        "https://vuldb.com/submit/1093810"
+      ],
+      "published": "2026-12-13T02:18:06.940"
+    },
+    {
+      "id": "CVE-2026-150470",
+      "description": "A security vulnerability has been detected in modified eCommerce Shopsoftware up to 3.3.0. Affected is an unknown function of the file admin/stats_sales_report.php of the component Sales Report. Such manipulation leads to cross site scripting. The attack may be performed from remote. The exploit has",
+      "severity": "LOW",
+      "score": 2.4,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/CarolinaMalin/RedScan-Advisory-04-Stored-XSS",
+        "https://vuldb.com/cve/CVE-2026-150470",
+        "https://vuldb.com/submit/1093811"
+      ],
+      "published": "2026-12-13T02:18:07.193"
+    },
+    {
+      "id": "CVE-2026-150472",
+      "description": "A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0. Affected by this issue is some unknown functionality of the file admin/currencies.php of the component Currencies Handler. Executing a manipulation of the argument Title can lead to cross site scripting. It is possible to launch t",
+      "severity": "LOW",
+      "score": 2.4,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/marcusvinisantos/Advisory/blob/main/advisory_modified_shop_stored_xss.md",
+        "https://github.com/modified-shop/modified-shop/commit/e0e82f95d3100bf0b730df009ebad8ca48cce921",
+        "https://github.com/modified-shop/modified-shop/pull/3775"
+      ],
+      "published": "2026-12-13T02:18:07.690"
+    }
+  ]
+}
