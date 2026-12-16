@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-16T13:36:16.729463+00:00",
-  "scan_id": "9eaf7938a7",
+  "timestamp": "2026-12-16T18:59:42.582273+00:00",
+  "scan_id": "a008c64d65",
   "trends": {
     "total_cves": 20,
     "severity_distribution": {
-      "HIGH": 4,
-      "MEDIUM": 4,
-      "UNKNOWN": 12
+      "CRITICAL": 1,
+      "HIGH": 13,
+      "MEDIUM": 6
     },
     "top_cwes": [
       [
@@ -26,12 +26,12 @@
         2
       ],
       [
-        "CWE-306",
+        "CWE-1394",
         1
       ]
     ],
-    "threat_index": 129.0,
-    "critical_count": 0
+    "threat_index": 395.3,
+    "critical_count": 1
   },
   "delta": {
     "status": "compared",
@@ -42,18 +42,160 @@
         "change_pct": 0.0
       },
       "threat_index": {
-        "today": 129.0,
+        "today": 395.3,
         "yesterday": 281.8,
-        "change_pct": -54.2
+        "change_pct": 40.3
       },
       "critical_count": {
-        "today": 0,
+        "today": 1,
         "yesterday": 2,
-        "change_pct": -100.0
+        "change_pct": -50.0
       }
     }
   },
   "cves": [
+    {
+      "id": "CVE-2026-149261",
+      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies.\n\nClearPress is a web application framework.\n\nSession tokens are encrypted with a key the application may supply. When it does not, key() returns the constant ",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "cwes": [
+        "CWE-1394"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:47.837"
+    },
+    {
+      "id": "CVE-2026-149263",
+      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and deco",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-649"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:47.940"
+    },
+    {
+      "id": "CVE-2026-124547",
+      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A r",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-407"
+      ],
+      "references": [
+        "https://github.com/cpan-authors/TimeDate/commit/89aa50a5a2e3d673a1e1c9db8556d052a7f1e359.patch",
+        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-g2g8-x385-9cv3",
+        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm"
+      ],
+      "published": "2026-12-14T00:17:47.153"
+    },
+    {
+      "id": "CVE-2026-124548",
+      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nThe regex that matches a day before a month name has two \\s* quantifiers separated only by an optional or",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-1333"
+      ],
+      "references": [
+        "https://github.com/cpan-authors/TimeDate/commit/41ff8dacdb701be89843aa30ef5770a50c7d1d77.patch",
+        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-7m4f-44h5-c839",
+        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm"
+      ],
+      "published": "2026-12-14T00:17:47.280"
+    },
+    {
+      "id": "CVE-2026-129848",
+      "description": "Mail::DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white space inside DKIM2 tag values in split_tag_list.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe tag-list parser trims a value's trailing white space with a regular expression that takes quadratic ",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-1333"
+      ],
+      "references": [
+        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
+      ],
+      "published": "2026-12-14T00:17:47.497"
+    },
+    {
+      "id": "CVE-2026-129849",
+      "description": "Mail::DKIM2::Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM2-Signature fields in report.\n\nMail::DKIM2::Validate builds a per-level report of a message's DKIM2 signature chain for display in a validator.\n\nreport walks the chain one level for each i= value it finds",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-606"
+      ],
+      "references": [
+        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
+      ],
+      "published": "2026-12-14T00:17:47.607"
+    },
+    {
+      "id": "CVE-2026-149260",
+      "description": "ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default.\n\nClearPress is a web application framework.\n\nEvery password scheme supported by ClearPress::authenticator::db is one call to a fast digest (MD5, SHA-1, SHA-2 or t",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-759",
+        "CWE-916"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:47.717"
+    },
+    {
+      "id": "CVE-2026-149264",
+      "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2.\n\nClearPress is a web application framework.\n\nWhen process_request rejects a request, handler calls handle_error, which runs process_reque",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-460"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:48.057"
+    },
+    {
+      "id": "CVE-2026-149265",
+      "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass.\n\nClearPress is a web application framework.\n\nThe clearpress script writes a standalone development server into each application it creates.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-22",
+        "CWE-182"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:48.160"
+    },
+    {
+      "id": "CVE-2026-149266",
+      "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request.\n\nClearPress is a web application framework.\n\nprocess_request takes the entity name from the first segment of the reque",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-1333"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:48.267"
+    },
     {
       "id": "CVE-2026-150772",
       "description": "A security vulnerability has been detected in whiteguo233 OpenBiliClaw up to 0.3.228. This affects the function update_config of the file src/openbiliclaw/api/app.py of the component API. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been dis",
@@ -134,6 +276,34 @@
       "published": "2026-12-14T01:17:43.977"
     },
     {
+      "id": "CVE-2026-149267",
+      "description": "ClearPress versions before 2026.12.13 for Perl allow cross-site scripting via a percent-encoded id in the URL path.\n\nClearPress is a web application framework.\n\nClearPress::controller::process_request checks the id path segment against a character class that admits \"%\", and percent-decodes it afterw",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-79",
+        "CWE-180"
+      ],
+      "references": [
+        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+      ],
+      "published": "2026-12-14T00:17:48.367"
+    },
+    {
+      "id": "CVE-2026-129847",
+      "description": "Mail::DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without breaking its signature by adding a header line that is not a header field.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe header parser drops a line in the header section that does not parse as a",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-347"
+      ],
+      "references": [
+        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
+      ],
+      "published": "2026-12-14T00:17:47.387"
+    },
+    {
       "id": "CVE-2026-150779",
       "description": "A vulnerability was identified in jshemas openGraphScraper up to 6.12.0. This vulnerability affects the function requestAndResultsFormatter of the file lib/request.ts. Such manipulation leads to server-side request forgery. It is possible to launch the attack remotely. Upgrading to version 6.13.0 is",
       "severity": "MEDIUM",
@@ -177,176 +347,6 @@
         "https://github.com/reticlehq/reticle/pull/2642"
       ],
       "published": "2026-12-14T01:17:44.240"
-    },
-    {
-      "id": "CVE-2026-124547",
-      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A r",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-407"
-      ],
-      "references": [
-        "https://github.com/cpan-authors/TimeDate/commit/89aa50a5a2e3d673a1e1c9db8556d052a7f1e359.patch",
-        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-g2g8-x385-9cv3",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm"
-      ],
-      "published": "2026-12-14T00:17:47.153"
-    },
-    {
-      "id": "CVE-2026-124548",
-      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nThe regex that matches a day before a month name has two \\s* quantifiers separated only by an optional or",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-1333"
-      ],
-      "references": [
-        "https://github.com/cpan-authors/TimeDate/commit/41ff8dacdb701be89843aa30ef5770a50c7d1d77.patch",
-        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-7m4f-44h5-c839",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm"
-      ],
-      "published": "2026-12-14T00:17:47.280"
-    },
-    {
-      "id": "CVE-2026-129847",
-      "description": "Mail::DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without breaking its signature by adding a header line that is not a header field.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe header parser drops a line in the header section that does not parse as a",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-347"
-      ],
-      "references": [
-        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
-      ],
-      "published": "2026-12-14T00:17:47.387"
-    },
-    {
-      "id": "CVE-2026-129848",
-      "description": "Mail::DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white space inside DKIM2 tag values in split_tag_list.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe tag-list parser trims a value's trailing white space with a regular expression that takes quadratic ",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-1333"
-      ],
-      "references": [
-        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
-      ],
-      "published": "2026-12-14T00:17:47.497"
-    },
-    {
-      "id": "CVE-2026-129849",
-      "description": "Mail::DKIM2::Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM2-Signature fields in report.\n\nMail::DKIM2::Validate builds a per-level report of a message's DKIM2 signature chain for display in a validator.\n\nreport walks the chain one level for each i= value it finds",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-606"
-      ],
-      "references": [
-        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
-      ],
-      "published": "2026-12-14T00:17:47.607"
-    },
-    {
-      "id": "CVE-2026-149260",
-      "description": "ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default.\n\nClearPress is a web application framework.\n\nEvery password scheme supported by ClearPress::authenticator::db is one call to a fast digest (MD5, SHA-1, SHA-2 or t",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-759",
-        "CWE-916"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:47.717"
-    },
-    {
-      "id": "CVE-2026-149261",
-      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies.\n\nClearPress is a web application framework.\n\nSession tokens are encrypted with a key the application may supply. When it does not, key() returns the constant ",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-1394"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:47.837"
-    },
-    {
-      "id": "CVE-2026-149263",
-      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and deco",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-649"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:47.940"
-    },
-    {
-      "id": "CVE-2026-149264",
-      "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2.\n\nClearPress is a web application framework.\n\nWhen process_request rejects a request, handler calls handle_error, which runs process_reque",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-460"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:48.057"
-    },
-    {
-      "id": "CVE-2026-149265",
-      "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass.\n\nClearPress is a web application framework.\n\nThe clearpress script writes a standalone development server into each application it creates.",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-22",
-        "CWE-182"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:48.160"
-    },
-    {
-      "id": "CVE-2026-149266",
-      "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request.\n\nClearPress is a web application framework.\n\nprocess_request takes the entity name from the first segment of the reque",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-1333"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:48.267"
-    },
-    {
-      "id": "CVE-2026-149267",
-      "description": "ClearPress versions before 2026.12.13 for Perl allow cross-site scripting via a percent-encoded id in the URL path.\n\nClearPress is a web application framework.\n\nClearPress::controller::process_request checks the id path segment against a character class that admits \"%\", and percent-decodes it afterw",
-      "severity": "UNKNOWN",
-      "score": 0.0,
-      "cwes": [
-        "CWE-79",
-        "CWE-180"
-      ],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "published": "2026-12-14T00:17:48.367"
     }
   ]
 }
