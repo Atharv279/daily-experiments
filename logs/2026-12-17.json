@@ -1,0 +1,346 @@
+{
+  "timestamp": "2026-12-17T01:29:28.993825+00:00",
+  "scan_id": "75d4259de8",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 2,
+      "MEDIUM": 13,
+      "UNKNOWN": 5
+    },
+    "top_cwes": [
+      [
+        "CWE-74",
+        4
+      ],
+      [
+        "CWE-89",
+        4
+      ],
+      [
+        "CWE-306",
+        2
+      ],
+      [
+        "CWE-863",
+        2
+      ],
+      [
+        "CWE-918",
+        2
+      ]
+    ],
+    "threat_index": 193.9,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 193.9,
+        "yesterday": 395.3,
+        "change_pct": -50.9
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 1,
+        "change_pct": -100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-152067",
+      "description": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In modules/grpc/otel/otel-protobuf-formatter.cpp, _get_string() returns an empty string when a field that must be a string has another type, but leaves the length of the original value ",
+      "severity": "HIGH",
+      "score": 8.2,
+      "cwes": [
+        "CWE-1287"
+      ],
+      "references": [
+        "https://github.com/axoflow/axosyslog/commit/692dab91bd26689437587be6088b2d5dd4797c2b",
+        "https://github.com/axoflow/axosyslog/pull/1409",
+        "https://github.com/axoflow/axosyslog/releases/tag/axosyslog-4.31.0"
+      ],
+      "published": "2026-12-15T02:19:49.217"
+    },
+    {
+      "id": "CVE-2026-138572",
+      "description": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server running the affected product to cause a denial-of-service (DoS) condition.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-306"
+      ],
+      "references": [
+        "https://jvn.jp/en/jp/JVN73724633/",
+        "https://kb.cybozu.support/article/39242/"
+      ],
+      "published": "2026-12-15T00:18:11.407"
+    },
+    {
+      "id": "CVE-2026-151412",
+      "description": "A security flaw has been discovered in weison-tech yii2-cms up to 1.0.2. Affected is the function behaviors of the file protected/core/modules/admin/controllers/IndexController.php of the component Admin Module. Performing a manipulation results in incorrect authorization. The attack can be initiate",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-285",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/Yxuan18/vul/blob/main/2026/weison-yii2cms-indexcontroller-stale-acl/README.md",
+        "https://vuldb.com/cve/CVE-2026-151412",
+        "https://vuldb.com/submit/1123025"
+      ],
+      "published": "2026-12-15T00:18:15.813"
+    },
+    {
+      "id": "CVE-2026-151426",
+      "description": "A security vulnerability has been detected in modified eCommerce Shopsoftware 3.3.0. Affected by this issue is the function ProductsErase of the file export/cao_xtc_functions.php of the component CAO Faktura. The manipulation of the argument prodid leads to sql injection. The attack may be initiated",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/carlosalbertotuma/advisory/blob/main/advisory-export-cao_xtc.php.txt",
+        "https://github.com/modified-shop/modified-shop/commit/2a4681752148117d31c99b2daf02c88f0c819620",
+        "https://github.com/modified-shop/modified-shop/pull/3749"
+      ],
+      "published": "2026-12-15T02:19:46.630"
+    },
+    {
+      "id": "CVE-2026-151434",
+      "description": "A vulnerability has been found in BlueBubblesApp bluebubbles-server up to 1.9.9. This issue affects the function sendMessage of the file packages/server/src/server/api/apple/scripts.ts of the component REST API. Such manipulation of the argument chatGuid leads to os command injection. The attack can",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/BlueBubblesApp/bluebubbles-server/",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/issues/860"
+      ],
+      "published": "2026-12-15T02:19:47.607"
+    },
+    {
+      "id": "CVE-2026-151435",
+      "description": "A vulnerability was found in BlueBubblesApp bluebubbles-server up to 1.9.9. Impacted is the function saveAttachment/copyAttachment of the file packages/server/src/server/fileSystem/index.ts of the component Filesystem Attachment Handler. Performing a manipulation of the argument name/attachmentName ",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/BlueBubblesApp/bluebubbles-server/",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/issues/861"
+      ],
+      "published": "2026-12-15T02:19:47.917"
+    },
+    {
+      "id": "CVE-2026-151437",
+      "description": "A vulnerability was determined in BlueBubblesApp bluebubbles-server up to 1.9.9. The affected element is the function getMessages of the file packages/server/src/server/api/http/api/v1/validators/messageValidator.ts of the component Message Query Endpoint. Executing a manipulation of the argument st",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/BlueBubblesApp/bluebubbles-server/",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/issues/862",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/releases/tag/v1.9.10"
+      ],
+      "published": "2026-12-15T02:19:48.230"
+    },
+    {
+      "id": "CVE-2026-151439",
+      "description": "A vulnerability was identified in BlueBubblesApp bluebubbles-server up to 1.9.9. The impacted element is the function validateCreateWebhook of the file packages/server/src/server/api/http/api/v1/validators/webhookValidator.ts of the component Webhook Registration API. The manipulation of the argumen",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/BlueBubblesApp/bluebubbles-server/",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/issues/863"
+      ],
+      "published": "2026-12-15T02:19:48.527"
+    },
+    {
+      "id": "CVE-2026-152068",
+      "description": "The APP transmits sensitive user credentials and related authentication data over\nunencrypted HTTP connections.\u00a0The HTTP traffic is not encrypted, an\nattacker with the ability to intercept network traffic.",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-319"
+      ],
+      "references": [
+        "https://www.geovision.com.tw/cyber_security.php"
+      ],
+      "published": "2026-12-15T02:19:49.413"
+    },
+    {
+      "id": "CVE-2026-151411",
+      "description": "A vulnerability was identified in yii2mod yii2-editable up to 1.5. This impacts the function findModelOrCreate of the file EditableAction.php. Such manipulation of the argument pk leads to deserialization. It is possible to launch the attack remotely. The exploit is publicly available and might be u",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-20",
+        "CWE-502"
+      ],
+      "references": [
+        "https://github.com/Yxuan18/vul/blob/main/2026/yii2mod-editable-unserialize/README.md",
+        "https://vuldb.com/cve/CVE-2026-151411",
+        "https://vuldb.com/submit/1123024"
+      ],
+      "published": "2026-12-15T00:18:15.563"
+    },
+    {
+      "id": "CVE-2026-151441",
+      "description": "A security flaw has been discovered in BlueBubblesApp bluebubbles-server up to 1.9.12. This affects the function configureServer/onEvent of the file packages/server/src/server/api/privateApi/PrivateApiService.ts of the component Private API TCP Service. The manipulation results in missing authentica",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/BlueBubblesApp/bluebubbles-server/",
+        "https://github.com/BlueBubblesApp/bluebubbles-server/issues/864",
+        "https://vuldb.com/cve/CVE-2026-151441"
+      ],
+      "published": "2026-12-15T02:19:48.910"
+    },
+    {
+      "id": "CVE-2026-152081",
+      "description": "An improper cryptographic signature verification vulnerability in rPGP (pgp crate) before 0.22.0 occurs because SignedKeyDetails::new silently strips unsigned User IDs and attributes, causing SignedPublicKey::verify_bindings() to return Ok(()) on completely unsigned Transferable Public Keys. Applica",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-347"
+      ],
+      "references": [
+        "https://github.com/rpgp/rpgp/releases/tag/v0.22.0",
+        "https://github.com/rpgp/rpgp/security/advisories/GHSA-9v57-3fq5-48cg"
+      ],
+      "published": "2026-12-15T02:19:49.590"
+    },
+    {
+      "id": "CVE-2026-151427",
+      "description": "A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. This affects an unknown part of the file admin/shop_offline.php of the component Shop Offline. The manipulation of the argument customers_groups results in sql injection. The attack may be launched remotely. The exploit is ",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/leafar3103/adivisory/blob/main/01-admin-shop_offline.php.en.txt",
+        "https://github.com/modified-shop/modified-shop/commit/c3a2fec4cf7f275dc2d7332bc8d7392c1ddc072c",
+        "https://github.com/modified-shop/modified-shop/pull/3793"
+      ],
+      "published": "2026-12-15T02:19:46.970"
+    },
+    {
+      "id": "CVE-2026-151428",
+      "description": "A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects unknown code of the file admin/content_manager.php of the component Content Manager. This manipulation of the argument content_id causes sql injection. Remote exploitation of the attack is possible. The ",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/modified-shop/modified-shop/releases/tag/v3.3.1",
+        "https://github.com/modified-shop/modified-shop/security/advisories/GHSA-72x5-qhwf-m5jc",
+        "https://vuldb.com/cve/CVE-2026-151428"
+      ],
+      "published": "2026-12-15T02:19:47.290"
+    },
+    {
+      "id": "CVE-2026-151413",
+      "description": "A weakness has been identified in weison-tech yii2-cms up to 1.0.2. Affected by this vulnerability is the function checkRule of the file protected/core/modules/admin/modules/rbac/models/AuthItemModel.php of the component RBAC Admin Module. Executing a manipulation of the argument ruleName can lead t",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-470"
+      ],
+      "references": [
+        "https://github.com/Yxuan18/vul/blob/main/2026/weison-yii2cms-rulename-instantiation/README.md",
+        "https://vuldb.com/cve/CVE-2026-151413",
+        "https://vuldb.com/submit/1123026"
+      ],
+      "published": "2026-12-15T00:18:16.060"
+    },
+    {
+      "id": "CVE-2026-151807",
+      "description": "FreshRSS is a free, self-hostable RSS aggregator. Its feed-fetch IP guard did not block RFC 8215 local-use NAT64 addresses. A user allowed to add a feed could cause the server to send requests to private IPv4 services if a reachable NAT64 translator routed that prefix. Version 1.30.1 adds the missin",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/FreshRSS/FreshRSS/commit/d5e13066bc96c32d6165f87875b5e8515df8567f",
+        "https://github.com/FreshRSS/FreshRSS/pull/9372",
+        "https://github.com/FreshRSS/FreshRSS/releases/tag/1.30.1"
+      ],
+      "published": "2026-12-15T00:18:16.313"
+    },
+    {
+      "id": "CVE-2026-65978",
+      "description": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-65875. Reason: This candidate is a duplicate of CVE-2026-65875. Notes: All CVE users should reference CVE-2026-65875 instead of this candidate.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-15T00:18:16.633"
+    },
+    {
+      "id": "CVE-2026-92710",
+      "description": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-19654. Reason: This candidate is a duplicate of CVE-2026-19654. Notes: All CVE users should reference CVE-2026-19654 instead of this candidate.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-15T00:18:16.727"
+    },
+    {
+      "id": "CVE-2026-141533",
+      "description": "Out-of-bounds read in Apple iOS MakerNote support in unreleased ffmpeg commits after release 9.0.3 and before release 9.1 allows attackers to test two bytes of adjacent heap memory for equality via overreading buffers",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-125"
+      ],
+      "references": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0058.md"
+      ],
+      "published": "2026-12-15T02:19:45.467"
+    },
+    {
+      "id": "CVE-2026-152084",
+      "description": "An improper authorization vulnerability in ONLYOFFICE Docs 9.4 before 10.0 allows an attacker, with access to a valid document session token, to perform operations beyond the token's intended scope, aka a \"possibility of using an editor token to access Document Builder.\"",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md"
+      ],
+      "published": "2026-12-15T02:19:49.780"
+    }
+  ]
+}
