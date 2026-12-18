@@ -1,0 +1,342 @@
+{
+  "timestamp": "2026-12-18T08:30:50.817770+00:00",
+  "scan_id": "014768ca3c",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 4,
+      "HIGH": 12,
+      "MEDIUM": 4
+    },
+    "top_cwes": [
+      [
+        "CWE-416",
+        12
+      ],
+      [
+        "CWE-295",
+        2
+      ],
+      [
+        "CWE-843",
+        1
+      ],
+      [
+        "CWE-362",
+        1
+      ],
+      [
+        "CWE-367",
+        1
+      ]
+    ],
+    "threat_index": 494.5,
+    "critical_count": 4
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 494.5,
+        "yesterday": 193.9,
+        "change_pct": 155.0
+      },
+      "critical_count": {
+        "today": 4,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-153100",
+      "description": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/590071824"
+      ],
+      "published": "2026-12-16T00:23:32.767"
+    },
+    {
+      "id": "CVE-2026-153102",
+      "description": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/590071827"
+      ],
+      "published": "2026-12-16T00:23:33.023"
+    },
+    {
+      "id": "CVE-2026-153105",
+      "description": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/590071831"
+      ],
+      "published": "2026-12-16T00:23:33.377"
+    },
+    {
+      "id": "CVE-2026-153107",
+      "description": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/591500833"
+      ],
+      "published": "2026-12-16T00:23:33.627"
+    },
+    {
+      "id": "CVE-2026-153096",
+      "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-843"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/592453632"
+      ],
+      "published": "2026-12-16T00:23:32.267"
+    },
+    {
+      "id": "CVE-2026-153099",
+      "description": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/591950863"
+      ],
+      "published": "2026-12-16T00:23:32.657"
+    },
+    {
+      "id": "CVE-2026-153101",
+      "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/591883281"
+      ],
+      "published": "2026-12-16T00:23:32.893"
+    },
+    {
+      "id": "CVE-2026-153103",
+      "description": "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/590071828"
+      ],
+      "published": "2026-12-16T00:23:33.143"
+    },
+    {
+      "id": "CVE-2026-153104",
+      "description": "Use after free in Parser in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/590071829"
+      ],
+      "published": "2026-12-16T00:23:33.260"
+    },
+    {
+      "id": "CVE-2026-153097",
+      "description": "Use after free in UI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/591883273"
+      ],
+      "published": "2026-12-16T00:23:32.433"
+    },
+    {
+      "id": "CVE-2026-153098",
+      "description": "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/590071820"
+      ],
+      "published": "2026-12-16T00:23:32.547"
+    },
+    {
+      "id": "CVE-2026-153110",
+      "description": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/583149616"
+      ],
+      "published": "2026-12-16T00:23:34.017"
+    },
+    {
+      "id": "CVE-2026-153111",
+      "description": "Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security sev",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-362"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/584272432"
+      ],
+      "published": "2026-12-16T00:23:34.130"
+    },
+    {
+      "id": "CVE-2026-153108",
+      "description": "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-367"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/585625637"
+      ],
+      "published": "2026-12-16T00:23:33.763"
+    },
+    {
+      "id": "CVE-2026-152981",
+      "description": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless mailstream_ssl_set_server_certicate() is called. On-path attackers can present any certificate to intercept IMAP, P",
+      "severity": "HIGH",
+      "score": 7.4,
+      "cwes": [
+        "CWE-295"
+      ],
+      "references": [
+        "https://github.com/dinhvh/libetpan/blob/2.0.1/src/data-types/mailstream_openssl.c#L1017-L1025",
+        "https://github.com/dinhvh/libetpan/blob/2.0.1/src/data-types/mailstream_openssl.c#L383-L391",
+        "https://github.com/dinhvh/libetpan/pull/474"
+      ],
+      "published": "2026-12-16T00:23:31.920"
+    },
+    {
+      "id": "CVE-2026-152982",
+      "description": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in the GnuTLS backend that accepts any server certificate because ssl_data_new() performs gnutls_handshake() without verifying the peer. On-path attackers can present a self-signed certificate for an unrelated host to i",
+      "severity": "HIGH",
+      "score": 7.4,
+      "cwes": [
+        "CWE-295"
+      ],
+      "references": [
+        "https://github.com/dinhvh/libetpan/blob/2.0.1/src/data-types/mailstream_gnutls.c#L279-L326",
+        "https://github.com/dinhvh/libetpan/blob/2.0.1/src/data-types/mailstream_gnutls.c#L929-L934",
+        "https://github.com/dinhvh/libetpan/pull/474"
+      ],
+      "published": "2026-12-16T00:23:32.097"
+    },
+    {
+      "id": "CVE-2026-152980",
+      "description": "Internxt drive-server-wip before commit cdc7271 contains an improper authentication vulnerability in UserController.createUser that allows unauthenticated attackers to claim pre-created users without email verification. Attackers can sign up with an unregistered invitee's email to receive their pend",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/internxt/drive-server-wip/blob/adc25e5c55afd33799fe91e9e37de628a77921e4/src/modules/user/user.controller.ts#L138-L176",
+        "https://github.com/internxt/drive-server-wip/blob/adc25e5c55afd33799fe91e9e37de628a77921e4/src/modules/user/user.usecase.ts#L740-L810",
+        "https://github.com/internxt/drive-server-wip/commit/cdc72712b50cc83a7ed403fc44d970a8fd070cfd"
+      ],
+      "published": "2026-12-16T00:23:31.223"
+    },
+    {
+      "id": "CVE-2024-58411",
+      "description": "Afterlogic WebMail Lite before 9.7.7.build12 contains a stored cross-site scripting vulnerability in MailSo HtmlUtils::ClearHtml() because its event-handler denylist omits ontoggle. Unauthenticated attackers can send an HTML e-mail with a details open ontoggle payload that executes JavaScript when o",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/afterlogic/MailSo/blob/1.5.66/lib/MailSo/Base/HtmlUtils.php#L901-L909",
+        "https://github.com/afterlogic/MailSo/commit/2409c27217fe0ff2260b76f0e2635abaac8909e4",
+        "https://github.com/afterlogic/MailSo/commit/65807fd74a183fa8a554797fecdba56261d515ce"
+      ],
+      "published": "2026-12-16T00:18:59.267"
+    },
+    {
+      "id": "CVE-2026-153106",
+      "description": "Confused deputy in Mobile in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker to obtain sensitive information via a co-installed app. (Chromium security severity: High)",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-441"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/586074650"
+      ],
+      "published": "2026-12-16T00:23:33.497"
+    },
+    {
+      "id": "CVE-2026-153109",
+      "description": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/574804521"
+      ],
+      "published": "2026-12-16T00:23:33.887"
+    }
+  ]
+}
