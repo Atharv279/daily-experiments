@@ -1,0 +1,359 @@
+{
+  "timestamp": "2026-12-19T08:10:13.985747+00:00",
+  "scan_id": "e95e18b90c",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 5,
+      "MEDIUM": 8,
+      "UNKNOWN": 7
+    },
+    "top_cwes": [
+      [
+        "CWE-416",
+        2
+      ],
+      [
+        "CWE-787",
+        2
+      ],
+      [
+        "CWE-125",
+        2
+      ],
+      [
+        "CWE-79",
+        2
+      ],
+      [
+        "CWE-613",
+        1
+      ]
+    ],
+    "threat_index": 200.1,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 200.1,
+        "yesterday": 494.5,
+        "change_pct": -59.5
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 4,
+        "change_pct": -100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2023-54428",
+      "description": "Graphviz before 16.1.1 contains a use-after-free vulnerability in flat_reorder in lib/dotgen/mincross.c that installs an incomplete rank order when clustered flat edges constrain nodes. Attackers can supply a crafted DOT graph with weighted flat edges inside clusters, causing makeflatedge to read fr",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.0/lib/dotgen/mincross.c#L1328-L1371",
+        "https://gitlab.com/graphviz/graphviz/-/commit/9fb21f5700f80d85bb6315917cce67fd89944645",
+        "https://gitlab.com/graphviz/graphviz/-/issues/2368"
+      ],
+      "published": "2026-12-17T15:21:08.407"
+    },
+    {
+      "id": "CVE-2025-71483",
+      "description": "Graphviz before 14.1.3 contains a heap-based out-of-bounds write vulnerability in agstrcanon_bytes that allows attackers to overrun a buffer by one byte by omitting space for the terminating NUL. Attackers can supply a crafted DOT graph with an empty HTML-like attribute value written back in DOT for",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/14.1.2/lib/cgraph/agstrcanon.h#L11-L18",
+        "https://gitlab.com/graphviz/graphviz/-/blob/14.1.2/lib/cgraph/write.c#L209-L244",
+        "https://gitlab.com/graphviz/graphviz/-/commit/f96faf64a5b3ebfd474e42e31975c58c1cc3fc68"
+      ],
+      "published": "2026-12-17T15:21:12.990"
+    },
+    {
+      "id": "CVE-2025-71484",
+      "description": "Graphviz through 16.1.3 contains a heap-based out-of-bounds write vulnerability in the TB_balance function in lib/common/ns.c that lets attackers corrupt heap memory via conflicting rank constraints. Attackers can supply a crafted DOT graph where a rank=min or rank=source subgraph shares a node with",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.3/lib/common/ns.c#L885-L952",
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.3/lib/dotgen/rank.c#L366-L419",
+        "https://gitlab.com/graphviz/graphviz/-/commit/4807dd7388fa90dc071f88759f5fdede7b0f35ab"
+      ],
+      "published": "2026-12-17T15:21:13.180"
+    },
+    {
+      "id": "CVE-2025-71488",
+      "description": "Graphviz before 16.1.1 contains a use-after-free vulnerability in the flat_edges function of lib/dotgen/flat.c that allows attackers to access freed heap memory through inconsistent rank creation. Attackers can supply a crafted DOT graph with a labeled flat edge between rank-0 nodes in a rank=same s",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.0/lib/dotgen/flat.c#L104-L110",
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.0/lib/dotgen/flat.c#L279-L290",
+        "https://gitlab.com/graphviz/graphviz/-/commit/4e50c9abd08b1ad5e17c2246d53ff9ab15a9b398"
+      ],
+      "published": "2026-12-17T15:21:13.827"
+    },
+    {
+      "id": "CVE-2026-154418",
+      "description": "A weakness has been identified in awinogrodzki next-firebase-auth-edge 1.12.0/1.12.1/1.13.0-canary.1. This issue affects the function setAuthCookies/getCustomIdAndRefreshTokens of the file src/next/cookies/index.ts of the component authMiddleware. This manipulation causes session expiration. It is p",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-613"
+      ],
+      "references": [
+        "https://github.com/awinogrodzki/next-firebase-auth-edge/",
+        "https://github.com/awinogrodzki/next-firebase-auth-edge/commit/05ac24e2ebf7c9f06456d6f41f8f6a1d19fbc228",
+        "https://github.com/awinogrodzki/next-firebase-auth-edge/issues/365"
+      ],
+      "published": "2026-12-17T01:19:33.447"
+    },
+    {
+      "id": "CVE-2025-71485",
+      "description": "Graphviz before 16.1.2 contains a heap-based out-of-bounds read vulnerability in the reallyroutespline function in lib/pathplan/route.c that uses an unchecked maxi split index. Attackers can supply a crafted DOT graph with an extreme fontsize attribute to read inps[-1] and inps[-2], crashing dot or ",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-125"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.1/lib/pathplan/route.c#L127-L143",
+        "https://gitlab.com/graphviz/graphviz/-/commit/fbd49b34f14b6b4ab69b899b29f66ca0a14da13e",
+        "https://gitlab.com/graphviz/graphviz/-/issues/2746"
+      ],
+      "published": "2026-12-17T15:21:13.410"
+    },
+    {
+      "id": "CVE-2025-71486",
+      "description": "Graphviz before 16.1.1 contains a heap-based out-of-bounds read vulnerability in the checkpath function in lib/common/routespl.c that indexes boxes[boxn - 1] after removing all degenerate routing boxes. Attackers can supply a crafted DOT graph with extreme fontsize or node height attributes to crash",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-125"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.0/lib/common/routespl.c#L635-L652",
+        "https://gitlab.com/graphviz/graphviz/-/blob/16.1.0/lib/common/routespl.c#L746-L751",
+        "https://gitlab.com/graphviz/graphviz/-/commit/94719107c67731f8e12806c277623cb6d31a43ad"
+      ],
+      "published": "2026-12-17T15:21:13.603"
+    },
+    {
+      "id": "CVE-2026-132405",
+      "description": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in iPadOS 26.7.4, macOS Tahoe 26.7.4. Processing a maliciously crafted movie may result in the disclosure of process memory.",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150144"
+      ],
+      "published": "2026-12-17T00:18:33.877"
+    },
+    {
+      "id": "CVE-2026-154417",
+      "description": "A security flaw has been discovered in awinogrodzki next-firebase-auth-edge 1.12.0/1.12.1/1.13.0-canary.1. This vulnerability affects unknown code. The manipulation results in improper handling of url encoding. The exploit has been released to the public and may be used for attacks. Upgrading to ver",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-172",
+        "CWE-177"
+      ],
+      "references": [
+        "https://github.com/awinogrodzki/next-firebase-auth-edge/",
+        "https://github.com/awinogrodzki/next-firebase-auth-edge/commit/e50b5c42df52c8025bf02407fb51cfae0d0efc6f",
+        "https://github.com/awinogrodzki/next-firebase-auth-edge/issues/365"
+      ],
+      "published": "2026-12-17T00:18:46.670"
+    },
+    {
+      "id": "CVE-2025-71482",
+      "description": "Graphviz before 14.1.3 contains an uncontrolled recursion vulnerability in the dfs_cutval function in lib/common/ns.c that walks the network simplex spanning tree without depth limits. Attackers can supply a crafted DOT graph with large minlen edge attributes producing a deep spanning tree to exhaus",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-674"
+      ],
+      "references": [
+        "https://gitlab.com/graphviz/graphviz/-/blob/14.1.2/lib/common/ns.c#L1067-L1077",
+        "https://gitlab.com/graphviz/graphviz/-/commit/f13493ea17a3094f81176be5a5dfbb9ce2869ea1",
+        "https://gitlab.com/graphviz/graphviz/-/issues/2743"
+      ],
+      "published": "2026-12-17T15:21:12.770"
+    },
+    {
+      "id": "CVE-2026-154420",
+      "description": "A vulnerability was detected in langgenius dify up to 1.21.0. The affected element is the function check_workspace_member_invite_permission in the library api/libs/workspace_permission.py of the component Workspace Member Invitation Authorization. Performing a manipulation results in incorrect autho",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-285",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/langgenius/dify/",
+        "https://github.com/langgenius/dify/pull/47608",
+        "https://vuldb.com/cve/CVE-2026-154420"
+      ],
+      "published": "2026-12-17T01:19:34.067"
+    },
+    {
+      "id": "CVE-2026-145394",
+      "description": "A logic issue was addressed with improved checks. This issue is fixed in iPadOS 26.7.4. An attacker in physical proximity may be able to cause a denial-of-service.",
+      "severity": "MEDIUM",
+      "score": 4.6,
+      "cwes": [
+        "CWE-693"
+      ],
+      "references": [
+        "https://support.apple.com/en-us/150142"
+      ],
+      "published": "2026-12-17T00:18:39.337"
+    },
+    {
+      "id": "CVE-2026-154419",
+      "description": "A security vulnerability has been detected in vgmstream r2083/r2117/r2168. Impacted is the function init_vgmstream_wbnd_sdbk of the file src/meta/xwb.c of the component XWB Parser. Such manipulation leads to divide by zero. It is possible to launch the attack remotely. The exploit has been disclosed",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-369",
+        "CWE-404"
+      ],
+      "references": [
+        "https://github.com/user-attachments/files/35720037/xwb_crash_365_examples.zip",
+        "https://github.com/vgmstream/vgmstream/",
+        "https://github.com/vgmstream/vgmstream/commit/fdff0f485ca39658f19372eb298ac1eabc3e6210"
+      ],
+      "published": "2026-12-17T01:19:33.750"
+    },
+    {
+      "id": "CVE-2026-149332",
+      "description": "Joomla Extension - joomboost.com - Path traversal and unrestricted file upload in documents in JoomCRM extension 1.0.0-6.4.9 - The documents feature did not prevent path traversal, checked only a part of the file extension, allowed shared documents to be changed by other members and stored documents",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "references": [
+        "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+        "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+        "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+      ],
+      "published": "2026-12-17T00:18:41.103"
+    },
+    {
+      "id": "CVE-2026-149333",
+      "description": "Joomla Extension - joomboost.com - Improper validation of lead form submissions in JoomCRM extension 1.0.0-6.4.9 - Lead form submissions could set the owner, status, source and type of a lead and unknown fields, skip the captcha check, redirect to external sites and link the lead to an existing Joom",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-915"
+      ],
+      "references": [
+        "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+        "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+        "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+      ],
+      "published": "2026-12-17T00:18:41.223"
+    },
+    {
+      "id": "CVE-2026-149334",
+      "description": "Joomla Extension - joomboost.com - SQL injection in lead notifier in JoomCRM extension 1.0.0-6.4.9 - The lead notifier used form field values in SQL statements.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-89"
+      ],
+      "references": [
+        "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+        "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+        "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+      ],
+      "published": "2026-12-17T00:18:41.343"
+    },
+    {
+      "id": "CVE-2026-149338",
+      "description": "Joomla Extension - joomboost.com - CSRF in data changing tasks in JoomCRM extension 1.0.0-6.4.9 - Tasks changing data in the site and administrator applications lacked a CSRF token check.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-352"
+      ],
+      "references": [
+        "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+        "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+        "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+      ],
+      "published": "2026-12-17T00:18:41.467"
+    },
+    {
+      "id": "CVE-2026-149339",
+      "description": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social links and custom fields in JoomCRM extension 1.0.0-6.4.9 - Names, descriptions and social links in item headers, lists, print views and reports and custom field names and values on company, contact and deal pages were outpu",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+        "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+        "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+      ],
+      "published": "2026-12-17T00:18:41.583"
+    },
+    {
+      "id": "CVE-2026-14473",
+      "description": "Baserow 2.2.2 contains a stored cross-site scripting vulnerability in the Application Builder Text element when configured for Markdown. A user who can edit a Builder page can store a code-span payload whose content is inserted into generated HTML without escaping by the custom code_inline renderer.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://fluidattacks.com/advisories/thriller",
+        "https://github.com/baserow/baserow",
+        "https://github.com/baserow/baserow/commit/d709d82920d041cdb308f1e10277c3b21b3a924f"
+      ],
+      "published": "2026-12-17T00:18:41.703"
+    },
+    {
+      "id": "CVE-2024-8928",
+      "description": "Temporary files left behind by aborted requests can fill the disk.\n\nPHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request excee",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-400",
+        "CWE-459"
+      ],
+      "references": [
+        "https://github.com/php/php-src/security/advisories/GHSA-626f-5vcj-8h2p",
+        "http://www.openwall.com/lists/oss-security/2025/04/13/2"
+      ],
+      "published": "2026-12-17T15:21:11.203"
+    }
+  ]
+}
