@@ -1,0 +1,342 @@
+{
+  "timestamp": "2026-12-20T08:28:09.777939+00:00",
+  "scan_id": "987b5e2592",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 4,
+      "HIGH": 5,
+      "MEDIUM": 9,
+      "LOW": 1,
+      "UNKNOWN": 1
+    },
+    "top_cwes": [
+      [
+        "CWE-284",
+        3
+      ],
+      [
+        "CWE-912",
+        2
+      ],
+      [
+        "CWE-119",
+        2
+      ],
+      [
+        "CWE-121",
+        2
+      ],
+      [
+        "CWE-200",
+        2
+      ]
+    ],
+    "threat_index": 367.7,
+    "critical_count": 4
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 367.7,
+        "yesterday": 200.1,
+        "change_pct": 83.8
+      },
+      "critical_count": {
+        "today": 4,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-144285",
+      "description": "Netis Systems\u00a0MW5360 Router\n contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity.",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-912"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+        "https://www.netis-systems.com/about/contact.html"
+      ],
+      "published": "2026-12-18T00:17:47.107"
+    },
+    {
+      "id": "CVE-2026-155178",
+      "description": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. The exploit has been",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-119",
+        "CWE-122"
+      ],
+      "references": [
+        "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7/",
+        "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0026-authenticated-app-guest-export-heap-overflow",
+        "https://vuldb.com/cve/CVE-2026-155178"
+      ],
+      "published": "2026-12-18T00:17:47.677"
+    },
+    {
+      "id": "CVE-2026-134905",
+      "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT\nships with hard-coded credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default supe",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "cwes": [
+        "CWE-798"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+        "https://www.tendacn.com/support/office"
+      ],
+      "published": "2026-12-18T00:17:46.133"
+    },
+    {
+      "id": "CVE-2026-134911",
+      "description": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an authorized address, such as through a shared network address or proxy, could obta",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "cwes": [
+        "CWE-290"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      ],
+      "published": "2026-12-18T01:17:46.360"
+    },
+    {
+      "id": "CVE-2026-142705",
+      "description": "Release 0.77.4 added two gRPC methods for the remote filestore, FSWriteBuffer and FSDelete. Their permission check lists READ_RESULTS next to DATASTORE_ACCESS, and checkToken treats the listed permissions as alternatives. A principal that only has READ_RESULTS, such as an API client certificate with",
+      "severity": "HIGH",
+      "score": 8.7,
+      "cwes": [
+        "CWE-269",
+        "CWE-863"
+      ],
+      "references": [
+        "http://docs.velociraptor.app/announcements/advisories/cve-2026-142705",
+        "https://github.com/Velocidex/velociraptor/commit/fafeadfa6af530eb9d009d8a9e8198fcdf2383a2"
+      ],
+      "published": "2026-12-18T00:17:46.687"
+    },
+    {
+      "id": "CVE-2026-140328",
+      "description": "DPS Telecom NetGuardian 832A G5 contains an out-of-bounds write in DCP message processing. An unauthenticated remote attacker could send crafted network data that writes beyond the intended buffer, potentially corrupting memory.",
+      "severity": "HIGH",
+      "score": 8.2,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      ],
+      "published": "2026-12-18T01:17:46.547"
+    },
+    {
+      "id": "CVE-2026-94551",
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.0.1 through 1.7.8, nfdump's nfcapd collector can free an IPFIX data-template sequencer during Options Template replacement without updating links in the sequencer",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://github.com/phaag/nfdump/releases/tag/v1.7.9",
+        "https://github.com/phaag/nfdump/security/advisories/GHSA-35rg-4vr7-fmr2"
+      ],
+      "published": "2026-12-18T00:17:49.240"
+    },
+    {
+      "id": "CVE-2026-134906",
+      "description": "DPS Telecom NetGuardian 832A G5 uses non-unique default administrative and SNMP credentials, stores and displays the administrative password in plaintext, and performs password comparisons without preserving case distinctions. An attacker could use these weaknesses to recover credentials or obtain u",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-256"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      ],
+      "published": "2026-12-18T01:17:46.187"
+    },
+    {
+      "id": "CVE-2026-146410",
+      "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT \n\ncontains an undocumented pre-authentication backdoor that allows an unauthenticated attacker on the local network to modify firewall rules and expose a root-owned telnet service. The telnet service still requires valid credentials for login. On devices retaini",
+      "severity": "HIGH",
+      "score": 7.1,
+      "cwes": [
+        "CWE-912"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+        "https://www.tendacn.com/support/office"
+      ],
+      "published": "2026-12-18T00:17:47.313"
+    },
+    {
+      "id": "CVE-2026-134590",
+      "description": "DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing. An unauthenticated remote attacker could send crafted SSH traffic to corrupt stack memory, potentially causing a denial of service or altering program control flow.",
+      "severity": "MEDIUM",
+      "score": 6.8,
+      "cwes": [
+        "CWE-121"
+      ],
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      ],
+      "published": "2026-12-18T01:17:45.967"
+    },
+    {
+      "id": "CVE-2026-142765",
+      "description": "Hinemos provided by NTT DATA INTELLILINK Corporation contains an improper authentication vulnerability, which may allow repository registration information for the managed node to be obtained by a remote unauthenticated attacker who can connect via network to the server where the product is running.",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-306"
+      ],
+      "references": [
+        "https://jvn.jp/en/jp/JVN11272932/",
+        "https://www.hinemos.info/hinemos-vulnerability-20261216"
+      ],
+      "published": "2026-12-18T00:17:46.900"
+    },
+    {
+      "id": "CVE-2026-138272",
+      "description": "In Revive Adserver through 6.1.0, a legacy code path in tracker-edit.php loads a tracker using the advertiser ID supplied in the request, while only access to that advertiser is checked. An authenticated manager can view the name, description and settings of a tracker belonging to another agency, an",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-639"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4247648"
+      ],
+      "published": "2026-12-18T00:17:46.493"
+    },
+    {
+      "id": "CVE-2026-155180",
+      "description": "A vulnerability was determined in DrayTek Vigor2960 1.5.1.6. This issue affects some unknown processing of the file mainfunction.cgi of the component cfgimport. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclo",
+      "severity": "MEDIUM",
+      "score": 4.9,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7/",
+        "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0027-authenticated-cfgimport-off-by-one-return-address-corruption",
+        "https://vuldb.com/cve/CVE-2026-155180"
+      ],
+      "published": "2026-12-18T00:17:47.933"
+    },
+    {
+      "id": "CVE-2026-93702",
+      "description": "In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer invocation settings. An attacker can craft a link to the invocation page of an interstitial zone that executes JavaScript in the administration inte",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4249532"
+      ],
+      "published": "2026-12-18T00:17:48.390"
+    },
+    {
+      "id": "CVE-2026-138271",
+      "description": "In Revive Adserver through 6.1.0, the Ad Network VAST URL of Inline Network Video Ad banners is placed in a CDATA section without escaping CDATA terminators. An advertiser user allowed to modify their own banners can inject elements into VAST responses served for a publisher's zone. A crafted Tracki",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-91"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4246200"
+      ],
+      "published": "2026-12-18T00:17:46.317"
+    },
+    {
+      "id": "CVE-2026-93704",
+      "description": "In Revive Adserver through 6.1.0, the website list of the report scope field is not filtered for advertiser users whose banners are not linked to any zone. Such users can see the names and identifiers of the websites of all agencies, and use them as report scope. The disclosure is limited to website",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4260588"
+      ],
+      "published": "2026-12-18T00:17:48.730"
+    },
+    {
+      "id": "CVE-2026-93705",
+      "description": "In Revive Adserver through 6.1.0, the API does not enforce some of the permissions that managers can grant or deny to advertiser and website users. A website user can delete zones of their website while the zone deletion permission is denied, and an advertiser user allowed to modify banners can acti",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-284"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4264891"
+      ],
+      "published": "2026-12-18T00:17:48.900"
+    },
+    {
+      "id": "CVE-2026-93706",
+      "description": "In Revive Adserver through 6.1.0, the access checks of a single request can be performed against different accounts, because the active account is automatically switched to the one owning each checked object. An authenticated manager also linked to an advertiser or website account of another agency ",
+      "severity": "MEDIUM",
+      "score": 4.2,
+      "cwes": [
+        "CWE-284"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4275437"
+      ],
+      "published": "2026-12-18T00:17:49.063"
+    },
+    {
+      "id": "CVE-2026-93703",
+      "description": "In Revive Adserver through 6.1.0, the channels referenced in a banner's delivery rules are not validated when saved. An authenticated manager can reference a channel belonging to another agency in the delivery rules of their own banner, and then use anonymous delivery requests to infer, one conditio",
+      "severity": "LOW",
+      "score": 3.1,
+      "cwes": [
+        "CWE-284"
+      ],
+      "references": [
+        "https://hackerone.com/reports/4250617"
+      ],
+      "published": "2026-12-18T00:17:48.560"
+    },
+    {
+      "id": "CVE-2026-149223",
+      "description": "Exposure of Sensitive Information to an Unauthorized Actor (CWE-200) in QCOW2 cluster offset validation (QcowState::is_refcount_addressable_cluster_offset in block/src/formats/qcow/metadata.rs) in Cloud Hypervisor versions before 54.2 allows a guest to corrupt the metadata of a writable QCOW2 disk i",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://github.com/cloud-hypervisor/cloud-hypervisor/commit/5b8ecd4eeb30369015955604fbf2f1959b83a2d0",
+        "https://github.com/cloud-hypervisor/cloud-hypervisor/commit/6223afe445165fe7b7b3dd9add84c0a75783b65c",
+        "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/tag/v54.2"
+      ],
+      "published": "2026-12-18T00:17:47.493"
+    }
+  ]
+}
