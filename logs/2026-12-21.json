@@ -1,0 +1,317 @@
+{
+  "timestamp": "2026-12-21T17:58:56.363899+00:00",
+  "scan_id": "e004835955",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 6,
+      "MEDIUM": 6,
+      "LOW": 5,
+      "UNKNOWN": 2
+    },
+    "top_cwes": [
+      [
+        "CWE-79",
+        4
+      ],
+      [
+        "CWE-89",
+        1
+      ],
+      [
+        "CWE-287",
+        1
+      ],
+      [
+        "CWE-416",
+        1
+      ],
+      [
+        "CWE-770",
+        1
+      ]
+    ],
+    "threat_index": 274.1,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 274.1,
+        "yesterday": 367.7,
+        "change_pct": -25.5
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 4,
+        "change_pct": -75.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-155716",
+      "description": "A vulnerability in HPE Integrated\nLights-Out 7 (iLO 7) Firmware Update Manager (FUM)\u00a0 may allow an\nauthenticated privileged user\u00a0 to cause memory corruption, potentially\nleading to arbitrary code\nexecution or denial of service through a specially crafted firmware\npackage.",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "cwes": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+      ],
+      "published": "2026-12-19T06:41:31.747"
+    },
+    {
+      "id": "CVE-2026-155714",
+      "description": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) SSH configuration access controls may allow to\u00a0potentially execute code\nwith elevated permissions.",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+      ],
+      "published": "2026-12-19T06:41:31.410"
+    },
+    {
+      "id": "CVE-2026-155715",
+      "description": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) in webserver privilege management may allow to potentially execute code with\nelevated permissions.",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+      ],
+      "published": "2026-12-19T06:41:31.583"
+    },
+    {
+      "id": "CVE-2026-102575",
+      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute arbitrary SQL commands due to improper neutralization of special elements used in ",
+      "severity": "HIGH",
+      "score": 8.7,
+      "cwes": [
+        "CWE-89"
+      ],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300532"
+      ],
+      "published": "2026-12-20T20:07:59.603"
+    },
+    {
+      "id": "CVE-2026-100742",
+      "description": "The miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 does not require any password or one-time-code verification on one of its passwordless login flows, allowing unauthenticated attackers to log in as any user, including administrators, by supplying only a valid",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/6b46c797-20ce-4020-abc0-45040b0aea5b/"
+      ],
+      "published": "2026-12-20T20:05:13.073"
+    },
+    {
+      "id": "CVE-2026-128977",
+      "description": "Use-after-free in the NXP Vivante/Galcore GPU kernel\ndriver's DRM/Galcore bridge may allow a local low-privileged attacker to\nrelease video memory prematurely through the DRM interface, potentially\nresulting in arbitrary kernel memory modification and privilege escalation. The\naffected code is\u00a0built",
+      "severity": "HIGH",
+      "score": 7.8,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://github.com/nxp-imx/imx-manifest/blob/imx-linux-wrynose/GraphicsChangeLog"
+      ],
+      "published": "2026-12-19T06:07:42.990"
+    },
+    {
+      "id": "CVE-2026-105393",
+      "description": "The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not escape a user-supplied asset handle before reflecting it into an admin-bar menu that is rendered as raw HTML, allowing unauthenticated attackers to run arbitrary web scripts in the session of a high privilege user, such a",
+      "severity": "HIGH",
+      "score": 7.1,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/0ef7208c-cf40-43d9-9613-3f40a4051b51/"
+      ],
+      "published": "2026-12-20T20:11:07.420"
+    },
+    {
+      "id": "CVE-2026-105200",
+      "description": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a department field submitted through one of its HR REST API routes before storing it and later outputting it on an administrative screen, allowing users with a ERP: Complete H",
+      "severity": "MEDIUM",
+      "score": 6.8,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/01b8c2f5-1acc-4f85-a59d-e4b1e49c5c38/"
+      ],
+      "published": "2026-12-20T20:10:52.417"
+    },
+    {
+      "id": "CVE-2026-105201",
+      "description": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a transaction field submitted through its accounting REST API before storing it and rendering it back in the accounting views, allowing users with the ERP: Complete HR, Accoun",
+      "severity": "MEDIUM",
+      "score": 6.8,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/ad25c7a7-1ebe-43e2-b3a5-e3fd31b659c8/"
+      ],
+      "published": "2026-12-20T20:10:52.520"
+    },
+    {
+      "id": "CVE-2026-103759",
+      "description": "FreeRDP from 3.32.0 before 3.34.0 contains an unbounded channel reassembly vulnerability in ChannelPduTracker for SHOW_PROTOCOL channels like cliprdr, rdpdr, and rail. Authenticated clients can send fragmented messages with FIRST but no LAST flag, causing the server to retain every byte until sessio",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-770"
+      ],
+      "references": [
+        "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-wr95-2j89-rj7q",
+        "https://www.vulncheck.com/advisories/freerdp-before-3.34.0-memory-exhaustion-via-show-protocol-channel-reassembly"
+      ],
+      "published": "2026-12-20T20:09:13.973"
+    },
+    {
+      "id": "CVE-2026-155713",
+      "description": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) may allow an unauthorized access to protected firmware contents.",
+      "severity": "MEDIUM",
+      "score": 6.2,
+      "cwes": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+      ],
+      "published": "2026-12-19T06:41:30.687"
+    },
+    {
+      "id": "CVE-2026-150281",
+      "description": "a-template.js is a JavaScript template engine. In versions up to and including 0.8.1, the updateDataByString, remove, and removeDataByString helpers walk attacker-controlled paths from template data attributes without blocking prototype names such as __proto__, constructor, or prototype. When an app",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-1321"
+      ],
+      "references": [
+        "https://github.com/appleple/a-template.js/commit/4ab84158d049c321b774b239ed21d546b90308bf",
+        "https://github.com/appleple/a-template.js/releases/tag/v0.8.2",
+        "https://github.com/appleple/a-template.js/security/advisories/GHSA-8rc5-9c93-g86f"
+      ],
+      "published": "2026-12-19T06:36:42.570"
+    },
+    {
+      "id": "CVE-2026-155940",
+      "description": "### Summary\n\nStarlette's router accepted request paths with a trailing newline (`%0A`), allowing a request such as `/admin%0A` to match the `/admin` route.\n\n### Impact\n\nApplications relying on an upstream reverse proxy, API gateway, ingress controller, or middleware to enforce exact path-based acces",
+      "severity": "MEDIUM",
+      "score": 4.8,
+      "cwes": [
+        "CWE-436"
+      ],
+      "references": [
+        "https://cwe.mitre.org/data/definitions/436.html",
+        "https://github.com/Kludex/starlette/security/advisories/GHSA-r9ph-x68w-rx5r"
+      ],
+      "published": "2026-12-19T06:41:38.533"
+    },
+    {
+      "id": "CVE-2026-105395",
+      "description": "The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not prevent user-submitted content from containing an internal marker string that it later searches for and strips from the whole rendered page, allowing unauthenticated users to remove legitimate page content for all visitor",
+      "severity": "LOW",
+      "score": 3.7,
+      "cwes": [
+        "CWE-345"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/1e2d46ce-c17e-47fd-83d3-ece73b6297c3/"
+      ],
+      "published": "2026-12-20T20:11:07.617"
+    },
+    {
+      "id": "CVE-2026-105082",
+      "description": "FreeRDP from 2.0.0 before 3.34.0 contains a 32-bit integer overflow in remdesk_send_ctl_authenticate_pdu() that wraps the PDU allocation size. A malicious Remote Assistance server with a crafted .msrcIncident file can shrink the heap buffer and write attacker-controlled ticket data, corrupting the h",
+      "severity": "LOW",
+      "score": 3.6,
+      "cwes": [
+        "CWE-190"
+      ],
+      "references": [
+        "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-8jpm-c2mx-528q",
+        "https://www.vulncheck.com/advisories/freerdp-before-3.34.0-heap-buffer-overflow-via-remdesk-authenticate-pdu",
+        "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-8jpm-c2mx-528q"
+      ],
+      "published": "2026-12-20T20:10:39.587"
+    },
+    {
+      "id": "CVE-2025-15704",
+      "description": "The Countdown Timer & CountUp, Sales Countdown for WooCommerce WordPress plugin before 3.1.0 does not sanitise and escape some of its widget settings, which could allow high privilege users such as administrators to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability",
+      "severity": "LOW",
+      "score": 3.5,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/47be9e98-54b4-4d7a-91d2-cb2bc642dc9d/"
+      ],
+      "published": "2026-12-20T18:54:16.100"
+    },
+    {
+      "id": "CVE-2026-105136",
+      "description": "FreeRDP before 3.34.0 contains an integer overflow in the cliprdr FILECONTENTS_RESPONSE length computation that leads to a heap buffer overflow. A malicious RDP server can send a FILECONTENTS_REQUEST with a large cbRequested value, wrapping the allocation size and writing roughly 4 GiB past the buff",
+      "severity": "LOW",
+      "score": 3.3,
+      "cwes": [
+        "CWE-122"
+      ],
+      "references": [
+        "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-vfrr-9j6p-4pmp",
+        "https://www.vulncheck.com/advisories/freerdp-before-3.34.0-heap-overflow-via-cliprdr-filecontents-response"
+      ],
+      "published": "2026-12-20T20:10:44.470"
+    },
+    {
+      "id": "CVE-2026-105202",
+      "description": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not perform capability or ownership checks before returning employee HR records, allowing any authenticated user holding its low-privilege staff role to read other employees' salary history and pers",
+      "severity": "LOW",
+      "score": 2.7,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://wpscan.com/vulnerability/e388f75d-5580-4af1-a07a-7bd61244075e/"
+      ],
+      "published": "2026-12-20T20:10:52.617"
+    },
+    {
+      "id": "CVE-2026-152009",
+      "description": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource p",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-94",
+        "CWE-829"
+      ],
+      "references": [
+        "https://github.com/Budibase/budibase/commit/7eafecf33c44297283c72e5c32cc73aa1de0f239",
+        "https://github.com/Budibase/budibase/security/advisories/GHSA-6wc7-w493-mw5m"
+      ],
+      "published": "2026-12-19T06:38:47.637"
+    },
+    {
+      "id": "CVE-2026-103477",
+      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-20T20:08:56.743"
+    }
+  ]
+}
