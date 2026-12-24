@@ -1,0 +1,369 @@
+{
+  "timestamp": "2026-12-24T00:34:08.044591+00:00",
+  "scan_id": "7c52f6b4c6",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 9,
+      "HIGH": 1,
+      "MEDIUM": 5,
+      "LOW": 1,
+      "UNKNOWN": 4
+    },
+    "top_cwes": [
+      [
+        "CWE-119",
+        5
+      ],
+      [
+        "CWE-77",
+        4
+      ],
+      [
+        "CWE-78",
+        4
+      ],
+      [
+        "CWE-121",
+        3
+      ],
+      [
+        "CWE-79",
+        2
+      ]
+    ],
+    "threat_index": 434.2,
+    "critical_count": 9
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 434.2,
+        "yesterday": 198.6,
+        "change_pct": 118.6
+      },
+      "critical_count": {
+        "today": 9,
+        "yesterday": 1,
+        "change_pct": 800.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-156587",
+      "description": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-259",
+        "CWE-798"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip121w/01-hardcoded-maker-account",
+        "https://vuldb.com/cve/CVE-2026-156587",
+        "https://vuldb.com/submit/1143723"
+      ],
+      "published": "2026-12-22T01:18:08.230"
+    },
+    {
+      "id": "CVE-2026-156588",
+      "description": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. ",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/trendnet-tew-751dr/01-upnp-gena-cgi-command-injection",
+        "https://vuldb.com/cve/CVE-2026-156588",
+        "https://vuldb.com/submit/1143731"
+      ],
+      "published": "2026-12-22T01:18:08.493"
+    },
+    {
+      "id": "CVE-2026-156589",
+      "description": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made a",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow",
+        "https://vuldb.com/cve/CVE-2026-156589",
+        "https://vuldb.com/submit/1143734"
+      ],
+      "published": "2026-12-22T01:18:08.760"
+    },
+    {
+      "id": "CVE-2026-156590",
+      "description": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remo",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/d-link-dir-868l/01-dhcpv6-aftr-name-command-injection",
+        "https://vuldb.com/cve/CVE-2026-156590",
+        "https://vuldb.com/submit/1143733"
+      ],
+      "published": "2026-12-22T02:19:13.243"
+    },
+    {
+      "id": "CVE-2026-156581",
+      "description": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://hackmd.io/4EsG11U6RaSRQ78oIWnIsQ",
+        "https://vuldb.com/cve/CVE-2026-156581",
+        "https://vuldb.com/submit/1143180"
+      ],
+      "published": "2026-12-22T00:20:13.233"
+    },
+    {
+      "id": "CVE-2026-156584",
+      "description": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disclosed to the public ",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "references": [
+        "https://hackmd.io/gHDvo4JITzubiwHsBoi5Ng",
+        "https://vuldb.com/cve/CVE-2026-156584",
+        "https://vuldb.com/submit/1143182"
+      ],
+      "published": "2026-12-22T00:20:13.757"
+    },
+    {
+      "id": "CVE-2026-156586",
+      "description": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed ",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://hackmd.io/3GCsP6nHSgq6LoB66epw8w",
+        "https://vuldb.com/cve/CVE-2026-156586",
+        "https://vuldb.com/submit/1143184"
+      ],
+      "published": "2026-12-22T01:18:07.983"
+    },
+    {
+      "id": "CVE-2026-156591",
+      "description": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely. The exploit is n",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/d-link-dcs-1100/01-shell-cgi-eval-command-injection",
+        "https://vuldb.com/cve/CVE-2026-156591",
+        "https://vuldb.com/submit/1143735"
+      ],
+      "published": "2026-12-22T02:19:13.507"
+    },
+    {
+      "id": "CVE-2026-156583",
+      "description": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may ",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "references": [
+        "https://hackmd.io/RatEQrZ3RNixYRpp8OwNfQ",
+        "https://vuldb.com/cve/CVE-2026-156583",
+        "https://vuldb.com/submit/1143181"
+      ],
+      "published": "2026-12-22T00:20:13.480"
+    },
+    {
+      "id": "CVE-2026-156585",
+      "description": "A vulnerability was found in TOTOLINK A3700R 9.1.2u.6322_20220609. The impacted element is the function getCrpcConfig of the file /www/cgi-bin/cstecgi.cgi. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used.",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://hackmd.io/T3eIDWLCRVyXH03fuUpDsw",
+        "https://vuldb.com/cve/CVE-2026-156585",
+        "https://vuldb.com/submit/1143183"
+      ],
+      "published": "2026-12-22T00:20:14.167"
+    },
+    {
+      "id": "CVE-2026-102679",
+      "description": "Kite is a Kubernetes dashboard. In versions from 0.6.9 through 0.14.0, Kite checks access to the pod or service named in a Kubernetes proxy request before normalizing the upstream path. An authenticated user with read permission on a pod or service can escape the authorized proxy path and read other",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-647"
+      ],
+      "references": [
+        "https://github.com/kite-org/kite/commit/08116eed557f8d6982cc83af0b02991e0f3577d5",
+        "https://github.com/kite-org/kite/releases/tag/v0.14.1",
+        "https://github.com/kite-org/kite/security/advisories/GHSA-c534-2w9c-x7fm"
+      ],
+      "published": "2026-12-22T00:20:12.897"
+    },
+    {
+      "id": "CVE-2026-152589",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Jegstudio Gutenverse gutenverse allows Code Injection.This issue affects Gutenverse: from n/a before 4.2.7.",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-80"
+      ],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/gutenverse/vulnerability/wordpress-gutenverse-plugin-4-2-7-content-injection-vulnerability?_s_id=cve"
+      ],
+      "published": "2026-12-22T02:19:13.050"
+    },
+    {
+      "id": "CVE-2026-156593",
+      "description": "A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_content causes highly comp",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-404",
+        "CWE-409"
+      ],
+      "references": [
+        "https://github.com/sgl-project/sglang/",
+        "https://github.com/sgl-project/sglang/pull/53455",
+        "https://vuldb.com/cve/CVE-2026-156593"
+      ],
+      "published": "2026-12-22T02:19:13.790"
+    },
+    {
+      "id": "CVE-2026-156594",
+      "description": "A vulnerability has been found in sgl-project SGLang up to 1.0.0. This issue affects the function build_cosmos3_action_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/action/cosmos3.py. Such manipulation leads to allocation of resources. The attack may be launched remote",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-400",
+        "CWE-770"
+      ],
+      "references": [
+        "https://github.com/sgl-project/sglang/",
+        "https://github.com/sgl-project/sglang/pull/53894",
+        "https://vuldb.com/cve/CVE-2026-156594"
+      ],
+      "published": "2026-12-22T02:19:14.053"
+    },
+    {
+      "id": "CVE-2026-156595",
+      "description": "A vulnerability was found in elunez eladmin. Impacted is the function updateMenu of the file eladmin/eladmin-system/src/main/java/vip/eladmin/modules/system/rest/MenuController.java of the component Menu Management REST API. Performing a manipulation of the argument permission results in improper pr",
+      "severity": "MEDIUM",
+      "score": 4.7,
+      "cwes": [
+        "CWE-266",
+        "CWE-269"
+      ],
+      "references": [
+        "https://github.com/elunez/eladmin/",
+        "https://github.com/elunez/eladmin/commit/e682e7318b5ea9703d16a75ede727a5c55b3dd17",
+        "https://github.com/elunez/eladmin/issues/947"
+      ],
+      "published": "2026-12-22T03:18:00.473"
+    },
+    {
+      "id": "CVE-2026-156596",
+      "description": "A vulnerability was determined in Axiomatic Systems Bento4 up to 1.6.0-641. The affected element is the function AP4_BitReader::ReadCache of the file Source/C++/Core/Ap4Utils.cpp of the component HEVC Parser. Executing a manipulation can lead to out-of-bounds read. It is possible to launch the attac",
+      "severity": "LOW",
+      "score": 3.3,
+      "cwes": [
+        "CWE-119",
+        "CWE-125"
+      ],
+      "references": [
+        "https://github.com/axiomatic-systems/Bento4/commit/1dc8093ef78e1f997b87661661ff9b99d5e6bc45",
+        "https://github.com/axiomatic-systems/Bento4/issues/1066",
+        "https://github.com/axiomatic-systems/Bento4/pull/1073"
+      ],
+      "published": "2026-12-22T03:18:00.750"
+    },
+    {
+      "id": "CVE-2026-138610",
+      "description": "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows unauthenticated remote attackers to read any file accessible to the openEQUELLA service account, including database credentials and filestore contents. The attack uses a request path containin",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-36",
+        "CWE-73"
+      ],
+      "references": [
+        "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-rh4q-96rx-w55f",
+        "https://openequella.github.io/guides/"
+      ],
+      "published": "2026-12-22T01:18:07.603"
+    },
+    {
+      "id": "CVE-2026-138611",
+      "description": "A missing authorization vulnerability in the file and thumbnail serving endpoints of openEQUELLA before 2026.2.0 allows anyone who knows a staging area's identifier, including unauthenticated users, to retrieve files from another user's staging area. An authenticated user can upload an HTML file to ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-qgp8-696m-hgc4",
+        "https://openequella.github.io/guides/"
+      ],
+      "published": "2026-12-22T01:18:07.743"
+    },
+    {
+      "id": "CVE-2026-157019",
+      "description": "On the pages of a comment and of a bundle, Vulnerability-Lookup links the vulnerability identifiers (CVE, GHSA, PYSEC) of the description in the browser. The function linkifySecurityIdentifiers() rewrote the already sanitized HTML as a string, attribute values included. An identifier placed in an at",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/commit/0f129d0bbed4cf5669fa60ced9957f55d658a6d2",
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/releases/tag/v7.4.1"
+      ],
+      "published": "2026-12-22T01:18:09.163"
+    },
+    {
+      "id": "CVE-2026-157021",
+      "description": "Vulnerability-Lookup renders the description of JVNDB records as HTML without sanitizing it. The JVNDB feeder stores the description decoded from the RSS feed, and the jvndb_view template macro outputs it with the Jinja \"safe\" filter, so markup contained in a description becomes part of the page.\n\nA",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-79"
+      ],
+      "references": [
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/commit/0f129d0bbed4cf5669fa60ced9957f55d658a6d2",
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/releases/tag/v7.4.1"
+      ],
+      "published": "2026-12-22T01:18:09.443"
+    }
+  ]
+}
