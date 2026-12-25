@@ -1,0 +1,361 @@
+{
+  "timestamp": "2026-12-25T00:27:36.973308+00:00",
+  "scan_id": "79e6af0aed",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 9,
+      "MEDIUM": 8,
+      "UNKNOWN": 2
+    },
+    "top_cwes": [
+      [
+        "CWE-863",
+        3
+      ],
+      [
+        "CWE-22",
+        2
+      ],
+      [
+        "CWE-789",
+        2
+      ],
+      [
+        "CWE-287",
+        2
+      ],
+      [
+        "CWE-862",
+        2
+      ]
+    ],
+    "threat_index": 335.9,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 335.9,
+        "yesterday": 434.2,
+        "change_pct": -22.6
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 9,
+        "change_pct": -88.9
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-158339",
+      "description": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequence",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/Engine.cpp#L400-L406",
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/TransactionRx.cpp#L1098",
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/TransactionRx.cpp#L368"
+      ],
+      "published": "2026-12-23T00:19:04.230"
+    },
+    {
+      "id": "CVE-2026-158335",
+      "description": "Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x before 4.13.2 contains an expression language injection vulnerability in PlanBasedAuthenticationHandler.canHandleSelectionRule() allowing plan managers to execute code. Users with API OWNER plan manageme",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-917"
+      ],
+      "references": [
+        "https://github.com/gravitee-io/gravitee-api-management/blob/4.12.20/gravitee-apim-gateway/gravitee-apim-gateway-handlers/gravitee-apim-gateway-handlers-api/src/main/java/io/gravitee/gateway/handlers/api/security/PlanBasedAuthenticationHandler.java#L67-L98",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/3101593815dc6c85afd4b65748b0ef324eedfba9",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/7467617f4ce19a5d6170b21c16dcfd1f03fa243c"
+      ],
+      "published": "2026-12-23T00:19:03.473"
+    },
+    {
+      "id": "CVE-2026-158315",
+      "description": "Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An authenticated user can alter the generated SQL, potentially reading unauthorized da",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-20",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/cube-js/cube/blob/v1.4.5/CHANGELOG.md",
+        "https://github.com/cube-js/cube/blob/v1.6.73/CHANGELOG.md",
+        "https://github.com/cube-js/cube/blob/v1.7.24/CHANGELOG.md"
+      ],
+      "published": "2026-12-23T00:19:03.290"
+    },
+    {
+      "id": "CVE-2026-158314",
+      "description": "Cube is a semantic layer for building data applications. Prior to versions 1.4.4, 1.6.70, and 1.7.11, when its PostgreSQL-compatible SQL API is enabled and reachable, Cube can allocate excessive memory while processing network messages. An unauthenticated remote client can make the service unavailab",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-789"
+      ],
+      "references": [
+        "https://github.com/cube-js/cube/pull/11339",
+        "https://github.com/cube-js/cube/security/advisories/GHSA-mrw5-538h-3298"
+      ],
+      "published": "2026-12-23T00:19:03.110"
+    },
+    {
+      "id": "CVE-2026-158338",
+      "description": "zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEntries() that allows attackers controlling the source argument to package files outside the working directory. Attackers can supply absolute or '..' glob patterns to zip(), tar() or sevenZip() to disclose any file",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/maugenst/zip-a-folder/blob/5533c5550339a0998cf65ee3123db19863eefc6d/lib/core/FileCollector.ts#L87-L150",
+        "https://github.com/maugenst/zip-a-folder/commit/ac12a45d30cfc5f1040699c95c5f3b8773345094",
+        "https://github.com/maugenst/zip-a-folder/security/advisories/GHSA-68qf-qhjq-cqqv"
+      ],
+      "published": "2026-12-23T00:19:04.047"
+    },
+    {
+      "id": "CVE-2026-140323",
+      "description": "CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nEntries are stored under a transformed key: references are serialized, strings with charac",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-672"
+      ],
+      "references": [
+        "https://github.com/jonswar/perl-chi/commit/d25d57a10831b18b0f3a3f29c9117f351119f01a.patch",
+        "https://metacpan.org/release/ASB/CHI-0.62/changes"
+      ],
+      "published": "2026-12-23T01:18:04.307"
+    },
+    {
+      "id": "CVE-2026-158336",
+      "description": "Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from sig",
+      "severity": "HIGH",
+      "score": 7.4,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/twentyhq/twenty/blob/twenty/v2.73.0/packages/twenty-server/src/engine/core-modules/auth/services/auth.service.ts#L219-L253",
+        "https://github.com/twentyhq/twenty/blob/twenty/v2.73.0/packages/twenty-server/src/engine/core-modules/user-workspace/user-workspace.service.ts#L766-L800",
+        "https://github.com/twentyhq/twenty/commit/6963cc1629e6e66703b8940eda18935d990c6f48"
+      ],
+      "published": "2026-12-23T00:19:03.670"
+    },
+    {
+      "id": "CVE-2026-157167",
+      "description": "A security flaw has been discovered in WeEngine up to 2.9.13. This issue affects some unknown processing of the file web/source/site/entry.ctrl.php of the component Site Module Entry Controller. Performing a manipulation of the argument direct results in missing authorization. The attack can be init",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/yswnb18/weengine-unauth-module-entry/blob/main/we7_5_module_entry_bypass.py",
+        "https://vuldb.com/cve/CVE-2026-157167",
+        "https://vuldb.com/submit/1119722"
+      ],
+      "published": "2026-12-23T00:19:01.963"
+    },
+    {
+      "id": "CVE-2026-157169",
+      "description": "A security vulnerability has been detected in WeEngine up to 1.7.7. The affected element is an unknown function of the file web/source/cloud/dock.ctrl.php of the component Cloud Update Endpoint. The manipulation of the argument token leads to missing authentication. The attack may be initiated remot",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/yswnb18/weengine-unauth-module-entry",
+        "https://vuldb.com/cve/CVE-2026-157169",
+        "https://vuldb.com/submit/1119761"
+      ],
+      "published": "2026-12-23T00:19:02.507"
+    },
+    {
+      "id": "CVE-2026-158337",
+      "description": "custom-merge through 1.0.0 contains a prototype pollution vulnerability in the merge() function of createMerger() that allows attackers to modify Object.prototype via __proto__ keys. Attackers can supply a JSON-parsed merge source with an own __proto__ key to inject inherited properties process-wide",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-1321"
+      ],
+      "references": [
+        "https://gist.github.com/VanyaCherneha/66e906dcbfd15e8b9ada615a20f0e583#file-writeup-custom-merge-md",
+        "https://github.com/mlrawlings/custom-merge/blob/2cf09cf79007dc80a1a3145705d701818bcc1253/index.js#L30-L39",
+        "https://github.com/mlrawlings/custom-merge/issues/1"
+      ],
+      "published": "2026-12-23T00:19:03.867"
+    },
+    {
+      "id": "CVE-2026-102750",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, when Tcpreplay replays a capture through the KHIAL interface, its send path does not account for the space already occupied by the packet header before copying oversized packet data. Proc",
+      "severity": "MEDIUM",
+      "score": 6.6,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/9673d3f56d1096dd3b6a9a65cd55c1d7413dccd0",
+        "https://github.com/appneta/tcpreplay/commit/c41df0f8eee31cf6ed186fc8916e33829f2df322",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4"
+      ],
+      "published": "2026-12-23T01:18:02.287"
+    },
+    {
+      "id": "CVE-2026-157949",
+      "description": "The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how the server tracks these requests allows one client to answer a request intended for another client. By sending a specially crafted message with a predicted ID, an attacker can tric",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-346"
+      ],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-157949",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2605085"
+      ],
+      "published": "2026-12-23T00:19:02.760"
+    },
+    {
+      "id": "CVE-2026-158355",
+      "description": "Forgejo before 15.0.14, through 16.0.7, and before 17.0.4 contains an incorrect authorization vulnerability in GetAffectedFiles() that returns C-quoted paths which CheckFileProtection() fails to match against protected file patterns. Collaborators with write access can push or merge commits with fil",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://codeberg.org/forgejo/forgejo/commit/333382bb904f8f15c276d4299f263d91563d595b",
+        "https://codeberg.org/forgejo/forgejo/commit/b52991d2531882580a0b18cd7b78839136910ed7",
+        "https://codeberg.org/forgejo/forgejo/commit/fc49f004797fb5179e393b54a6670f23266b6f64"
+      ],
+      "published": "2026-12-23T00:19:04.420"
+    },
+    {
+      "id": "CVE-2026-158356",
+      "description": "GNOME libgxps through 0.3.2 contains a memory allocation with excessive size vulnerability in gxps_archive_read_entry() that passes uncapped ZIP entry sizes to g_malloc(). Attackers can supply a crafted XPS file declaring a huge entry size, such as in a ZIP64 extra field, to abort applications like ",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-789"
+      ],
+      "references": [
+        "https://gitlab.gnome.org/GNOME/libgxps/-/blob/0.3.2/libgxps/gxps-archive.c#L417-L418",
+        "https://gitlab.gnome.org/GNOME/libgxps/-/blob/0.3.2/libgxps/gxps-archive.c#L459-L463",
+        "https://gitlab.gnome.org/GNOME/libgxps/-/commit/a1f3413b477e18ddb4ad5d98bb39477e9176ed28"
+      ],
+      "published": "2026-12-23T00:19:04.623"
+    },
+    {
+      "id": "CVE-2026-158357",
+      "description": "GNOME libgxps through 0.3.2 contains an integer overflow vulnerability in gxps_archive_read_entry() that allows attackers to wrap the guint buffer_size during unsized ZIP entry reads. Attackers can supply a crafted XPS file with a data-descriptor entry decompressing to 4 GiB, causing an out-of-bound",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-190"
+      ],
+      "references": [
+        "https://gitlab.gnome.org/GNOME/libgxps/-/blob/0.3.2/libgxps/gxps-archive.c#L419-L442",
+        "https://gitlab.gnome.org/GNOME/libgxps/-/commit/dce45e10b7953124ab81b5d24dd1a1de7115f249",
+        "https://gitlab.gnome.org/GNOME/libgxps/-/merge_requests/40"
+      ],
+      "published": "2026-12-23T00:19:04.810"
+    },
+    {
+      "id": "CVE-2026-140322",
+      "description": "CHI::Driver::File versions before 0.62 for Perl can return another key's cached value when forked processes write to the cache concurrently.\n\nCHI::Driver::File is the file-based cache driver for the CHI caching interface.\n\nEach value is written to a temporary file and then renamed into place. The te",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-362"
+      ],
+      "references": [
+        "https://github.com/jonswar/perl-chi/commit/0c8ed4cb03abb76711d2b7f077274e5010bed95e.patch",
+        "https://metacpan.org/release/ASB/CHI-0.62/changes"
+      ],
+      "published": "2026-12-23T01:18:04.190"
+    },
+    {
+      "id": "CVE-2026-157166",
+      "description": "A vulnerability was identified in makunet maku-boot 5.0.0. This vulnerability affects the function DataSourceController.save/DataSourceController.test of the file maku-boot-module/maku-module-generator/src/main/resources/auth.yml of the component maku-generator. Such manipulation of the argument con",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/flytrya/cve/issues/1",
+        "https://vuldb.com/cve/CVE-2026-157166",
+        "https://vuldb.com/submit/1119661"
+      ],
+      "published": "2026-12-23T00:19:01.707"
+    },
+    {
+      "id": "CVE-2026-157168",
+      "description": "A weakness has been identified in WeEngine up to 2.9.13. Impacted is an unknown function of the file web/source/utility/verifycode.ctrl.php of the component Utility Controller Verifycode Endpoint. Executing a manipulation of the argument receiver/uniacid can lead to improper control of interaction f",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-400",
+        "CWE-799"
+      ],
+      "references": [
+        "https://github.com/yswnb18/weengine-unauth-module-entry",
+        "https://vuldb.com/cve/CVE-2026-157168",
+        "https://vuldb.com/submit/1119737"
+      ],
+      "published": "2026-12-23T00:19:02.243"
+    },
+    {
+      "id": "CVE-2026-102751",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, the options-saving code in bundled libopts does not check whether mapping a settings file succeeded before reading it. When a settings operation encounters a mapping failure, the invalid pointer can cause a segme",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-476"
+      ],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/abca92c57d4dd24dd2c0768567551d43a09de6dd",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4",
+        "https://github.com/appneta/tcpreplay/security/advisories/GHSA-5cjx-62pj-pmgq"
+      ],
+      "published": "2026-12-23T01:18:02.483"
+    },
+    {
+      "id": "CVE-2026-102754",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprewrite's Juniper Ethernet plugin accesses the wrong plugin state when used to decode DLT_JUNIPER_ETHER capture traffic for Ethernet output. Processing affected input can dereference i",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-704",
+        "CWE-843"
+      ],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/af6803c9759774d08de1948000013632516716fb",
+        "https://github.com/appneta/tcpreplay/commit/c8ee39133c537141fc616d93d12c552245c45ffd",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4"
+      ],
+      "published": "2026-12-23T01:18:02.610"
+    }
+  ]
+}
