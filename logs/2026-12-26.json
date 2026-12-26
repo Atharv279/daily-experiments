@@ -1,0 +1,373 @@
+{
+  "timestamp": "2026-12-26T00:19:49.837499+00:00",
+  "scan_id": "fe30ba02f9",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 2,
+      "MEDIUM": 14,
+      "LOW": 4
+    },
+    "top_cwes": [
+      [
+        "CWE-863",
+        10
+      ],
+      [
+        "CWE-400",
+        3
+      ],
+      [
+        "CWE-639",
+        3
+      ],
+      [
+        "CWE-362",
+        2
+      ],
+      [
+        "CWE-367",
+        2
+      ]
+    ],
+    "threat_index": 206.0,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 206.0,
+        "yesterday": 335.9,
+        "change_pct": -38.7
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 1,
+        "change_pct": -100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-154691",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI or",
+      "severity": "HIGH",
+      "score": 8.1,
+      "cwes": [
+        "CWE-79",
+        "CWE-83"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/0d651a816",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-67rj-44q7-wxp2"
+      ],
+      "published": "2026-12-24T00:19:13.093"
+    },
+    {
+      "id": "CVE-2026-108393",
+      "description": "dd-plist is a java library providing support for ASCII, XML and binary property lists. In versions before 1.30, Applications that parse untrusted binary property lists with dd-plist can suffer denial of service because the parser trusts declared element counts and data lengths when allocating memory",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-190",
+        "CWE-400",
+        "CWE-674"
+      ],
+      "references": [
+        "https://github.com/3breadt/dd-plist/commit/a23f66ba7b39afe0857187ed82edba4a43ae7ad4",
+        "https://github.com/3breadt/dd-plist/issues/104",
+        "https://github.com/3breadt/dd-plist/releases/tag/v1.30.0"
+      ],
+      "published": "2026-12-24T00:19:11.520"
+    },
+    {
+      "id": "CVE-2026-154674",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.27 and prior to version 0.12.4, Verify Connection in the direct tool server form sends the signed-in user's session token to the configured external server even when the user se",
+      "severity": "MEDIUM",
+      "score": 6.8,
+      "cwes": [
+        "CWE-201"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/75358502c",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-2vmf-h3vc-w64c"
+      ],
+      "published": "2026-12-24T00:19:12.347"
+    },
+    {
+      "id": "CVE-2026-154697",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, shared-folder updates and subfolder creation validate new knowledge base and file attachments against the folder owner's permissions instead of t",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-639",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/a973e77cf",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-84m2-j8c5-mhm8"
+      ],
+      "published": "2026-12-24T00:19:13.957"
+    },
+    {
+      "id": "CVE-2026-154698",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.1.124 and prior to version 0.12.5, the retrieval web-page loader and remote-document fetch can read a complete response after automatic HTTP decompression, without an effective bo",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-400",
+        "CWE-409"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/a4247cfde",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.5",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-8j6j-g4r7-c5hg"
+      ],
+      "published": "2026-12-24T00:19:14.130"
+    },
+    {
+      "id": "CVE-2026-154714",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.1, chat search preview generation synchronously compares an unbounded set of search terms against chat message text. A verified user can cause the w",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-400",
+        "CWE-834"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/44a9d499d",
+        "https://github.com/open-webui/open-webui/commit/639766f7f",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.5"
+      ],
+      "published": "2026-12-24T00:19:14.633"
+    },
+    {
+      "id": "CVE-2026-154693",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. With Channels enabled, group-channel actions starting in 0.6.41 and prior to version 0.14.0 can recreate a membership after its removal. Message insertion applies the automatic membership behavior inte",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-362",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/eba8cf55a",
+        "https://github.com/open-webui/open-webui/commit/f605c1e4c",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.5"
+      ],
+      "published": "2026-12-24T00:19:13.437"
+    },
+    {
+      "id": "CVE-2026-154700",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.3 and prior to version 0.12.0, the built-in calendar update and delete tools treat event creation as continuing authorization even after the creator loses calendar write access.",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/52533c567",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-8pg6-28mw-q5h7"
+      ],
+      "published": "2026-12-24T00:19:14.300"
+    },
+    {
+      "id": "CVE-2026-154716",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.5, built-in note tool selection trusts a note-chat classification derived from client-controlled chat import metadata and skips the Notes feature ch",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-807",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/550da22e6",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-g4p6-pq2v-7mpw"
+      ],
+      "published": "2026-12-24T00:19:14.980"
+    },
+    {
+      "id": "CVE-2026-154777",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.0, the shared-chat clone handler loads the chat snapshot before it reads the share's access record and does not fail closed when that record is missi",
+      "severity": "MEDIUM",
+      "score": 4.8,
+      "cwes": [
+        "CWE-367",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/42cd4f0ec",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-h8qr-3g95-54jv"
+      ],
+      "published": "2026-12-24T00:19:15.317"
+    },
+    {
+      "id": "CVE-2026-154676",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.7.0 and prior to version 0.12.2, channel message creation and editing store client-supplied metadata that the message and pinned-message views trust for webhook attribution. With ",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-290",
+        "CWE-345",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/44953df70",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.2",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-3vvh-g22g-jq6r"
+      ],
+      "published": "2026-12-24T00:19:12.707"
+    },
+    {
+      "id": "CVE-2026-154690",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.41 and prior to version 0.12.0, Socket.IO channel subscriptions do not apply the administrator's current Channels permission. The handlers omit the feature check through 0.7.2; ",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/028dab8f1",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-5j82-qcv2-26x8"
+      ],
+      "published": "2026-12-24T00:19:12.920"
+    },
+    {
+      "id": "CVE-2026-154715",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.3 and prior to version 0.13.5, the Socket.IO encrypted-channel relay does not validate the type of the participation identifier before lookup. With Channels and Encrypted Chann",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-1287"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/bf616b21d",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-fj69-r7gr-29pp"
+      ],
+      "published": "2026-12-24T00:19:14.810"
+    },
+    {
+      "id": "CVE-2026-154778",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, the chat create, import and update routes copy client-supplied message author values into analytics without binding the author to the signed-in u",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-639",
+        "CWE-915"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/d1776b18a",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-h934-j8xc-49cx"
+      ],
+      "published": "2026-12-24T00:19:15.487"
+    },
+    {
+      "id": "CVE-2026-154694",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.6.16 and prior to version 0.13.1, the live note collaboration handlers do not enforce the instance-wide Notes switch. When Notes is disabled, a user can open a new live connection to read",
+      "severity": "MEDIUM",
+      "score": 4.2,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/a715f569d",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.1",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-7f97-6wqf-6hqp"
+      ],
+      "published": "2026-12-24T00:19:13.613"
+    },
+    {
+      "id": "CVE-2026-154717",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In version 0.13.4, a continue-mode chat collaborator can change the chat's terminal selection without a check against the collaborator's own grants. When the collaborator opens a chat-scoped terminal, ",
+      "severity": "MEDIUM",
+      "score": 4.2,
+      "cwes": [
+        "CWE-639",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/b3e5766a0",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-h38h-pj5p-jhg6"
+      ],
+      "published": "2026-12-24T00:19:15.147"
+    },
+    {
+      "id": "CVE-2026-154675",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.6.16 through versions before 0.12.0 and in 0.12.5 through versions before 0.13.1, the live collaboration handler accepts non-note document IDs and cancels background tasks using the document ID wi",
+      "severity": "LOW",
+      "score": 3.7,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/d221a4f69",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.1"
+      ],
+      "published": "2026-12-24T00:19:12.517"
+    },
+    {
+      "id": "CVE-2026-154692",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.13.5, the single-message update and message-event handlers authorize a continue-mode shared chat's owner to edit messages without checking the message ",
+      "severity": "LOW",
+      "score": 3.5,
+      "cwes": [
+        "CWE-862"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/a8e7ac398",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-782x-56gp-5cr2"
+      ],
+      "published": "2026-12-24T00:19:13.263"
+    },
+    {
+      "id": "CVE-2026-154696",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.12.0, the channel automation runner checks the owner's Automations permission and channel access but not their current Channels permission. On an insta",
+      "severity": "LOW",
+      "score": 3.1,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/9b45bedea",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-7hr6-7j9h-rrpc"
+      ],
+      "published": "2026-12-24T00:19:13.793"
+    },
+    {
+      "id": "CVE-2026-154713",
+      "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.14.0, a live chat subscription can pass its access check during revocation but enter the session registry after the revocation cleanup has run. A previ",
+      "severity": "LOW",
+      "score": 3.1,
+      "cwes": [
+        "CWE-284",
+        "CWE-362",
+        "CWE-367"
+      ],
+      "references": [
+        "https://github.com/open-webui/open-webui/commit/5c71fbf2d",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+        "https://github.com/open-webui/open-webui/security/advisories/GHSA-93p5-6qqr-qqm9"
+      ],
+      "published": "2026-12-24T00:19:14.467"
+    }
+  ]
+}
