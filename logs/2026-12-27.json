@@ -1,0 +1,365 @@
+{
+  "timestamp": "2026-12-27T09:01:19.127325+00:00",
+  "scan_id": "26ce86b1b8",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 8,
+      "MEDIUM": 10,
+      "UNKNOWN": 1
+    },
+    "top_cwes": [
+      [
+        "CWE-79",
+        3
+      ],
+      [
+        "CWE-94",
+        3
+      ],
+      [
+        "CWE-287",
+        2
+      ],
+      [
+        "CWE-306",
+        2
+      ],
+      [
+        "CWE-119",
+        2
+      ]
+    ],
+    "threat_index": 317.5,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 317.5,
+        "yesterday": 206.0,
+        "change_pct": 54.1
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 0,
+        "change_pct": 0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-159612",
+      "description": "An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cle",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900",
+        "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027"
+      ],
+      "published": "2026-12-25T00:21:07.753"
+    },
+    {
+      "id": "CVE-2026-159334",
+      "description": "A security vulnerability has been detected in HarnessRouter up to 0.44.4. This issue affects some unknown processing of the file ui/src/lib/selfhost-auth.ts of the component Console. The manipulation leads to use of default credentials. The attack may be initiated remotely. The exploit has been disc",
+      "severity": "HIGH",
+      "score": 8.3,
+      "cwes": [
+        "CWE-1392"
+      ],
+      "references": [
+        "https://github.com/HarnessRouter/harnessrouter/",
+        "https://github.com/HarnessRouter/harnessrouter/commit/ad67abb6357ef8d1699845cbda12c8692899539d",
+        "https://github.com/HarnessRouter/harnessrouter/issues/878"
+      ],
+      "published": "2026-12-25T01:18:33.670"
+    },
+    {
+      "id": "CVE-2026-159296",
+      "description": "A vulnerability was detected in Linksys MR7350 1.1.7.216943. This affects an unknown part of the file /etc/init.d/service_httpd/lighttpd-rainier-conf.lua of the component Web Server. The manipulation results in resource consumption. The attack may be performed from remote. The exploit is now public ",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-400",
+        "CWE-404"
+      ],
+      "references": [
+        "https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/Linksys/80-linksys-mr7350-dos-maxconn42",
+        "https://vuldb.com/cve/CVE-2026-159296",
+        "https://vuldb.com/submit/1159399"
+      ],
+      "published": "2026-12-25T00:21:06.067"
+    },
+    {
+      "id": "CVE-2026-159295",
+      "description": "A security vulnerability has been detected in D-Link DIR-1260 up to 4.5.2. Affected by this issue is the function cpe_end_point of the file anweb. The manipulation of the argument Password leads to missing authentication. The attack is possible to be carried out remotely. The exploit has been disclo",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/53-d-link-dir-1260-unauth-dmsd",
+        "https://vuldb.com/cve/CVE-2026-159295",
+        "https://vuldb.com/submit/1159394"
+      ],
+      "published": "2026-12-25T00:21:05.680"
+    },
+    {
+      "id": "CVE-2026-159331",
+      "description": "A vulnerability was identified in Securo-Finance Securo up to 0.19.0. Affected by this issue is some unknown functionality of the file backend/app/core/config.py of the component JWT Authentication. Such manipulation leads to use of hard-coded cryptographic key\r . It is possible to launch the attack",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-320",
+        "CWE-321"
+      ],
+      "references": [
+        "https://github.com/securo-finance/securo/",
+        "https://github.com/securo-finance/securo/commit/7e9ade1e97f8b6cf71143a61b3c0cf401e796f6d",
+        "https://github.com/securo-finance/securo/issues/1173"
+      ],
+      "published": "2026-12-25T00:21:06.880"
+    },
+    {
+      "id": "CVE-2026-159336",
+      "description": "A flaw has been found in itsourcecode Stock Management System 1.0. The affected element is an unknown function of the file php_action/core.php. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/Kr1smi1e/submit/issues/22",
+        "https://itsourcecode.com/",
+        "https://vuldb.com/cve/CVE-2026-159336"
+      ],
+      "published": "2026-12-25T01:18:34.203"
+    },
+    {
+      "id": "CVE-2026-159341",
+      "description": "A security flaw has been discovered in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43cf7543a. Affected by this vulnerability is an unknown functionality of the file project_file.php. The manipulation of the argument ID results in sql injection. It is possible to launch the attack",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "references": [
+        "https://github.com/PENTAMIS/MIS-Final-Project/",
+        "https://github.com/PENTAMIS/MIS-Final-Project/issues/1",
+        "https://vuldb.com/cve/CVE-2026-159341"
+      ],
+      "published": "2026-12-25T02:19:17.400"
+    },
+    {
+      "id": "CVE-2026-159342",
+      "description": "A weakness has been identified in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43cf7543a. Affected by this issue is some unknown functionality of the file project_file_upload.php. This manipulation causes unrestricted upload. The attack can be initiated remotely. The exploit has b",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-284",
+        "CWE-434"
+      ],
+      "references": [
+        "https://github.com/PENTAMIS/MIS-Final-Project/",
+        "https://github.com/PENTAMIS/MIS-Final-Project/issues/4",
+        "https://vuldb.com/cve/CVE-2026-159342"
+      ],
+      "published": "2026-12-25T02:19:17.663"
+    },
+    {
+      "id": "CVE-2026-159651",
+      "description": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production ",
+      "severity": "HIGH",
+      "score": 7.0,
+      "cwes": [
+        "CWE-506"
+      ],
+      "references": [
+        "https://archive.ubuntu.com/ubuntu/pool/main/a/anacron/anacron_2.3-50ubuntu1.debian.tar.xz",
+        "https://archive.ubuntu.com/ubuntu/pool/main/a/anacron/anacron_2.3-50ubuntu1_amd64.deb",
+        "https://salsa.debian.org/debian/anacron/-/commit/2a7124685dac58b8b3667e986593d77a60d7b5a7"
+      ],
+      "published": "2026-12-25T00:21:07.937"
+    },
+    {
+      "id": "CVE-2026-159330",
+      "description": "A vulnerability was determined in sheredom json.h up to 079e22385c1b98cb0a9fc733c19e4023eaa4e2b8. Affected by this vulnerability is the function json_write_get_number_size json_write_number in the library json.h. This manipulation causes out-of-bounds write. It is possible to initiate the attack rem",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "references": [
+        "https://github.com/sheredom/json.h/",
+        "https://github.com/sheredom/json.h/commit/0abe273e11960d7b2c92904f071b0e16ee945917",
+        "https://github.com/sheredom/json.h/issues/139"
+      ],
+      "published": "2026-12-25T00:21:06.610"
+    },
+    {
+      "id": "CVE-2026-159343",
+      "description": "A security vulnerability has been detected in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43cf7543a. This affects an unknown part of the file project_delete.php. Such manipulation of the argument ID leads to missing authorization. The attack can be launched remotely. The exploit ",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/PENTAMIS/MIS-Final-Project/",
+        "https://github.com/PENTAMIS/MIS-Final-Project/issues/8",
+        "https://vuldb.com/cve/CVE-2026-159343"
+      ],
+      "published": "2026-12-25T02:19:17.920"
+    },
+    {
+      "id": "CVE-2026-156479",
+      "description": "KEYENCE Safety Device Configurator Ver.3.5.2.1 and earlier improperly restricts XML external entity references. If a user opens a specially crafted setting file, the sensitive information stored in the system where the affected product is installed may be disclosed.",
+      "severity": "MEDIUM",
+      "score": 5.5,
+      "cwes": [
+        "CWE-611"
+      ],
+      "references": [
+        "https://jvn.jp/en/vu/JVNVU92853521/",
+        "https://www.keyence.com/mi26120702"
+      ],
+      "published": "2026-12-25T01:18:32.197"
+    },
+    {
+      "id": "CVE-2026-159329",
+      "description": "A vulnerability was found in OSGeo GDAL up to 3.13.4. Affected is the function netCDFDataset::CloneVariableContent of the file frmts/netcdf/netcdfdataset.cpp of the component netCDF Driver. The manipulation results in stack-based buffer overflow. The attack needs to be approached locally. The exploi",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "references": [
+        "https://github.com/OSGeo/gdal/",
+        "https://github.com/OSGeo/gdal/commit/cedf7f1cdad5e0ac1906d716154ffa8a95584c81",
+        "https://github.com/OSGeo/gdal/releases/tag/v3.14.0beta1"
+      ],
+      "published": "2026-12-25T00:21:06.353"
+    },
+    {
+      "id": "CVE-2026-159335",
+      "description": "A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may ",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/Anil-matcha/Open-Generative-AI/",
+        "https://github.com/Anil-matcha/Open-Generative-AI/commit/8bfae0d4dafe8fd9d10b422b5da294746190d259",
+        "https://github.com/Anil-matcha/Open-Generative-AI/issues/447"
+      ],
+      "published": "2026-12-25T01:18:33.943"
+    },
+    {
+      "id": "CVE-2026-159332",
+      "description": "A security flaw has been discovered in gastownhall beads up to 1.3.4. This affects the function ValidateSettingWrite of the file internal/workapi/workspaceconfig.go of the component BD Serve HTTP Settings Surface. Performing a manipulation results in cleartext storage of sensitive information. The a",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-310",
+        "CWE-312"
+      ],
+      "references": [
+        "https://github.com/gastownhall/beads/",
+        "https://github.com/gastownhall/beads/commit/bf949afb899dc2cab53f876c46b1bb75ccbd42dd",
+        "https://github.com/gastownhall/beads/issues/7559"
+      ],
+      "published": "2026-12-25T00:21:07.220"
+    },
+    {
+      "id": "CVE-2026-159333",
+      "description": "A weakness has been identified in BlueWave Labs Checkmate up to 4.3.0. This vulnerability affects the function createStatusPage/updateStatusPage of the file server/src/domain/status-pages/status-page.service.ts of the component StatusPageService. Executing a manipulation of the argument monitors can",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-285",
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/bluewave-labs/Checkmate/commit/3eceb012b94f9ba7a3e08b2b60a8bd4f6038fb6b",
+        "https://github.com/bluewave-labs/Checkmate/issues/4215",
+        "https://github.com/bluewave-labs/Checkmate/pull/4282"
+      ],
+      "published": "2026-12-25T00:21:07.487"
+    },
+    {
+      "id": "CVE-2026-159337",
+      "description": "A vulnerability has been found in itsourcecode Stock Management System 1.0. The impacted element is an unknown function of the file /stock/index.php of the component Login Page. Such manipulation leads to cross site scripting. The attack can be executed remotely. The exploit has been disclosed to th",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/Kr1smi1e/submit/issues/22",
+        "https://itsourcecode.com/",
+        "https://vuldb.com/cve/CVE-2026-159337"
+      ],
+      "published": "2026-12-25T01:18:34.453"
+    },
+    {
+      "id": "CVE-2026-159338",
+      "description": "A vulnerability was found in itsourcecode Stock Management System 1.0. This affects an unknown function of the file orders.php. Performing a manipulation of the argument i results in cross site scripting. The attack is possible to be carried out remotely. The exploit has been made public and could b",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/Kr1smi1e/submit/issues/24",
+        "https://itsourcecode.com/",
+        "https://vuldb.com/cve/CVE-2026-159338"
+      ],
+      "published": "2026-12-25T01:18:34.703"
+    },
+    {
+      "id": "CVE-2026-159339",
+      "description": "A vulnerability was determined in DataTables Stock Management System 1.0. This impacts an unknown function of the file getOrderReport.php. Executing a manipulation of the argument client_name can lead to cross site scripting. The attack may be performed from remote. The exploit has been publicly dis",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "references": [
+        "https://github.com/Kr1smi1e/submit/issues/25",
+        "https://vuldb.com/cve/CVE-2026-159339",
+        "https://vuldb.com/submit/1159796"
+      ],
+      "published": "2026-12-25T02:19:15.937"
+    },
+    {
+      "id": "CVE-2026-152901",
+      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [],
+      "references": [],
+      "published": "2026-12-25T00:21:05.563"
+    }
+  ]
+}
