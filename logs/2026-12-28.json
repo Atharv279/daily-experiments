@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T09:59:09.708317+00:00",
-  "scan_id": "108a511235",
+  "timestamp": "2026-12-28T19:14:17.462690+00:00",
+  "scan_id": "2cc5ec92d7",
   "trends": {
     "total_cves": 20,
     "severity_distribution": {
@@ -107,6 +107,7 @@
       ],
       "references": [
         "https://files.spip.net/spip/archives/spip-v4.4.25.zip",
+        "https://offsec1337.com/posts/CVE-2026-111796-PoC.html",
         "https://offsec1337.com/posts/CVE-2026-111796-PoC.html"
       ],
       "published": "2026-12-26T01:18:00.840"
