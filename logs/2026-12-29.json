@@ -1,0 +1,363 @@
+{
+  "timestamp": "2026-12-29T03:05:18.989128+00:00",
+  "scan_id": "873b573045",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "HIGH": 5,
+      "MEDIUM": 10,
+      "LOW": 2,
+      "UNKNOWN": 3
+    },
+    "top_cwes": [
+      [
+        "CWE-287",
+        4
+      ],
+      [
+        "CWE-306",
+        4
+      ],
+      [
+        "CWE-400",
+        3
+      ],
+      [
+        "CWE-1333",
+        3
+      ],
+      [
+        "CWE-863",
+        2
+      ]
+    ],
+    "threat_index": 221.0,
+    "critical_count": 0
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 221.0,
+        "yesterday": 350.9,
+        "change_pct": -37.0
+      },
+      "critical_count": {
+        "today": 0,
+        "yesterday": 3,
+        "change_pct": -100.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-160445",
+      "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, pu",
+      "severity": "HIGH",
+      "score": 8.2,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/router.go#L416-L435",
+        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L150-L154",
+        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L27-L36"
+      ],
+      "published": "2026-12-27T04:18:05.563"
+    },
+    {
+      "id": "CVE-2026-160449",
+      "description": "Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in restoreKeyFor() that allows organization managers to obtain the instance master key by restoring legacy encrypted backups. Attackers can restore a pre-1.38.0 backup, decrypt the master key with their own agent key, a",
+      "severity": "HIGH",
+      "score": 7.7,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/Portabase/portabase/blob/1.39.2/src/features/agents/utils/restore-key.ts#L16-L31",
+        "https://github.com/Portabase/portabase/blob/1.39.2/src/features/agents/utils/status/restoration.helpers.ts#L100-L111",
+        "https://github.com/Portabase/portabase/commit/85d52c3d61fd171f7bdcb8991756c5c54c1c688e"
+      ],
+      "published": "2026-12-27T04:18:06.320"
+    },
+    {
+      "id": "CVE-2026-160446",
+      "description": "L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment callbacks via /payment/result/{payer}. Attackers can compute a valid Robokassa SignatureValue using the default empty validation_password to mark pending",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-345"
+      ],
+      "references": [
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Handlers/Frontend/Shop/Payment/ResultHandler.php#L60-L74",
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Services/Purchasing/Payers/Pool.php#L27-L36",
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Services/Purchasing/Payments/Robokassa/Checkout.php#L138-L151"
+      ],
+      "published": "2026-12-27T04:18:05.757"
+    },
+    {
+      "id": "CVE-2026-160136",
+      "description": "A vulnerability was found in heshengtao super-agent-party up to 0.4.3. Affected by this issue is some unknown functionality of the file py/extensions.py of the component Extension Management API. The manipulation results in missing authentication. The attack may be launched remotely. The exploit has",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://gist.github.com/raster0x2a/ef1951c777c4a24c571e7fb4b088ed43",
+        "https://vuldb.com/cve/CVE-2026-160136",
+        "https://vuldb.com/submit/1124077"
+      ],
+      "published": "2026-12-27T01:18:01.763"
+    },
+    {
+      "id": "CVE-2026-160145",
+      "description": "A vulnerability has been found in doramart DoraCMS up to 1.1.1. This impacts the function updateOneByID of the file routes/users.js of the component Users Route. Such manipulation of the argument uid leads to authorization bypass. The attack can be launched remotely. The exploit has been disclosed t",
+      "severity": "HIGH",
+      "score": 7.3,
+      "cwes": [
+        "CWE-285",
+        "CWE-639"
+      ],
+      "references": [
+        "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/AAT.md",
+        "https://vuldb.com/cve/CVE-2026-160145",
+        "https://vuldb.com/submit/1124414"
+      ],
+      "published": "2026-12-27T04:18:05.280"
+    },
+    {
+      "id": "CVE-2026-160447",
+      "description": "VaulTLS 1.2.0 before 1.5.0 contains an improper certificate validation vulnerability in the ACME revoke_cert handler that allows unauthenticated attackers to revoke other parties' certificates by serial number. Attackers can self-sign a certificate carrying a victim's public serial number and submit",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-295"
+      ],
+      "references": [
+        "https://github.com/7ritn/VaulTLS/blob/v1.4.1/backend/src/acme/routes.rs#L955-L975",
+        "https://github.com/7ritn/VaulTLS/commit/1393c4b0be60b8ecb6fdd77c65e4cac5c20a8e20",
+        "https://github.com/7ritn/VaulTLS/releases/tag/v1.5.0"
+      ],
+      "published": "2026-12-27T04:18:05.940"
+    },
+    {
+      "id": "CVE-2026-160135",
+      "description": "A flaw has been found in Flowable flowable-app-rest up to 8.0.0. Affected is the function buildQueryByUserId of the file modules/flowable-ldap/src/main/java/org/flowable/ldap/LDAPQueryBuilder.java of the component flowable-ldap. Executing a manipulation of the argument userId can lead to ldap inject",
+      "severity": "MEDIUM",
+      "score": 6.3,
+      "cwes": [
+        "CWE-74",
+        "CWE-90"
+      ],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-160135",
+        "https://vuldb.com/submit/1124065",
+        "https://vuldb.com/vuln/465443"
+      ],
+      "published": "2026-12-27T01:18:01.487"
+    },
+    {
+      "id": "CVE-2026-160448",
+      "description": "Grav API Plugin 1.0.0 before 1.1.41 contains an incorrect authorization vulnerability in BlueprintUploadController that allows users with only api.media.write permission to modify user/data files. Attackers can send POST or DELETE requests to the blueprint-upload endpoint to overwrite or delete form",
+      "severity": "MEDIUM",
+      "score": 5.4,
+      "cwes": [
+        "CWE-863"
+      ],
+      "references": [
+        "https://github.com/getgrav/grav-plugin-api/blob/1.1.40/classes/Api/Controllers/BlueprintUploadController.php#L190-L236",
+        "https://github.com/getgrav/grav-plugin-api/blob/1.1.40/classes/Api/Controllers/BlueprintUploadController.php#L590-L636",
+        "https://github.com/getgrav/grav-plugin-api/commit/d252c5e5d9f66a12bf4936baa34a593759caa6bc"
+      ],
+      "published": "2026-12-27T04:18:06.133"
+    },
+    {
+      "id": "CVE-2026-160134",
+      "description": "A vulnerability was detected in simalexan api-lambda-get-one-dynamodb up to 7e3f4f854019ad731a5d0956075054b39653a944. This impacts the function handler of the file index.js. Performing a manipulation of the argument ID results in missing authentication. The attack can be initiated remotely. The expl",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://github.com/simalexan/api-lambda-get-one-dynamodb",
+        "https://vuldb.com/cve/CVE-2026-160134",
+        "https://vuldb.com/submit/1124035"
+      ],
+      "published": "2026-12-27T01:18:01.197"
+    },
+    {
+      "id": "CVE-2026-160137",
+      "description": "A vulnerability has been found in simalexan api-lambda-stripe-charge up to 29589e2196922c2b520a26f3b3b5055d37110e8b. Affected by this vulnerability is an unknown functionality of the file charge.js of the component API Gateway Endpoint. The manipulation leads to missing authentication. The attack ma",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-160137",
+        "https://vuldb.com/submit/1124183",
+        "https://vuldb.com/vuln/465444"
+      ],
+      "published": "2026-12-27T02:18:47.967"
+    },
+    {
+      "id": "CVE-2026-160138",
+      "description": "A vulnerability was determined in Lightdash up to 3.518.2. This affects the function removeComments of the file packages/backend/src/utils/QueryBuilder/utils.ts of the component Query Builder. This manipulation causes inefficient regular expression complexity. Remote exploitation of the attack is po",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-400",
+        "CWE-1333"
+      ],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-160138",
+        "https://vuldb.com/submit/1124344",
+        "https://vuldb.com/vuln/465446"
+      ],
+      "published": "2026-12-27T02:18:49.167"
+    },
+    {
+      "id": "CVE-2026-160139",
+      "description": "A vulnerability was identified in Chartbrew up to 6.0.2. This vulnerability affects the function applySqlVariables/processVariablesInString of the file server/sources/shared/sql/sql.variables.js of the component Variable Substitution. Such manipulation leads to inefficient regular expression complex",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-400",
+        "CWE-1333"
+      ],
+      "references": [
+        "https://github.com/chartbrew/chartbrew",
+        "https://github.com/chartbrew/chartbrew/",
+        "https://github.com/chartbrew/chartbrew/commit/8b0784d68d25c9a8dd4ddd5f22f27eea3a2f092a"
+      ],
+      "published": "2026-12-27T02:18:49.420"
+    },
+    {
+      "id": "CVE-2026-160140",
+      "description": "A security flaw has been discovered in getredash Redash up to 26.9.0. This issue affects the function gen_query_hash of the file redash/utils/__init__.py. Performing a manipulation results in inefficient regular expression complexity. The attack is possible to be carried out remotely. The vendor con",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-400",
+        "CWE-1333"
+      ],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-160140",
+        "https://vuldb.com/submit/1124397",
+        "https://vuldb.com/vuln/465448"
+      ],
+      "published": "2026-12-27T03:17:35.717"
+    },
+    {
+      "id": "CVE-2026-160142",
+      "description": "A security vulnerability has been detected in doramart DoraCMS up to 1.1.1. The affected element is the function setTempData of the file routes/admin.js of the component Admin Route. The manipulation of the argument targetTemp leads to path traversal. It is possible to initiate the attack remotely. ",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/dir_listing_1.md",
+        "https://vuldb.com/cve/CVE-2026-160142",
+        "https://vuldb.com/submit/1124399"
+      ],
+      "published": "2026-12-27T04:18:04.500"
+    },
+    {
+      "id": "CVE-2026-160144",
+      "description": "A flaw has been found in doramart DoraCMS up to 1.1.1. This affects an unknown function of the file routes/admin.js. This manipulation of the argument filePath causes uncaught exception. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted ea",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-248"
+      ],
+      "references": [
+        "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/dos.md",
+        "https://vuldb.com/cve/CVE-2026-160144",
+        "https://vuldb.com/submit/1124408"
+      ],
+      "published": "2026-12-27T04:18:05.020"
+    },
+    {
+      "id": "CVE-2026-160141",
+      "description": "A weakness has been identified in doramart DoraCMS up to 1.1.1. Impacted is an unknown function of the file routes/users.js. Executing a manipulation can lead to improper restriction of excessive authentication attempts. The attack may be performed from remote. A high complexity level is associated ",
+      "severity": "LOW",
+      "score": 3.7,
+      "cwes": [
+        "CWE-307",
+        "CWE-799"
+      ],
+      "references": [
+        "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/brute_force.md",
+        "https://vuldb.com/cve/CVE-2026-160141",
+        "https://vuldb.com/submit/1124398"
+      ],
+      "published": "2026-12-27T03:17:39.323"
+    },
+    {
+      "id": "CVE-2026-160143",
+      "description": "A vulnerability was detected in doramart DoraCMS up to 1.1.1. The impacted element is an unknown function of the file routes/admin.js of the component Admin Panel Content Template Management. The manipulation of the argument defaultTemp results in path traversal. It is possible to launch the attack ",
+      "severity": "LOW",
+      "score": 2.7,
+      "cwes": [
+        "CWE-22"
+      ],
+      "references": [
+        "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/dir_listing_2.md",
+        "https://vuldb.com/cve/CVE-2026-160143",
+        "https://vuldb.com/submit/1124407"
+      ],
+      "published": "2026-12-27T04:18:04.763"
+    },
+    {
+      "id": "CVE-2026-138229",
+      "description": "The RapidChat plugin for WordPress is vulnerable to information disclosure due to the `rapidchat_guest_conversations()` function failing to exclude private operator notes (`msg_type = 'note'`) when retrieving the latest message for a conversation. This makes it possible for unauthenticated attackers",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-200"
+      ],
+      "references": [
+        "https://cve.knightsquad.academy/ksvri-2026-OrHLZfpgli",
+        "https://wordpress.org/plugins/rapidchat/"
+      ],
+      "published": "2026-12-27T01:18:00.423"
+    },
+    {
+      "id": "CVE-2026-159221",
+      "description": "DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD5 response to log into any active account stored with cleartext passwords. Only configurations allowing AUTH=CRAM-MD5 with auth=sql using cleartext passwords are vulnerable. (CRAM-MD5 has been deprecated for ",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-306"
+      ],
+      "references": [
+        "https://dbmail.org/wws/arc/dbmail-announce/2026-12/msg00000.html"
+      ],
+      "published": "2026-12-27T04:18:04.130"
+    },
+    {
+      "id": "CVE-2026-159222",
+      "description": "DBMail before 3.5.7 has an integer overflow that leads to an out-of-bounds write in memcpy, and a dbmail-imapd process crash.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-190"
+      ],
+      "references": [
+        "https://dbmail.org/wws/arc/dbmail-announce/2026-12/msg00000.html"
+      ],
+      "published": "2026-12-27T04:18:04.343"
+    }
+  ]
+}
