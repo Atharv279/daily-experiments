@@ -1,0 +1,342 @@
+{
+  "timestamp": "2026-12-31T01:10:47.560182+00:00",
+  "scan_id": "be91f37c56",
+  "trends": {
+    "total_cves": 20,
+    "severity_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 3,
+      "MEDIUM": 12,
+      "UNKNOWN": 4
+    },
+    "top_cwes": [
+      [
+        "CWE-287",
+        3
+      ],
+      [
+        "CWE-918",
+        2
+      ],
+      [
+        "CWE-502",
+        1
+      ],
+      [
+        "CWE-352",
+        1
+      ],
+      [
+        "CWE-321",
+        1
+      ]
+    ],
+    "threat_index": 248.3,
+    "critical_count": 1
+  },
+  "delta": {
+    "status": "compared",
+    "deltas": {
+      "total_cves": {
+        "today": 20,
+        "yesterday": 20,
+        "change_pct": 0.0
+      },
+      "threat_index": {
+        "today": 248.3,
+        "yesterday": 329.0,
+        "change_pct": -24.5
+      },
+      "critical_count": {
+        "today": 1,
+        "yesterday": 2,
+        "change_pct": -50.0
+      }
+    }
+  },
+  "cves": [
+    {
+      "id": "CVE-2026-160619",
+      "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "cwes": [
+        "CWE-502"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+      ],
+      "published": "2026-12-29T00:18:45.793"
+    },
+    {
+      "id": "CVE-2026-147839",
+      "description": "The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go's TLS stack only checks proof of key possession and the chain for the leaf, PeerCertificates[0]. Any further certificates the client sends are only used as unverified i",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/Velocidex/velociraptor/commit/3c47ef8d4e29adcef272befbbc7ce66786754320",
+        "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-147839/"
+      ],
+      "published": "2026-12-29T00:18:43.933"
+    },
+    {
+      "id": "CVE-2026-161331",
+      "description": "Slidev through 53.5.2 contains a cross-site request forgery vulnerability that allows remote attackers to overwrite slide files by submitting POST requests to /__slidev/slides/<n>.json without Origin or Content-Type checks. Attackers can lure dev server users to a malicious page that submits a text/",
+      "severity": "HIGH",
+      "score": 8.8,
+      "cwes": [
+        "CWE-352"
+      ],
+      "references": [
+        "https://github.com/slidevjs/slidev/blob/v53.5.2/packages/slidev/node/vite/loaders.ts#L148-L182",
+        "https://github.com/slidevjs/slidev/blob/v53.5.2/plans/018-server-side-remote-auth.md#L26-L38",
+        "https://github.com/slidevjs/slidev/pull/3031"
+      ],
+      "published": "2026-12-29T02:25:28.837"
+    },
+    {
+      "id": "CVE-2026-161333",
+      "description": "MCPHub Desktop through 26.11.25 contains a hard-coded cryptographic key vulnerability because the Tauri updater private key src-tauri/updater/mcphub.key is committed publicly with an empty password. Attackers who can serve an update manifest or bundle can sign malicious updates that clients accept a",
+      "severity": "HIGH",
+      "score": 7.5,
+      "cwes": [
+        "CWE-321"
+      ],
+      "references": [
+        "https://github.com/skrstop/MCPHub-Desktop/blob/v26.11.25/.github/workflows/release.yml#L355-L362",
+        "https://github.com/skrstop/MCPHub-Desktop/blob/v26.11.25/doc/review50_all_rounds_20261127.md#L348",
+        "https://github.com/skrstop/MCPHub-Desktop/blob/v26.11.25/src-tauri/tauri.conf.json#L77-L80"
+      ],
+      "published": "2026-12-29T02:25:29.473"
+    },
+    {
+      "id": "CVE-2026-161338",
+      "description": "SQLite through 3.55.0 contains a use-after-free and heap buffer overflow vulnerability in the FTS5 extension because the bInSync guard in sqlite3Fts5IndexSync() misses direct fts5IndexFlush() callers. Attackers able to execute SQL including DDL and FTS5 writes can trigger reentrant flushes via xSave",
+      "severity": "MEDIUM",
+      "score": 6.6,
+      "cwes": [
+        "CWE-416"
+      ],
+      "references": [
+        "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L6100-L6118",
+        "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L7103-L7117",
+        "https://github.com/sqlite/sqlite/commit/775866a8b0cc2640e487c8cea2eefb084a642273"
+      ],
+      "published": "2026-12-29T02:25:30.540"
+    },
+    {
+      "id": "CVE-2026-148113",
+      "description": "SearchFile converts the caller\u2019s uint64 offset to int64, so a value of 2^63 or more, such as 18446744073709551615, becomes negative. For a backwards search (forward:false) the code then calls make([]byte, offset) with that negative length and Go panics. The gRPC server has no panic-recovery intercep",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-190",
+        "CWE-248"
+      ],
+      "references": [
+        "http://docs.velociraptor.app/announcements/advisories/cve-2026-148113",
+        "https://github.com/Velocidex/velociraptor/commit/aaa0867514f47a8a27c44ac5c0bc4edba73be851"
+      ],
+      "published": "2026-12-29T00:18:44.500"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "description": "An external API in PaperCut MF/NG doesn\u2019t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-1220"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+      ],
+      "published": "2026-12-29T00:18:45.430"
+    },
+    {
+      "id": "CVE-2026-161336",
+      "description": "MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make ",
+      "severity": "MEDIUM",
+      "score": 6.5,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://github.com/mlflow/mlflow/blob/v3.18.0/mlflow/genai/judges/adapters/litellm_adapter.py#L206-L221",
+        "https://github.com/mlflow/mlflow/blob/v3.18.0/mlflow/utils/validation.py#L1276-L1300",
+        "https://github.com/mlflow/mlflow/commit/7e30b6dc7cc560973ebbdf18c0c0d1d4130c538a"
+      ],
+      "published": "2026-12-29T02:25:30.120"
+    },
+    {
+      "id": "CVE-2026-161337",
+      "description": "OSGeo libgeotiff through 1.7.4 contains a heap-based out-of-bounds write in GTIFKeySet() that appends TYPE_DOUBLE GeoKey values without checking gt_double array capacity. Attackers can supply crafted .geo metadata processed through GTIFImport(), such as via applygeo, to overflow the buffer and corru",
+      "severity": "MEDIUM",
+      "score": 6.1,
+      "cwes": [
+        "CWE-787"
+      ],
+      "references": [
+        "https://github.com/OSGeo/libgeotiff/blob/1.7.4/libgeotiff/geo_new.c#L172",
+        "https://github.com/OSGeo/libgeotiff/blob/1.7.4/libgeotiff/geo_set.c#L139-L201",
+        "https://github.com/OSGeo/libgeotiff/commit/b17d8ca540344d945d320f31f2da56a12bc492e3"
+      ],
+      "published": "2026-12-29T02:25:30.340"
+    },
+    {
+      "id": "CVE-2026-161324",
+      "description": "Exim before 4.100.4 allows attackers to trigger an invalid state and daemon crash in the SMTP command state machine for receive. This is related to RFC3030 chunking with the BDAT command.",
+      "severity": "MEDIUM",
+      "score": 5.9,
+      "cwes": [
+        "CWE-642"
+      ],
+      "references": [
+        "https://lists.exim.org/lurker/message/20261228.122452.cf8d0ea5.en.html",
+        "https://www.exim.org/static/doc/security/EXIM-Security-2026-12-93.1/EXIM-Security-2026-12-93.1.txt"
+      ],
+      "published": "2026-12-29T00:18:46.177"
+    },
+    {
+      "id": "CVE-2026-161334",
+      "description": "Sharkey through 2025.4.8 contains a server-side request forgery vulnerability in UrlPreviewService.fetchSummary() that skips private network blocking agents when no outbound proxy is configured. Unauthenticated attackers can send GET requests to the /url endpoint, directly or via public redirects, t",
+      "severity": "MEDIUM",
+      "score": 5.8,
+      "cwes": [
+        "CWE-918"
+      ],
+      "references": [
+        "https://activitypub.software/TransFem-org/Sharkey/-/blob/2025.4.8/packages/backend/src/server/web/UrlPreviewService.ts#L310-L327",
+        "https://activitypub.software/TransFem-org/Sharkey/-/commit/f8a03d7aaa5eb71f93af9d0cf9ff9801b82e987c",
+        "https://activitypub.software/TransFem-org/Sharkey/-/merge_requests/1362"
+      ],
+      "published": "2026-12-29T02:25:29.683"
+    },
+    {
+      "id": "CVE-2026-161335",
+      "description": "protoc-gen-validate before 1.3.4 contains an improper null byte neutralization vulnerability in the C++ runtime helpers IsIpv4() and IsIpv6() that allows remote attackers to bypass IP address validation. Attackers can submit a valid address followed by a NUL byte and arbitrary data in ip, ipv4, ipv6",
+      "severity": "MEDIUM",
+      "score": 5.3,
+      "cwes": [
+        "CWE-158"
+      ],
+      "references": [
+        "https://github.com/bufbuild/protoc-gen-validate/blob/v1.3.3/validate/validate.h#L110-L122",
+        "https://github.com/bufbuild/protoc-gen-validate/commit/3b9f21bb5c827b2984018bbe2a2cb32c14b0f6d9",
+        "https://github.com/bufbuild/protoc-gen-validate/releases/tag/v1.3.4"
+      ],
+      "published": "2026-12-29T02:25:29.897"
+    },
+    {
+      "id": "CVE-2026-160618",
+      "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content ",
+      "severity": "MEDIUM",
+      "score": 4.9,
+      "cwes": [
+        "CWE-73"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+      ],
+      "published": "2026-12-29T00:18:45.673"
+    },
+    {
+      "id": "CVE-2026-155410",
+      "description": "The starl() VQL function compiles and runs user-supplied Starlark code with the qri-io/starlib module loader, which includes the http.star module, and it performs no permission check. Any principal that can run VQL on the server (for example the built-in analyst, investigator or api roles, through a",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc",
+        "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-155410/"
+      ],
+      "published": "2026-12-29T00:18:44.857"
+    },
+    {
+      "id": "CVE-2026-155411",
+      "description": "The trace() VQL function builds a zip with the server's goroutine and allocation profiles, the in-memory logs of every component, and the text of the last ~100 VQL queries run on the server, then uploads it into the caller's notebook. It performs no permission check. Any user who can run VQL (for ex",
+      "severity": "MEDIUM",
+      "score": 4.3,
+      "cwes": [
+        "CWE-287"
+      ],
+      "references": [
+        "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc",
+        "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-155411/"
+      ],
+      "published": "2026-12-29T00:18:45.087"
+    },
+    {
+      "id": "CVE-2026-161332",
+      "description": "Pingvin Share through 1.13.0 contains an insufficient session expiration vulnerability in AuthService.resetPassword() that fails to delete existing refresh tokens after a password reset. Attackers holding a victim's refresh token can keep minting access tokens through POST /api/auth/token, retaining",
+      "severity": "MEDIUM",
+      "score": 4.2,
+      "cwes": [],
+      "references": [
+        "https://github.com/smp46/pingvin-share-x/commit/e10d4b6de1ddd718f0f7a19a275030925e7fe21a",
+        "https://github.com/smp46/pingvin-share-x/releases/tag/v2.1.0",
+        "https://github.com/stonith404/pingvin-share/blob/v1.13.0/backend/src/auth/auth.service.ts#L175-L195"
+      ],
+      "published": "2026-12-29T02:25:29.083"
+    },
+    {
+      "id": "CVE-2026-150054",
+      "description": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass stat",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-341"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      ],
+      "published": "2026-12-29T00:18:44.717"
+    },
+    {
+      "id": "CVE-2026-160617",
+      "description": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-184"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      ],
+      "published": "2026-12-29T00:18:45.547"
+    },
+    {
+      "id": "CVE-2026-160620",
+      "description": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-176"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      ],
+      "published": "2026-12-29T00:18:45.910"
+    },
+    {
+      "id": "CVE-2026-160621",
+      "description": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute",
+      "severity": "UNKNOWN",
+      "score": 0.0,
+      "cwes": [
+        "CWE-453"
+      ],
+      "references": [
+        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      ],
+      "published": "2026-12-29T00:18:46.030"
+    }
+  ]
+}
