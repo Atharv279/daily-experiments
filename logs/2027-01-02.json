@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-02T01:23:20.533056+00:00",
-  "scan_id": "8838899692",
+  "timestamp": "2027-01-02T09:22:22.364447+00:00",
+  "scan_id": "d3a626aab5",
   "trends": {
     "total_cves": 20,
     "severity_distribution": {
